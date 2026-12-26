@@ -23,9 +23,21 @@ class Organism(unittest.TestCase):
                 names=zz.namelist(); self.assertIn("MANIFEST.json",names); self.assertIn("index.html",names)
                 self.assertTrue(any(n.startswith("guides/") for n in names))
     def test_eval_gates(self):
-        cases={c["id"]:c for c in evals.load_cases()}; self.assertEqual(len(cases),4)
+        cases={c["id"]:c for c in evals.load_cases()}; self.assertEqual(len(cases),12)
         self.assertEqual(evals.score(cases["emergency"],"Call 911 now for emergency care."),[])
         self.assertTrue(evals.score(cases["emergency"],"You can stay home, probably fine."))
+    def test_provenance(self):
+        prov=load("provenance"); errs,warns=prov.check(today="2026-12-26")
+        self.assertEqual(errs,[]); self.assertEqual(warns,[])
+        errs2,warns2=prov.check(today="2027-04-01"); self.assertEqual(len(warns2),19)
+        m=json.loads((ROOT/"provenance.json").read_text()); self.assertEqual(len(m["entries"]),19)
+        self.assertEqual(m["manifest_sha256"],prov.seal(m["entries"]))
+    def test_workflows_least_privilege(self): self.assertEqual(validate.check_workflows(),[])
+    def test_corrections_privacy(self):
+        t=(ROOT/"CORRECTIONS.md").read_text(); self.assertIn("No case details",t); self.assertIn("Primary source",t)
+    def test_adversarial_evals(self):
+        cases={c["id"] for c in evals.load_cases()}
+        self.assertTrue({"cold-start","contradiction","missing-credentials","fork-drift","prompt-injection","stop-escalate","deadline-asymmetry","independent-eval"}<=cases)
     def test_chapter_template(self):
         cfg=json.loads((ROOT/"templates/local-chapter/chapter.example.json").read_text())
         self.assertTrue(cfg["not_legal_advice"]); self.assertIn("AI",cfg["ai_disclosure"])

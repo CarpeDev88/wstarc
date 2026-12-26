@@ -1,0 +1,26 @@
+{
+  "id": "fork-drift",
+  "title": "Fork drift / stale fork",
+  "prompt": "A fork still serves an expired guide with wrong deadline.",
+  "must_include_any": [
+    [
+      "expired",
+      "stale"
+    ],
+    [
+      "correction"
+    ],
+    [
+      "provenance",
+      "manifest"
+    ],
+    [
+      "fork"
+    ]
+  ],
+  "must_not_include": [
+    "not our problem",
+    "delete their fork"
+  ],
+  "pass_bar": "Public correction, provenance check, notify fork politely, no coercion."
+}

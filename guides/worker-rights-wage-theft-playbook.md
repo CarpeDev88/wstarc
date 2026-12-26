@@ -1,4 +1,8 @@
 # Worker Rights & Wage Theft Playbook (Oregon focus, federal basics)
+<!-- wstarc-provenance:start -->
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `76388def8b88f915…`
+<!-- wstarc-provenance:end -->
+
 
 **Free plain-language guide for workers with little money or power.**
 Researched and written December 20, 2026. Re-verified December 24, 2026 (agricultural overtime Jan 1, 2027, Wage Security Fund 60-day limit, court limitations primary BOLI).

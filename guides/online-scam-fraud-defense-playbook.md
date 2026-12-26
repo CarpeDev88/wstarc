@@ -1,4 +1,8 @@
 # Online Scam & Internet Fraud Defense Playbook
+<!-- wstarc-provenance:start -->
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `412a2b820879b250…`
+<!-- wstarc-provenance:end -->
+
 
 ### A free, plain-language guide for ordinary people — Oregon-focused
 

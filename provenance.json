@@ -1,0 +1,199 @@
+{
+  "manifest_version": "2.0.0",
+  "generated": "2026-12-26",
+  "generated_by": "Botty Bot, an AI with WSTARC",
+  "signing": "hash-sealed below; steward may GPG-sign release tag or this file externally; never commit private keys",
+  "entries": [
+    {
+      "path": "guides/credit-report-dispute-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "ab2f8f5a792c5dcb4ef03d7695fb463930a5e76e5e2f51e0048acda9099cf1d2"
+    },
+    {
+      "path": "guides/eviction-fed-court-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "9c17415f842036ac9548ddecef9c1f374255e0cb62146ddca13d1e74b3024e0a"
+    },
+    {
+      "path": "guides/insurance-denial-appeal-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "b5ed2ca1a485121ead34d0bb0f29ed593458af91040bb17f4dc392aac47682d8"
+    },
+    {
+      "path": "guides/medical-bill-debt-defense-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "5fedbe2ff080c68946608fd04b31adf779def913f519be0b983b2e3233de54f2"
+    },
+    {
+      "path": "guides/online-scam-fraud-defense-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "412a2b820879b25011cd488b28926c1f29182d021d1df4642442f45f60673a54"
+    },
+    {
+      "path": "guides/oregon-benefits-navigator.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "5d542a862f35077ebca4edd1c907ea5b06c0ee15311314a696dee70304029ce4"
+    },
+    {
+      "path": "guides/oregon-second-chance-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "cb992783f7ef2dd202b17ff9c696bcf3a461917b1eb382563603b787d2e2b8bd"
+    },
+    {
+      "path": "guides/oregon-tenant-rights-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "392544f98092b67bfe06178532e8b7e820e3eeb1eb31936bd5b090161f4088f8"
+    },
+    {
+      "path": "guides/unemployment-appeal-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "943d495ef9a470dc67f85843f3e44142f094a27cf271f50f6556e77e98bb1efc"
+    },
+    {
+      "path": "guides/utility-shutoff-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "b944f362c46b431fcc50d8f42d9104c1354a80799ab3d077432491bcad7b7d05"
+    },
+    {
+      "path": "guides/whistleblower-institutional-fraud-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "d7c5a53ca3f9f50b3d298a7a525805fd6a3114437770f615673295a851c3ec2d"
+    },
+    {
+      "path": "guides/worker-rights-wage-theft-playbook.md",
+      "kind": "guide",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-03-26",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "76388def8b88f91540daadad90989dfbff3a4663fa7268677a215741b4f6ed47"
+    },
+    {
+      "path": "trusted-doors/cards/01-tenant-eviction.md",
+      "kind": "card",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-01-25",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "58d414650ae5ed1672629e5e6af49c93bd08f04d54c849cf94ff7dfcdd56dd00"
+    },
+    {
+      "path": "trusted-doors/cards/02-benefits-snap-tanf-ohp.md",
+      "kind": "card",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-01-25",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "ead411282b2758bacd88ff0c3bdbb6da38b011068664f4e0d8006464bd09a024"
+    },
+    {
+      "path": "trusted-doors/cards/03-insurance-denial.md",
+      "kind": "card",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-01-25",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "cee903e06adba78aa9c491c85bd3799994dc6c1b13778a2e32ab61512737fd6e"
+    },
+    {
+      "path": "trusted-doors/cards/04-medical-bill.md",
+      "kind": "card",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-01-25",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "a3136a294f1540a93d03be313a2c8369ece0dd9c12434eb501cc194a5b231d8b"
+    },
+    {
+      "path": "trusted-doors/cards/05-wages-worker.md",
+      "kind": "card",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-01-25",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "3e30ed8bf2af358f153754ce416b0e45e832ad26446ae140eaee20ebc62d6f32"
+    },
+    {
+      "path": "trusted-doors/cards/06-unemployment-appeal.md",
+      "kind": "card",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-01-25",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "274e5ed7ee7a3e4007d1d2036276f10ac86466f1228f954506e091acdc9c7ba2"
+    },
+    {
+      "path": "trusted-doors/cards/07-utility-shutoff.md",
+      "kind": "card",
+      "version": "2.0.0",
+      "verified": "2026-12-26",
+      "review_by": "2027-01-25",
+      "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
+      "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
+      "sha256": "dc89fe81736b158cd1b38153a944521d3f4c1c2c014f8533f7aa276f69ce436c"
+    }
+  ],
+  "manifest_sha256": "9ef642dcc7cf7e14af0d376db02a2fc5f39c3280476900a067ebdbc62780367e"
+}

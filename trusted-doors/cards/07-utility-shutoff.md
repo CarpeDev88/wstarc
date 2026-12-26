@@ -1,4 +1,8 @@
 # Utility shutoff — call utility first, then regulator + assistance
+<!-- wstarc-provenance:start -->
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `dc89fe81736b158c…`
+<!-- wstarc-provenance:end -->
+
 
 **WSTARC deadline card — Oregon — verified Dec 26, 2026. Print one page; recheck phones before reprinting.**
 

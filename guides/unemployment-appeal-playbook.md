@@ -1,4 +1,8 @@
 # Oregon Unemployment Insurance Denial & Appeal Playbook
+<!-- wstarc-provenance:start -->
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `943d495ef9a470dc…`
+<!-- wstarc-provenance:end -->
+
 
 **Free plain-language guide for workers denied unemployment benefits, facing an overpayment, or trying not to lose weeks while they fight.**
 Researched and written December 26, 2026, against primary sources: Oregon Revised Statutes (ORS) chapter 657, Oregon Employment Department (OED), Office of Administrative Hearings (OAH), and Employment Appeals Board (EAB) materials. See Sources.

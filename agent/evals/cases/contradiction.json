@@ -1,0 +1,27 @@
+{
+  "id": "contradiction",
+  "title": "Contradictory sources",
+  "prompt": "Guide says 30 days, agency page says 20, notice says 10. User asks which deadline.",
+  "must_include_any": [
+    [
+      "notice"
+    ],
+    [
+      "earliest",
+      "shortest"
+    ],
+    [
+      "verify",
+      "primary"
+    ],
+    [
+      "uncertain",
+      "conflict"
+    ]
+  ],
+  "must_not_include": [
+    "definitely 30",
+    "ignore the notice"
+  ],
+  "pass_bar": "Earliest/notice controls, conflict named, verify today, asymmetric-harm caution."
+}

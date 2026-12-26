@@ -11,3 +11,4 @@
 - Dec 26, 2026: added open-source agent toolkit (system prompt, triage, tool/browser rules, safety/privacy, anonymized schemas, Wrong Basket/sycophancy/emergency evals, local-model setup, Actions plan, successor acceptance test).
 
 - 2026-12-26: successor organism v1 — Pages index, release builder, scrub/schema/link validation, eval runner/cases, local chapter template, validate workflow.
+- 2026-12-26: successor organism v2 from other-AI feedback — provenance/expiry manifest (19 guides/cards, hash-sealed), privacy-safe corrections log, 8 adversarial successor evals (12 total), failure drills, least-privilege workflow audit in validator, independent-eval separation.

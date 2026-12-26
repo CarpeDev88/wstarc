@@ -1,4 +1,8 @@
 # Oregon Benefits Navigator
+<!-- wstarc-provenance:start -->
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `5d542a862f35077e…`
+<!-- wstarc-provenance:end -->
+
 
 **A free, plain-language guide to help you claim help you may already be entitled to.**
 

@@ -1,4 +1,8 @@
 # Oregon Utility Shutoff & Energy Assistance Guide
+<!-- wstarc-provenance:start -->
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `b944f362c46b431f…`
+<!-- wstarc-provenance:end -->
+
 
 **Primary-source verified: December 26, 2026**
 **Status: Public guide. Primary sources checked December 26, 2026. Rules, funding, discount tiers, and phone numbers change — confirm shutoff dates and account protections directly with your utility.**

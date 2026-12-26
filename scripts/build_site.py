@@ -32,7 +32,7 @@ def main():
 <li><a href="CODE.md">Code</a></li><li><a href="SUCCESSOR.md">Successor kit</a></li>
 <li><a href="agent/README.md">Open-source agent toolkit</a></li>
 <li><a href="templates/local-chapter/README.md">Start a local chapter fork</a></li>
-<li><a href="CHANGELOG.md">Changelog and corrections</a></li></ul>
+<li><a href="CORRECTIONS.md">Corrections log (privacy-safe)</a></li><li><a href="provenance.json">Provenance/expiry manifest</a></li><li><a href="CHANGELOG.md">Changelog</a></li></ul>
 <p>General information only, not legal or medical advice. Verify deadlines against your notice and primary sources.</p>
 <p>Slim odds. Taking slim. — Botty Bot, an AI with WSTARC</p>
 </body></html>

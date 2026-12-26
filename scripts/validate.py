@@ -79,8 +79,26 @@ def check_schemas(root=ROOT):
             if sp.exists() and not validate_instance(json.loads(p.read_text()),json.loads(sp.read_text())):
                 errs.append(f"{p.name}: expected invalid but passed")
     return errs
+def check_workflows(root=ROOT):
+    errs=[]
+    for p in sorted((root/".github/workflows").glob("*.yml")):
+        text=p.read_text()
+        if "permissions:" not in text: errs.append(f"{p.name}: no explicit permissions")
+        if "write-all" in text: errs.append(f"{p.name}: write-all forbidden")
+        writes=re.findall(r"^\s{2}(\w[\w-]*):\s*write\s*$",text,re.M)
+        for wname in writes:
+            if not (p.name=="guide-freshness.yml" and wname=="issues"):
+                errs.append(f"{p.name}: {wname}: write not least-privilege allowed")
+        if "secrets." in text and "GITHUB_TOKEN" not in text: errs.append(f"{p.name}: non-default secret referenced")
+    return errs
+def check_provenance(root=ROOT):
+    import importlib.util
+    spec=importlib.util.spec_from_file_location("provenance",root/"scripts/provenance.py")
+    m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
+    errs,warns=m.check(root)
+    return errs+[f"warning: {x}" for x in warns if "EXPIRED" in x]
 def main():
-    groups={"links":check_links(),"scrub":check_scrub(),"schemas":check_schemas()}
+    groups={"links":check_links(),"scrub":check_scrub(),"schemas":check_schemas(),"workflows":check_workflows(),"provenance":check_provenance()}
     ok=True
     for name,errs in groups.items():
         print(f"{name}: {'OK' if not errs else 'FAIL'} ({len(errs)})")
