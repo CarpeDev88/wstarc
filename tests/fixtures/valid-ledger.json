@@ -1,0 +1,8 @@
+{
+  "date": "2026-12-26",
+  "category": "tenant",
+  "county": "Example",
+  "channel": "email",
+  "action": "sent triage",
+  "state": "sent"
+}

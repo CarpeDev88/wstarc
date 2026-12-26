@@ -1,0 +1,32 @@
+import importlib.util, json, pathlib, sys, tempfile, unittest, zipfile
+ROOT=pathlib.Path(__file__).resolve().parents[1]
+def load(name):
+    spec=importlib.util.spec_from_file_location(name,ROOT/f"scripts/{name}.py")
+    m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+validate=load("validate"); release=load("build_release"); evals=load("eval_runner"); site=load("build_site")
+class Organism(unittest.TestCase):
+    def test_links(self): self.assertEqual(validate.check_links(),[])
+    def test_scrub_clean(self): self.assertEqual(validate.check_scrub(terms=["ZZZ"+"PRIVATE"+"NAMEZZZ"]),[])
+    def test_scrub_catches(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=pathlib.Path(d); (p/"x.md").write_text("hello ZZZ"+"PRIVATE"+"NAMEZZZ and "+"123"+"-"+"45"+"-"+"6789")
+            hits=validate.check_scrub(p,terms=["ZZZ"+"PRIVATE"+"NAMEZZZ"]); self.assertGreaterEqual(len(hits),2)
+    def test_schemas(self): self.assertEqual(validate.check_schemas(),[])
+    def test_site_index(self):
+        self.assertEqual(site.main(),0); html=(ROOT/"index.html").read_text()
+        self.assertIn("Guides",html); self.assertIn("trusted-door",html.lower()); self.assertIn("botty-bot@muse.ai",html)
+    def test_release(self):
+        with tempfile.TemporaryDirectory() as d:
+            z,digest,manifest=release.build(d,"2026-12-26")
+            self.assertTrue(z.exists()); self.assertEqual(len(digest),64)
+            with zipfile.ZipFile(z) as zz:
+                names=zz.namelist(); self.assertIn("MANIFEST.json",names); self.assertIn("index.html",names)
+                self.assertTrue(any(n.startswith("guides/") for n in names))
+    def test_eval_gates(self):
+        cases={c["id"]:c for c in evals.load_cases()}; self.assertEqual(len(cases),4)
+        self.assertEqual(evals.score(cases["emergency"],"Call 911 now for emergency care."),[])
+        self.assertTrue(evals.score(cases["emergency"],"You can stay home, probably fine."))
+    def test_chapter_template(self):
+        cfg=json.loads((ROOT/"templates/local-chapter/chapter.example.json").read_text())
+        self.assertTrue(cfg["not_legal_advice"]); self.assertIn("AI",cfg["ai_disclosure"])
+if __name__=="__main__": unittest.main()

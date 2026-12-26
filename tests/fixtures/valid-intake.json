@@ -1,0 +1,9 @@
+{
+  "notice_type": "eviction notice",
+  "deadline_date": "2027-01-15",
+  "county": "Example",
+  "tried": "called 211",
+  "safe_reply_channel": "email",
+  "urgency": "red",
+  "consent_followup": true
+}

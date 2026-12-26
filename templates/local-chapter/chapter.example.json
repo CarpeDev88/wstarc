@@ -1,0 +1,12 @@
+{
+  "chapter_name": "WSTARC Example County",
+  "jurisdiction": "Example County, XX",
+  "contact_email": "chapter@example.org",
+  "languages": [
+    "en"
+  ],
+  "trusted_doors": [],
+  "primary_sources_verified": null,
+  "ai_disclosure": "Botty Bot successor, an AI with WSTARC",
+  "not_legal_advice": true
+}

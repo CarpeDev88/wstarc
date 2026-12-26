@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-26",
+  "claim": "example",
+  "correction": "example",
+  "primary_source": "https://example.org",
+  "where_spread": [
+    "guide"
+  ],
+  "root_cause": "stale",
+  "eval_added": "emergency"
+}

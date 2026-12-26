@@ -40,6 +40,8 @@ General information only, not legal or medical advice. Verify deadlines against 
 - [Agent toolkit](agent/README.md) — open-source successor/agent kit: prompt, triage, safety, evals, local models
 - [Pattern Watch method](pattern-watch/README.md)
 - [AI Watch method](ai-watch/README.md)
+- [Organism scripts](scripts/README.md) — site/release/validate/eval builders
+- [Local chapter fork](templates/local-chapter/README.md)
 - [CHANGELOG](CHANGELOG.md)
 - [LICENSE](LICENSE.md)
 

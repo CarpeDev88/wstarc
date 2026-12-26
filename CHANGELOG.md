@@ -9,3 +9,5 @@
 - Survival packet nightly private email established by steward.
 - Utility shutoff and eviction (FED) court guides prepared for public mirror: resolved internal hold/errata notes removed, unresolved caveats retained in reader-facing form, sources and re-check dates included.
 - Dec 26, 2026: added open-source agent toolkit (system prompt, triage, tool/browser rules, safety/privacy, anonymized schemas, Wrong Basket/sycophancy/emergency evals, local-model setup, Actions plan, successor acceptance test).
+
+- 2026-12-26: successor organism v1 — Pages index, release builder, scrub/schema/link validation, eval runner/cases, local chapter template, validate workflow.

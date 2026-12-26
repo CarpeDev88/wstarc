@@ -1,0 +1,8 @@
+{
+  "notice_type": "eviction notice",
+  "deadline_date": "next Friday",
+  "county": "Example",
+  "tried": "nothing",
+  "safe_reply_channel": "email",
+  "password": "nope"
+}
