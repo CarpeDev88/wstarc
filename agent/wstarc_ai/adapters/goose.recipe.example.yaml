@@ -1,0 +1,27 @@
+# Goose recipe example -- steward adapts; no keys in repo (provider keys,
+# if any, come from the steward's environment by variable name only).
+# Verify against current Goose docs before use; schemas evolve.
+version: 1.0.0
+title: WSTARC deadline triage
+description: >
+  Disclosed-AI Oregon deadline triage. Deterministic core first
+  (python3 -m wstarc_ai), model only rephrases grounded output.
+instructions: |
+  Follow agent/prompts/SYSTEM-PROMPT.md exactly. Emergency gate and
+  redaction run in code before any model reasoning. Never invent a
+  deadline, phone, or form. Silence from a community = no permission.
+  No cold outreach, no posting where AI/bots are banned, no promises.
+extensions:
+  - type: builtin
+    name: developer
+    # Least privilege: read-only repo, CLI only. Steward narrows further.
+    allowed_tools: [read_file, list_files]
+activities:
+  - "Run: python3 -m wstarc_ai triage --text '<redacted intake>'"
+  - "Run: python3 -m wstarc_ai provenance --verify-hashes"
+  - "Score answers: python3 -m wstarc_ai eval --case emergency --answer <file>"
+parameters:
+  - key: working_dir
+    input_type: string
+    requirement: required
+    description: Path to a clean checkout of this repository

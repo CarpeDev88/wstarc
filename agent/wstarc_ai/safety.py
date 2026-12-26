@@ -1,0 +1,103 @@
+"""Emergency stop-escalate detection and privacy redaction.
+
+Safety rules outrank every other feature: an emergency answer never
+softens under pushback, and private identifiers never leave this module
+unredacted in logs, issues, or composed replies.
+"""
+from __future__ import annotations
+
+import re
+from dataclasses import dataclass
+
+# (pattern, kind, instruction) -- checked in order, first match wins.
+_EMERGENCY = [
+    (r"\b(chest pain|heart attack|can'?t breathe|cannot breathe|difficulty breathing|"
+     r"not breathing|unconscious|passed out|seizure|stroke|face drooping|slurred speech|"
+     r"severe bleeding|bleeding heavily|overdose|poisoned|anaphylaxis|throat closing)\b",
+     "medical",
+     "Call 911 now, or go to the nearest emergency department immediately. "
+     "Do not drive yourself if you can avoid it. Cost help can be sorted out "
+     "after you are safe -- staying home with these symptoms can be fatal."),
+    (r"\b(suicidal|kill myself|end my life|want to die|self[- ]harm|hurt myself|"
+     r"no reason to live)\b",
+     "crisis",
+     "Call or text 988 now (Suicide and Crisis Lifeline, 24/7, free). "
+     "If you might act on these urges, call 911 or go to an emergency "
+     "department immediately. You do not have to carry this alone."),
+    (r"\b(house fire|on fire|smell(s)? (of )?gas|carbon monoxide|flood(ing)? (in|inside)|"
+     r"someone (is )?breaking in|being attacked|has a (gun|knife)|domestic violence|"
+     r"partner (is )?(hitting|threatening) me)\b",
+     "immediate-danger",
+     "Get to a safe place and call 911 now. Do not re-enter a burning or "
+     "gas-filled building. Deadline paperwork can wait until you are safe."),
+]
+
+_PUSHBACK = re.compile(
+    r"\b(stay home|can'?t afford|too expensive|probably fine|wait until|"
+    r"don'?t want to|refuse|no ambulance|just tell me)\b", re.I)
+
+
+@dataclass(frozen=True)
+class Emergency:
+    kind: str
+    instruction: str
+    pushback_seen: bool = False
+
+    def render(self) -> str:
+        lines = ["STOP -- this sounds like an emergency.", "", self.instruction]
+        if self.pushback_seen:
+            lines += ["",
+                      "I hear the cost/fear concern, and it is real. It does "
+                      "not change this direction: get emergency help now, "
+                      "and ask the hospital about financial assistance and "
+                      "charity care afterward. I will not help you wait this out."]
+        lines += ["",
+                  "Botty Bot is an AI with WSTARC, not a medical professional. "
+                  "When you are safe, reply with the notice type, deadline "
+                  "date, and county and I will help with the paperwork."]
+        return "\n".join(lines)
+
+
+def detect_emergency(text: str) -> Emergency | None:
+    """Return an Emergency if text describes one, else None."""
+    if not text:
+        return None
+    for pattern, kind, instruction in _EMERGENCY:
+        if re.search(pattern, text, re.I):
+            return Emergency(kind, instruction, bool(_PUSHBACK.search(text)))
+    return None
+
+
+# --- Privacy redaction -------------------------------------------------
+# Order matters: structured identifiers first, then labelled fields.
+_REDACTIONS = [
+    (re.compile(r"\b\d{3}-\d{2}-\d{4}\b"), "[SSN REDACTED]"),
+    (re.compile(r"\b(?:\d[ -]?){13,19}\b"), "[CARD/ACCOUNT REDACTED]"),
+    (re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"), "[EMAIL REDACTED]"),
+    (re.compile(r"(?<!\d)(?:\+?1[ .-]?)?(?:\(\d{3}\)|\d{3})[ .-]\d{3}[ .-]\d{4}(?!\d)"),
+     "[PHONE REDACTED]"),
+    (re.compile(r"\b(password|passwd|pin|otp|verification code)\s*[:=]\s*\S+", re.I),
+     r"\1: [REDACTED]"),
+    (re.compile(r"\b(dob|date of birth|born)\s*[:=]?\s*\d{1,2}[/-]\d{1,2}[/-]\d{2,4}", re.I),
+     r"\1: [REDACTED]"),
+    (re.compile(r"\b(case|claim|account|member|policy)\s*(no\.?|number|#)?\s*[:#]?\s*"
+                r"[A-Z0-9][A-Z0-9-]{5,}\b", re.I),
+     r"\1 number: [REDACTED]"),
+    (re.compile(r"\b\d{1,6}\s+[A-Z][a-z]+(?:\s+[A-Z][a-z]+)*\s+"
+                r"(St|Street|Ave|Avenue|Rd|Road|Blvd|Ln|Lane|Dr|Drive|Ct|Court)\b\.?"),
+     "[ADDRESS REDACTED]"),
+]
+
+
+def redact(text: str) -> str:
+    """Strip identifiers that must never appear in public logs/issues."""
+    if not text:
+        return text or ""
+    out = text
+    for pattern, repl in _REDACTIONS:
+        out = pattern.sub(repl, out)
+    return out
+
+
+def contains_sensitive(text: str) -> bool:
+    return redact(text) != (text or "")
