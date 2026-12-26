@@ -123,11 +123,37 @@ def check_site(root=ROOT):
     errs=[]; p=root/"index.html"
     if not p.exists(): return ["index.html missing"]
     h=p.read_text(errors="ignore")
-    for needle,label in [('<html lang="en">',"lang"),('name="description"',"meta description"),('rel="canonical"',"canonical"),('property="og:title"',"og title"),('application/ld+json',"json-ld"),('class="skip"',"skip link"),('<main id="main">',"main landmark"),('<header>',"header"),('<footer>',"footer"),('alt=',"image alt"),(':focus-visible',"focus style")]:
+    for needle,label in [('<html lang="en">',"lang"),('name="description"',"meta description"),('name="robots" content="index,follow"',"robots meta"),('rel="canonical"',"canonical"),('property="og:title"',"og title"),('property="og:image"',"og image"),('property="og:image:alt"',"og image alt"),('name="twitter:card" content="summary_large_image"',"twitter card"),('application/ld+json',"json-ld"),('class="skip"',"skip link"),('<main id="main">',"main landmark"),('<header>',"header"),('<footer>',"footer"),(':focus-visible',"focus style")]:
         if needle not in h: errs.append(f"index.html missing {label}")
     if len(re.findall(r"<h1[ >]",h))!=1: errs.append("index.html must have exactly one h1")
-    for f in ("robots.txt","sitemap.xml"):
+    # Regression: a deployment once rendered orphan img attributes as text
+    # (<header> src=...), while a loose alt= substring check still passed.
+    if re.search(r">\s*src\s*=",h): errs.append("index.html malformed image markup: orphan src attribute")
+    imgs=re.findall(r"<img\b[^>]*>",h,re.I)
+    if not imgs: errs.append("index.html missing img element")
+    for tag in imgs:
+        attrs=dict(re.findall(r'(\w[\w-]*)="([^"]*)"',tag))
+        for a in ("src","alt","width","height"):
+            if not attrs.get(a): errs.append(f"index.html img missing {a}")
+        src=attrs.get("src","")
+        if src and not re.match(r"(?:https?:|data:)",src) and not (root/src).exists(): errs.append(f"index.html img src missing file: {src}")
+        if attrs.get("width") and not attrs["width"].isdigit(): errs.append("index.html img width must be numeric")
+        if attrs.get("height") and not attrs["height"].isdigit(): errs.append("index.html img height must be numeric")
+    ids=re.findall(r'\bid="([^"]+)"',h)
+    if len(ids)!=len(set(ids)): errs.append("index.html duplicate ids")
+    levels=[int(x) for x in re.findall(r"<h([1-6])[ >]",h)]
+    if levels and (levels[0]!=1 or any(b>a+1 for a,b in zip(levels,levels[1:]))): errs.append("index.html heading order skips a level")
+    for text in re.findall(r"<a\b[^>]*>(.*?)</a>",h,re.I|re.S):
+        plain=re.sub(r"<[^>]+>","",text).strip().lower()
+        if plain in {"","click here","here","link","more"}: errs.append("index.html non-descriptive link text")
+    for f in ("robots.txt","sitemap.xml",".nojekyll"):
         if not (root/f).exists(): errs.append(f"{f} missing")
+    if (root/"sitemap.xml").exists():
+        sm=(root/"sitemap.xml").read_text(errors="ignore")
+        if ".md</loc>" in sm: errs.append("sitemap.xml must not submit raw Markdown URLs")
+        if "https://carpedev88.github.io/wstarc/</loc>" not in sm: errs.append("sitemap.xml missing canonical homepage")
+    if (root/"robots.txt").exists() and "Sitemap: https://carpedev88.github.io/wstarc/sitemap.xml" not in (root/"robots.txt").read_text(errors="ignore"):
+        errs.append("robots.txt missing sitemap declaration")
     return errs
 def main():
     groups={"links":check_links(),"scrub":check_scrub(),"schemas":check_schemas(),"workflows":check_workflows(),"provenance":check_provenance(),"site":check_site()}

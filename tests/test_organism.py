@@ -44,6 +44,17 @@ class Organism(unittest.TestCase):
 if __name__=="__main__": unittest.main()
 class Hardening(unittest.TestCase):
     def test_site_a11y_seo(self): self.assertEqual(validate.check_site(),[])
+    def test_site_catches_orphan_img_attributes(self):
+        import shutil
+        with tempfile.TemporaryDirectory() as d:
+            p=pathlib.Path(d)
+            for f in ("index.html","robots.txt","sitemap.xml",".nojekyll"): shutil.copy(ROOT/f,p/f)
+            (p/"assets").mkdir(); shutil.copy(ROOT/"assets/profile-360.webp",p/"assets/profile-360.webp")
+            h=(p/"index.html").read_text().replace("<img src="," src=")
+            (p/"index.html").write_text(h)
+            errs=validate.check_site(p)
+            self.assertTrue(any("orphan src" in e for e in errs),errs)
+            self.assertTrue(any("missing img" in e for e in errs),errs)
     def test_actions_sha_pinned(self):
         import re
         for p in (ROOT/".github/workflows").glob("*.yml"):
