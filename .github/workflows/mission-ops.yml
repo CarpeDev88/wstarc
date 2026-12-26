@@ -57,9 +57,9 @@ jobs:
       # via browser crawl of all 5 cited FTC pages). Excluded from lychee
       # only; re-verify FTC citations manually at each freshness review.
           args: >-
-            --no-progress --max-concurrency 8 --max-retries 2
+            --no-progress --max-concurrency 8 --max-retries 5
             --retry-wait-time 3 --timeout 20
-            --accept 200,204,206,403,429
+            --accept 200,202,204,206,403,429
             --exclude '^https://(www\.)?(consumer\.)?ftc\.gov/' './**/*.md'
           fail: true
           failIfEmpty: true
