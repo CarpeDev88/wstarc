@@ -10,8 +10,8 @@ import re
 from dataclasses import dataclass
 from datetime import date, timedelta
 
-_FORMATS = ("%Y-%m-%d", "%m/%d/%Y", "%m-%d-%Y", "%B %d, %Y", "%b %d, %Y",
-            "%d %B %Y", "%Y/%m/%d")
+_FORMATS = ("%Y-%m-%d", "%m/%d/%Y", "%m-%d-%Y", "%B %d, %Y", "%B %d %Y",
+            "%b %d, %Y", "%b %d %Y", "%d %B %Y", "%d %B, %Y", "%Y/%m/%d")
 _DATE_RE = re.compile(
     r"\b(\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4}|\d{1,2}-\d{1,2}-\d{4}|"
     r"(?:January|February|March|April|May|June|July|August|September|October|"
@@ -45,7 +45,13 @@ def find_dates(text: str) -> list[date]:
 
 
 def federal_holidays(year: int) -> set[date]:
-    """US federal holidays (observed weekday shifts not applied)."""
+    """US federal holidays including observed weekday shifts.
+
+    Fixed-date holidays falling Saturday are observed Friday; Sunday,
+    Monday. Adjacent-year shifts are included when the observed closure
+    falls in ``year`` (e.g. Jan. 1, 2028 Saturday -> Dec. 31, 2027).
+    Actual dates are retained too; weekend dates are already non-business.
+    """
     def nth_weekday(month: int, weekday: int, n: int) -> date:
         d = date(year, month, 1)
         offset = (weekday - d.weekday()) % 7
@@ -55,12 +61,24 @@ def federal_holidays(year: int) -> set[date]:
         d = date(year + (month == 12), month % 12 + 1, 1) - timedelta(days=1)
         return d - timedelta(days=(d.weekday() - weekday) % 7)
 
-    return {
-        date(year, 1, 1), nth_weekday(1, 0, 3), nth_weekday(2, 0, 3),
-        last_weekday(5, 0), date(year, 6, 19), date(year, 7, 4),
-        nth_weekday(9, 0, 1), nth_weekday(10, 0, 2), date(year, 11, 11),
-        nth_weekday(11, 3, 4), date(year, 12, 25),
+    holidays = {
+        nth_weekday(1, 0, 3), nth_weekday(2, 0, 3), last_weekday(5, 0),
+        nth_weekday(9, 0, 1), nth_weekday(10, 0, 2),
+        nth_weekday(11, 3, 4),
     }
+    for holiday_year in (year - 1, year, year + 1):
+        for month, day in ((1, 1), (6, 19), (7, 4), (11, 11), (12, 25)):
+            actual = date(holiday_year, month, day)
+            observed = actual
+            if actual.weekday() == 5:
+                observed -= timedelta(days=1)
+            elif actual.weekday() == 6:
+                observed += timedelta(days=1)
+            if actual.year == year:
+                holidays.add(actual)
+            if observed.year == year:
+                holidays.add(observed)
+    return holidays
 
 
 def is_business_day(d: date) -> bool:

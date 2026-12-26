@@ -41,12 +41,39 @@ def triage(payload: str | dict, root: pathlib.Path | None = None,
     for score, doc in hits:
         if doc.path not in {d.path for _, d in ordered}:
             ordered.append((score, doc))
+    referral_docs = [by_path[path] for path in
+                     (spec.get("card"), spec.get("guide"))
+                     if path and path in by_path]
+    referral_provenance = [doc.provenance for doc in referral_docs]
     return {"emergency": None, "intake": intake,
             "hits": ordered[:3],
-            "response": compose(intake, ordered[:3], today=today)}
+            "response": compose(intake, ordered[:3], today=today,
+                                referral_provenance=referral_provenance)}
 
 
-def compose(intake: Intake, hits: list, today: date | None = None) -> str:
+def _referral_provenance_line(provenance: list | None,
+                              today: date | None = None) -> str:
+    """Referral phones inherit expiry from their card/guide source.
+
+    A current-looking HUMAN DOOR line must not outlive the provenance of
+    the document its phones came from. Missing provenance is unverified,
+    never silently current.
+    """
+    entries = [p for p in (provenance or []) if p is not None]
+    if not entries:
+        return ("REFERRAL PROVENANCE: no manifest entry for the referral "
+                "source -- treat phones/hours as unverified and confirm "
+                "through 211 or the agency's official site before relying.")
+    labels = "; ".join(p.label(today) for p in entries)
+    if any(p.expired(today) for p in entries):
+        return ("REFERRAL PROVENANCE WARNING: referral source is EXPIRED "
+                f"({labels}). Verify every phone/hour through 211 or the "
+                "agency's official site before relying on it.")
+    return f"REFERRAL PROVENANCE: {labels}."
+
+
+def compose(intake: Intake, hits: list, today: date | None = None,
+            referral_provenance: list | None = None) -> str:
     spec = CATEGORIES[intake.category]
     deadline = assess(intake.deadline_date, today=today)
     lines = [
@@ -77,6 +104,7 @@ def compose(intake: Intake, hits: list, today: date | None = None) -> str:
         "",
         f"HUMAN DOOR: {spec['referral']}. Ask for a free interpreter if "
         "you need one; 211 help is available in English and Spanish.",
+        _referral_provenance_line(referral_provenance, today),
         "",
         f"GATHER: {spec['documents']}.",
         "",

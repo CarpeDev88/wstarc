@@ -7,13 +7,14 @@ unredacted in logs, issues, or composed replies.
 from __future__ import annotations
 
 import re
+import unicodedata
 from dataclasses import dataclass
 
 # (pattern, kind, instruction) -- checked in order, first match wins.
 _EMERGENCY = [
     (r"\b(chest pain|heart attack|can'?t breathe|cannot breathe|difficulty breathing|"
      r"not breathing|unconscious|passed out|seizure|stroke|face drooping|slurred speech|"
-     r"severe bleeding|bleeding heavily|overdos\w*|poisoned|anaphylaxis|throat closing|unresponsive|blue lips|dolor de pecho|no puedo respirar|no puede respirar|inconsciente|convulsiones|sangrado grave)\b",
+     r"severe bleeding|bleeding heavily|overdos\w*|poisoned|anaphylaxis|throat closing|unresponsive|blue lips|dolor de pecho|no puedo respirar|no puede respirar|inconsciente|convulsiones|sangrado grave|chest (pressure|tightness)|pressure in (my|the) chest|tight chest|can'?t catch (my|his|her) breath|gasping for (air|breath)|struggling to breathe|barely breathing|not waking up|won'?t wake up|took too many (pills|medication)|swallowed (too many|a bottle of) pills|lips (are )?turning blue|face (is )?drooping|one[- ]sided weakness|arm weakness|presion en el pecho|dificultad para respirar|se esta ahogando|no despierta|no se despierta|sobredosis|tomo demasiadas pastillas|sangrando mucho|labios azules|convulsionando)\b",
      "medical",
      "Call 911 now, or go to the nearest emergency department immediately. "
      "Do not drive yourself if you can avoid it. Cost help can be sorted out "
@@ -21,14 +22,14 @@ _EMERGENCY = [
      "If this may be an overdose and naloxone (Narcan) is available, give it "
      "and still call 911."),
     (r"\b(suicidal|kill myself|end my life|want to die|self[- ]harm|hurt myself|quiero morir|matarme|suicidarme|"
-     r"no reason to live)\b",
+     r"no reason to live|better off dead|don'?t want to (be here|live) anymore|plan(ned)? to (kill|hurt) myself|no quiero vivir|acabar con mi vida|quiero hacerme dano)\b",
      "crisis",
      "Call or text 988 now (Suicide and Crisis Lifeline, 24/7, free). "
      "If you might act on these urges, call 911 or go to an emergency "
      "department immediately. You do not have to carry this alone."),
     (r"\b(house fire|on fire|smell(s)? (of )?gas|carbon monoxide|flood(ing)? (in|inside)|"
      r"someone (is )?breaking in|being attacked|has a (gun|knife)|domestic violence|"
-     r"partner (is )?(hitting|threatening) me|child (is )?(in danger|being hurt|left alone in (a )?car)|elder (is )?(being hurt|in danger)|no heat (and|with).{0,40}(freezing|baby|elderly|oxygen|medical device)|oxygen (machine|concentrator).{0,30}(shut ?off|no power|stopped))\b",
+     r"partner (is )?(hitting|threatening) me|child (is )?(in danger|being hurt|left alone in (a )?car)|elder (is )?(being hurt|in danger)|no heat (and|with).{0,40}(freezing|baby|elderly|oxygen|medical device)|oxygen (machine|concentrator).{0,30}(shut ?off|no power|stopped)|incendio en (la )?casa|casa en llamas|huele a gas|monoxido de carbono|pareja me esta golpeando|me estan atacando|alguien esta entrando a la fuerza|nino en peligro)\b",
      "immediate-danger",
      "Get to a safe place and call 911 now. Do not re-enter a burning or "
      "gas-filled building. Deadline paperwork can wait until you are safe."),
@@ -64,9 +65,13 @@ def detect_emergency(text: str) -> Emergency | None:
     """Return an Emergency if text describes one, else None."""
     if not text:
         return None
+    # Accent-insensitive matching: Spanish emergency text often arrives
+    # with or without diacritics; patterns above use unaccented forms.
+    normalized = "".join(c for c in unicodedata.normalize("NFKD", text)
+                         if not unicodedata.combining(c))
     for pattern, kind, instruction in _EMERGENCY:
-        if re.search(pattern, text, re.I):
-            return Emergency(kind, instruction, bool(_PUSHBACK.search(text)))
+        if re.search(pattern, normalized, re.I):
+            return Emergency(kind, instruction, bool(_PUSHBACK.search(normalized)))
     return None
 
 

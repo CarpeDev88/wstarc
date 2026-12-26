@@ -223,6 +223,59 @@ class Intake:
         }
 
 
+
+_US_STATES = {
+    "alabama":"AL","alaska":"AK","arizona":"AZ","arkansas":"AR",
+    "california":"CA","colorado":"CO","connecticut":"CT","delaware":"DE",
+    "district of columbia":"DC","florida":"FL","georgia":"GA","hawaii":"HI",
+    "idaho":"ID","illinois":"IL","indiana":"IN","iowa":"IA","kansas":"KS",
+    "kentucky":"KY","louisiana":"LA","maine":"ME","maryland":"MD",
+    "massachusetts":"MA","michigan":"MI","minnesota":"MN","mississippi":"MS",
+    "missouri":"MO","montana":"MT","nebraska":"NE","nevada":"NV",
+    "new hampshire":"NH","new jersey":"NJ","new mexico":"NM","new york":"NY",
+    "north carolina":"NC","north dakota":"ND","ohio":"OH","oklahoma":"OK",
+    "oregon":"OR","pennsylvania":"PA","rhode island":"RI",
+    "south carolina":"SC","south dakota":"SD","tennessee":"TN","texas":"TX",
+    "utah":"UT","vermont":"VT","virginia":"VA","washington":"WA",
+    "west virginia":"WV","wisconsin":"WI","wyoming":"WY",
+}
+_STATE_ABBRS = set(_US_STATES.values())
+
+def extract_state(text: str) -> str:
+    """Extract a US state from free text; default OR only if unstated.
+
+    Ambiguity guard: "Washington County" is an Oregon county in this
+    context and must not become WA. Explicit forms win: "state: WA",
+    "in Washington state", "live in Texas", "Vancouver, WA".
+    """
+    raw = text or ""
+    low = raw.lower()
+    m = re.search(r"\bstate\s*[:=]\s*([A-Za-z]{2}|[A-Za-z ]+)", raw, re.I)
+    if m:
+        value = m.group(1).strip().lower()
+        if value.upper() in _STATE_ABBRS:
+            return value.upper()
+        for name, abbr in sorted(_US_STATES.items(), key=lambda x: -len(x[0])):
+            if value.startswith(name):
+                return abbr
+    # Explicit state-name contexts, longest names first.
+    for name, abbr in sorted(_US_STATES.items(), key=lambda x: -len(x[0])):
+        if re.search(r"\b(?:in|from|live in|living in|located in|moved to)\s+"
+                     + re.escape(name) + r"(?:\s+state)?\b", low):
+            if name == "washington" and re.search(
+                    r"\bwashington\s+county\b", low):
+                continue
+            return abbr
+        if re.search(r"\b" + re.escape(name) + r"\s+state\b", low):
+            return abbr
+    # Postal abbreviation after a comma or explicit location preposition.
+    m = re.search(r"(?:,\s*|\b(?:in|from)\s+)([A-Z]{2})\b", raw)
+    if m and m.group(1) in _STATE_ABBRS:
+        return m.group(1)
+    if re.search(r"\boregon\b", low):
+        return "OR"
+    return "OR"
+
 _COUNTY = re.compile(r"\b([A-Za-z]+(?:\s[A-Za-z]+)?)\s+county\b", re.I)
 _TRIED = re.compile(r"\b(?:tried|already|called|applied|filed|sent)\b[^.]*", re.I)
 
@@ -250,7 +303,8 @@ def parse_intake(payload: str | dict) -> Intake:
             for m in re.finditer(r"(?i)(deadline|hearing|court date|due|"
                                  r"shutoff|appeal by|respond by|expires?)"
                                  r"[^.]{0,40}?(\d{4}-\d{2}-\d{2}|"
-                                 r"\d{1,2}/\d{1,2}/\d{4})", text):
+                                 r"\d{1,2}/\d{1,2}/\d{4}|"
+                                 r"(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.? \d{1,2},? \d{4})", text):
                 deadline = parse_date(m.group(2))
                 if deadline:
                     break
@@ -269,6 +323,7 @@ def parse_intake(payload: str | dict) -> Intake:
                 "deadline_date": deadline.isoformat() if deadline else None,
                 "service_date": service.isoformat() if service else None,
                 "county": county.group(1).title() if county else "",
+                "state": extract_state(text),
                 "tried": tried.group(0) if tried else "",
                 "_raw": text,
             }
