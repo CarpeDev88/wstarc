@@ -128,6 +128,11 @@ class Deadline:
             return "amber"
         return "green"
 
+    @property
+    def act_by(self) -> date:
+        """Safety-margin action date: 2 business days before deadline."""
+        return add_business_days(self.deadline, -2)
+
     def describe(self) -> str:
         d, left = self.deadline.isoformat(), self.days_left
         if left < 0:
@@ -143,7 +148,8 @@ class Deadline:
             note = (" Note: that date falls on a weekend/holiday -- offices "
                     "may be closed and the controlling rule may shift it; "
                     "verify with the court/agency, do not assume an extension.")
-        return f"Deadline {d}: {when}. Urgency: {self.urgency.upper()}.{note}"
+        margin = (" Act today: inside the 2-business-day safety margin." if self.today >= self.act_by and left >= 0 else f" Safety margin: act by {self.act_by.isoformat()} (2 business days before), earlier if service/counting is uncertain.")
+        return f"Deadline {d}: {when}. Urgency: {self.urgency.upper()}.{margin}{note}"
 
 
 def assess(deadline: str | date | None, today: date | None = None) -> Deadline | None:

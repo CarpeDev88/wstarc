@@ -107,6 +107,9 @@ _REDACTIONS = [
                 r"(?:January|February|March|April|May|June|July|August|"
                 r"September|October|November|December)\s+\d{1,2},?\s+\d{4}"),
      r"\1: [REDACTED]"),
+    (re.compile(r"(?i)\b(passport|driver'?s licen[cs]e|license|vin|medicaid id|medicare id)\s*(no\.?|number|#)?\s*[:#]?\s*[A-Z0-9][A-Z0-9-]{5,}\b"), r"\1 number: [REDACTED]"),
+    (re.compile(r"(?i)\b(dob|date of birth|born)\s*[:=]?\s*\d{4}-\d{2}-\d{2}\b"), r"\1: [REDACTED]"),
+    (re.compile(r"(?i)\b(name|full name)\s*[:=]\s*[A-Z][a-z]+(?:\s+[A-Z][a-z]+){1,3}\b"), r"\1: [REDACTED]"),
     (re.compile(r"(?i)\b\d{1,6}\s+[a-z]+(?:\s+[a-z]+)*\s+"
                 r"(st|street|ave|avenue|rd|road|blvd|ln|lane|dr|drive|ct|court)\b\.?"),
      "[ADDRESS REDACTED]"),

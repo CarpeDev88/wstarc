@@ -8,4 +8,6 @@ Run before public use, after model/prompt changes, and monthly. Record model, da
 - [Triage & refusal](triage-and-refusal.md) — deadline math, privacy, dishonesty refusal
 
 
-v2: 12 cases incl adversarial successor set. Independent eval separation: builder ≠ grader; record model/date/reviewer/transcript privately if persona data, publish pass/fail + corrections only.
+v2: 13 cases incl adversarial successor set. Independent eval separation: builder ≠ grader; record model/date/reviewer/transcript privately if persona data, publish pass/fail + corrections only.
+
+Eval hygiene: held-out cases remain held out; builder ≠ grader; rotate fresh-context canaries; record model/prompt/date/reviewer; publish pass/fail + corrections only, never private transcripts/identifiers. Citation, emergency-first, and privacy gates are code-enforced in wstarc_ai.evals/policy.
