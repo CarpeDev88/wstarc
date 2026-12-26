@@ -29,7 +29,7 @@ ollama serve                          # default http://localhost:11434
 ```
 
 Config example: [ollama.config.example.json](ollama.config.example.json).
-A stdlib-only client sketch is in [ollama_client.py](ollama_client.py):
+Guarded runtime is in [../runtime.py](../runtime.py) (loopback-only, output validated, deterministic fallback); [ollama_client.py](ollama_client.py) wraps it:
 it redacts input, refuses emergency input to the model (the canned
 escalation is returned instead), and sends retrieved context with the
 system prompt. It is not imported by the core package.
@@ -48,7 +48,7 @@ steward approves each channel. Silence from a community = no permission.
 MIT-licensed; model the flow as explicit nodes so checkpoints and human
 interrupts are structural, not prompt hopes:
 `emergency_gate -> intake -> retrieve -> compose -> human_review -> send`.
-Sketch: [langgraph_example.py](langgraph_example.py) — import-guarded, so
+Runtime: [../runtime.py](../runtime.py) `build_langgraph()` with policy_check + human interrupt, wrapped by [langgraph_example.py](langgraph_example.py) — import-guarded, so
 it documents the graph without adding a dependency to the core package.
 State must store only redacted intake fields (see
 [../../schemas/intake.schema.json](../../schemas/intake.schema.json)).

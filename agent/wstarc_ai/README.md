@@ -41,6 +41,10 @@ python3 -m wstarc_ai provenance --verify-hashes
 python3 -m wstarc_ai eval --list
 python3 -m wstarc_ai eval --case emergency --answer answer.txt
 
+# Issue triage decision + draft policy check
+python3 -m wstarc_ai issue --title "Correction: phone wrong" --template correction
+python3 -m wstarc_ai policy --text "Botty Bot, an AI with WSTARC. Not legal advice. Call 211."
+
 # Tests
 python3 -m unittest discover -s wstarc_ai/tests -v
 ```
@@ -56,7 +60,10 @@ python3 -m unittest discover -s wstarc_ai/tests -v
 | `provenance.py` | `provenance.json` expiry/hash check; expired = re-verify first |
 | `compose.py` | One next step + say-this script + human referral + uncertainty |
 | `evals.py` | Score answers against `agent/evals/cases/*.json` |
-| `cli.py` | `triage / search / deadline / redact / provenance / eval` |
+| `policy.py` | Injection scan + proposal validation, fail closed, human review always |
+| `issue_triage.py` | Deterministic GitHub labels + one routing comment, no public advice |
+| `runtime.py` | Guarded optional Ollama (loopback, output-validated) + LangGraph interrupt; core never imports it |
+| `cli.py` | `triage / search / deadline / redact / provenance / eval / issue / policy` |
 
 Pipeline: **emergency gate → redact → intake → classify → retrieve →
 compose**. Category guide/card always lead the reading list; BM25 adds
@@ -70,6 +77,8 @@ Ollama (local, preferred), Goose, and LangGraph wiring — config examples
 only, **no keys in this repo**, safety gates always run in code first.
 GitHub issue-triage design (least privilege):
 [adapters/GITHUB-ISSUE-TRIAGE.md](adapters/GITHUB-ISSUE-TRIAGE.md).
+
+Audit record: [AUDIT-2026-12-26.md](AUDIT-2026-12-26.md).
 
 ## Limits, honestly
 

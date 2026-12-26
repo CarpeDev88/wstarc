@@ -25,6 +25,8 @@ from .deadlines import add_business_days, assess, parse_date
 from .evals import load_cases, score
 from .provenance import check as provenance_check
 from .retrieval import Index, repo_root
+from .issue_triage import triage_issue
+from .policy import validate_proposal
 from .safety import redact
 
 
@@ -114,6 +116,27 @@ def cmd_eval(args) -> int:
     return 0 if not fails else 1
 
 
+def cmd_issue(args) -> int:
+    body = pathlib.Path(args.body_file).read_text(encoding="utf-8") \
+        if args.body_file else ""
+    d = triage_issue(args.title, body, template=args.template or "")
+    print(json.dumps({"labels": d.labels, "comment": d.comment,
+                      "emergency": d.emergency,
+                      "injection_flagged": d.injection_flagged,
+                      "privacy_flagged": d.privacy_flagged}, indent=2))
+    return 0
+
+
+def cmd_policy(args) -> int:
+    text = _read_payload(args)
+    d = validate_proposal(text, channel=args.channel)
+    print(json.dumps({"allowed_to_human_review": d.allowed,
+                      "reasons": d.reasons,
+                      "requires_human_review": d.requires_human_review,
+                      "emergency": d.emergency}, indent=2))
+    return 0 if d.allowed else 1
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="wstarc_ai",
@@ -155,6 +178,18 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--case")
     p.add_argument("--answer", help="answer text file (default stdin)")
     p.set_defaults(func=cmd_eval)
+
+    p = sub.add_parser("issue", help="deterministic GitHub issue triage decision")
+    p.add_argument("--title", required=True)
+    p.add_argument("--body-file")
+    p.add_argument("--template", default="")
+    p.set_defaults(func=cmd_issue)
+
+    p = sub.add_parser("policy", help="validate a drafted outbound text")
+    p.add_argument("--text")
+    p.add_argument("--json", help=argparse.SUPPRESS)
+    p.add_argument("--channel", default="public")
+    p.set_defaults(func=cmd_policy)
 
     args = parser.parse_args(argv)
     return args.func(args)

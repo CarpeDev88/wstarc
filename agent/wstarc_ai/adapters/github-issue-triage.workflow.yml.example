@@ -29,6 +29,7 @@ jobs:
           # Redact before anything is printed to public logs.
           SAFE_TITLE="$(printf '%s' "$ISSUE_TITLE" | python3 -m wstarc_ai redact)"
           echo "Redacted title: $SAFE_TITLE"
-          # Steward extends: classify -> gh issue edit --add-label,
-          # emergency gate -> canned 911/988 comment, provenance check.
+          # Deterministic decision only; steward applies labels/comment
+          # after review. Issue body via env/file, never shell-interpolated.
+          python3 -m wstarc_ai issue --title "$SAFE_TITLE" --template correction
           python3 -m wstarc_ai provenance || true
