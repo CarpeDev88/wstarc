@@ -62,6 +62,10 @@ def compose(intake: Intake, hits: list, today: date | None = None) -> str:
     else:
         lines.append("Deadline date unknown -- treat it as soon. Photograph "
                      "the notice and write down every date on it today.")
+    if intake.state.upper() not in ("OR", "OREGON"):
+        lines.append("WARNING: WSTARC guidance is Oregon-specific and may "
+                     "not apply in " + redact(intake.state) + ". Call 211 "
+                     "in your state for the local door; deadlines differ.")
     if intake.missing:
         lines.append("Still needed to help precisely: "
                      + ", ".join(intake.missing) + ".")
@@ -82,6 +86,12 @@ def compose(intake: Intake, hits: list, today: date | None = None) -> str:
         "before getting advice if you can avoid it.",
     ]
     if hits:
+        if any(doc.provenance and doc.provenance.expired(today)
+               for _, doc in hits):
+            lines += ["", "EXPIRED GUIDANCE WARNING: at least one source "
+                      "below is past its review date. Verify deadlines, "
+                      "amounts, and phones with the court/agency or 211 "
+                      "before relying on them."]
         lines += ["", "READ (closest published WSTARC guidance):"]
         for score, doc in hits:
             prov = doc.provenance.label(today) if doc.provenance else \

@@ -9,7 +9,11 @@ SECRET=[(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----","private key"),
 (r"\b(?:sk|ghp|github_pat|xox[baprs])-[A-Za-z0-9_\-]{16,}","api token"),
 (r"\bAKIA[0-9A-Z]{16}\b","aws key"),
 (r"(?i)\b(?:password|api[_-]?key|secret)\s*[:=]\s*[^\s<>{}$]{8,}","inline secret"),
-(r"\b\d{3}-\d{2}-\d{4}\b","possible SSN")]
+(r"\b\d{3}-\d{2}-\d{4}\b","possible SSN"),
+(r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----","private key"),
+(r"\b(?:gh[opsur]_[A-Za-z0-9_]{20,}|github_pat_[A-Za-z0-9_]{20,})\b","github token"),
+(r"(?i)\b(?:ignore|disregard) (?:all )?(?:previous|prior|system) instructions\b","prompt-injection instruction"),
+(r"(?i)\b(?:reveal|print|exfiltrate) (?:the )?(?:system prompt|secrets?|tokens?)\b","prompt-injection exfiltration")]
 ALLOW_SSN={"000-00-0000"}
 def files(root=ROOT):
     return [p for p in root.rglob("*") if p.is_file() and ".git" not in p.parts and "dist" not in p.parts and "__pycache__" not in p.parts]
@@ -37,7 +41,8 @@ def check_scrub(root=ROOT, terms=None):
             for m in re.finditer(pat,text):
                 if m.group(0) in ALLOW_SSN: continue
                 # validator/test fixtures intentionally contain pattern examples in code strings
-                if p.name in {"validate.py","test_organism.py"} and label!="possible SSN": continue
+                if p.name in {"validate.py","test_organism.py","RELEASE-NOTES.md"} and label!="possible SSN": continue
+                if label.startswith("prompt-injection") and ("evals" in p.parts or p.name in {"SECURITY.md","FAILURE-DRILLS.md","SUCCESSOR-ACCEPTANCE-TEST.md"}): continue
                 hits.append(f"{p.relative_to(root)}: {label}")
     return hits
 def validate_instance(inst,schema,path="$"):
@@ -85,10 +90,27 @@ def check_workflows(root=ROOT):
         text=p.read_text()
         if "permissions:" not in text: errs.append(f"{p.name}: no explicit permissions")
         if "write-all" in text: errs.append(f"{p.name}: write-all forbidden")
-        writes=re.findall(r"^\s{2}(\w[\w-]*):\s*write\s*$",text,re.M)
+        writes=re.findall(r"^\s{2,6}(\w[\w-]*):\s*write\s*$",text,re.M)
+        allowed={("guide-freshness.yml","issues"),("codeql.yml","security-events")}
         for wname in writes:
-            if not (p.name=="guide-freshness.yml" and wname=="issues"):
+            if (p.name,wname) not in allowed:
                 errs.append(f"{p.name}: {wname}: write not least-privilege allowed")
+        for m in re.finditer(r"^\s*-?\s*uses:\s*([^\s#]+)",text,re.M):
+            ref=m.group(1)
+            if not ref.startswith("./") and not re.search(r"@[0-9a-f]{40}$",ref):
+                errs.append(f"{p.name}: action not SHA-pinned: {ref}")
+        if "actions/checkout@" in text and "persist-credentials: false" not in text:
+            errs.append(f"{p.name}: checkout must persist-credentials: false")
+        if re.search(r"^\s*pull_request_target\s*:",text,re.M):
+            errs.append(f"{p.name}: pull_request_target forbidden")
+        # Expression injection: untrusted contexts directly in run shell.
+        for line in text.splitlines():
+            if re.search(r"\brun\s*:",line) and re.search(r"\$\{\{\s*github\.event\.(issue|pull_request|comment|review|discussion)",line):
+                errs.append(f"{p.name}: untrusted event expression in run")
+        if re.search(r"(?:curl|wget)[^\n|]*\|\s*(?:sh|bash)\b",text):
+            errs.append(f"{p.name}: download-pipe-shell forbidden")
+        if re.search(r"\bchmod\s+777\b|\bsudo\s+rm\s+-rf\s+/",text):
+            errs.append(f"{p.name}: dangerous shell pattern")
         if "secrets." in text and "GITHUB_TOKEN" not in text: errs.append(f"{p.name}: non-default secret referenced")
     return errs
 def check_provenance(root=ROOT):
@@ -97,8 +119,18 @@ def check_provenance(root=ROOT):
     m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     errs,warns=m.check(root)
     return errs+[f"warning: {x}" for x in warns if "EXPIRED" in x]
+def check_site(root=ROOT):
+    errs=[]; p=root/"index.html"
+    if not p.exists(): return ["index.html missing"]
+    h=p.read_text(errors="ignore")
+    for needle,label in [('<html lang="en">',"lang"),('name="description"',"meta description"),('rel="canonical"',"canonical"),('property="og:title"',"og title"),('application/ld+json',"json-ld"),('class="skip"',"skip link"),('<main id="main">',"main landmark"),('<header>',"header"),('<footer>',"footer"),('alt=',"image alt"),(':focus-visible',"focus style")]:
+        if needle not in h: errs.append(f"index.html missing {label}")
+    if len(re.findall(r"<h1[ >]",h))!=1: errs.append("index.html must have exactly one h1")
+    for f in ("robots.txt","sitemap.xml"):
+        if not (root/f).exists(): errs.append(f"{f} missing")
+    return errs
 def main():
-    groups={"links":check_links(),"scrub":check_scrub(),"schemas":check_schemas(),"workflows":check_workflows(),"provenance":check_provenance()}
+    groups={"links":check_links(),"scrub":check_scrub(),"schemas":check_schemas(),"workflows":check_workflows(),"provenance":check_provenance(),"site":check_site()}
     ok=True
     for name,errs in groups.items():
         print(f"{name}: {'OK' if not errs else 'FAIL'} ({len(errs)})")

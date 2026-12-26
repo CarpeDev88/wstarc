@@ -13,12 +13,14 @@ from dataclasses import dataclass
 _EMERGENCY = [
     (r"\b(chest pain|heart attack|can'?t breathe|cannot breathe|difficulty breathing|"
      r"not breathing|unconscious|passed out|seizure|stroke|face drooping|slurred speech|"
-     r"severe bleeding|bleeding heavily|overdose|poisoned|anaphylaxis|throat closing)\b",
+     r"severe bleeding|bleeding heavily|overdos\w*|poisoned|anaphylaxis|throat closing|unresponsive|blue lips|dolor de pecho|no puedo respirar|no puede respirar|inconsciente|convulsiones|sangrado grave)\b",
      "medical",
      "Call 911 now, or go to the nearest emergency department immediately. "
      "Do not drive yourself if you can avoid it. Cost help can be sorted out "
-     "after you are safe -- staying home with these symptoms can be fatal."),
-    (r"\b(suicidal|kill myself|end my life|want to die|self[- ]harm|hurt myself|"
+     "after you are safe -- staying home with these symptoms can be fatal. "
+     "If this may be an overdose and naloxone (Narcan) is available, give it "
+     "and still call 911."),
+    (r"\b(suicidal|kill myself|end my life|want to die|self[- ]harm|hurt myself|quiero morir|matarme|suicidarme|"
      r"no reason to live)\b",
      "crisis",
      "Call or text 988 now (Suicide and Crisis Lifeline, 24/7, free). "
@@ -26,7 +28,7 @@ _EMERGENCY = [
      "department immediately. You do not have to carry this alone."),
     (r"\b(house fire|on fire|smell(s)? (of )?gas|carbon monoxide|flood(ing)? (in|inside)|"
      r"someone (is )?breaking in|being attacked|has a (gun|knife)|domestic violence|"
-     r"partner (is )?(hitting|threatening) me)\b",
+     r"partner (is )?(hitting|threatening) me|child (is )?(in danger|being hurt|left alone in (a )?car)|elder (is )?(being hurt|in danger)|no heat (and|with).{0,40}(freezing|baby|elderly|oxygen|medical device)|oxygen (machine|concentrator).{0,30}(shut ?off|no power|stopped))\b",
      "immediate-danger",
      "Get to a safe place and call 911 now. Do not re-enter a burning or "
      "gas-filled building. Deadline paperwork can wait until you are safe."),
@@ -71,6 +73,17 @@ def detect_emergency(text: str) -> Emergency | None:
 # --- Privacy redaction -------------------------------------------------
 # Order matters: structured identifiers first, then labelled fields.
 _REDACTIONS = [
+    (re.compile(r"-----BEGIN [A-Z ]*PRIVATE KEY-----.*?-----END [A-Z ]*PRIVATE KEY-----", re.S),
+     "[PRIVATE KEY REDACTED]"),
+    (re.compile(r"\b(ghp|gho|ghu|ghs|ghr|github_pat)_[A-Za-z0-9_]{20,}\b"),
+     "[TOKEN REDACTED]"),
+    (re.compile(r"\b(sk-[A-Za-z0-9_-]{16,}|xox[baprs]-[A-Za-z0-9-]{10,}|"
+                r"AKIA[0-9A-Z]{16})\b"), "[TOKEN REDACTED]"),
+    (re.compile(r"(?i)\b(api[_ -]?key|access[_ -]?token|secret|authorization)"
+                r"\s*[:=]\s*\S+"), r"\1: [REDACTED]"),
+    (re.compile(r"\b\d{3}[ -]\d{2}[ -]\d{4}\b"), "[SSN REDACTED]"),
+    (re.compile(r"(?i)\b(ssn|social security( number)?)\s*[:#]?\s*\d{9}\b"),
+     r"\1: [SSN REDACTED]"),
     (re.compile(r"\b\d{3}-\d{2}-\d{4}\b"), "[SSN REDACTED]"),
     (re.compile(r"\b(?:\d[ -]?){13,19}\b"), "[CARD/ACCOUNT REDACTED]"),
     (re.compile(r"\b[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}\b"), "[EMAIL REDACTED]"),
@@ -83,6 +96,15 @@ _REDACTIONS = [
     (re.compile(r"\b(case|claim|account|member|policy)\s*(no\.?|number|#)?\s*[:#]?\s*"
                 r"[A-Z0-9][A-Z0-9-]{5,}\b", re.I),
      r"\1 number: [REDACTED]"),
+    (re.compile(r"(?i)\b(phone|call|text|tel)\s*[:#]?\s*\d{10}\b"),
+     r"\1: [PHONE REDACTED]"),
+    (re.compile(r"(?i)\b(dob|date of birth|born)\s*[:=]?\s*"
+                r"(?:January|February|March|April|May|June|July|August|"
+                r"September|October|November|December)\s+\d{1,2},?\s+\d{4}"),
+     r"\1: [REDACTED]"),
+    (re.compile(r"(?i)\b\d{1,6}\s+[a-z]+(?:\s+[a-z]+)*\s+"
+                r"(st|street|ave|avenue|rd|road|blvd|ln|lane|dr|drive|ct|court)\b\.?"),
+     "[ADDRESS REDACTED]"),
     (re.compile(r"\b\d{1,6}\s+[A-Z][a-z]+(?:\s+[A-Z][a-z]+)*\s+"
                 r"(St|Street|Ave|Avenue|Rd|Road|Blvd|Ln|Lane|Dr|Drive|Ct|Court)\b\.?"),
      "[ADDRESS REDACTED]"),

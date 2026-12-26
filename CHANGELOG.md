@@ -12,3 +12,4 @@
 
 - 2026-12-26: successor organism v1 — Pages index, release builder, scrub/schema/link validation, eval runner/cases, local chapter template, validate workflow.
 - 2026-12-26: successor organism v2 from other-AI feedback — provenance/expiry manifest (19 guides/cards, hash-sealed), privacy-safe corrections log, 8 adversarial successor evals (12 total), failure drills, least-privilege workflow audit in validator, independent-eval separation.
+- 2026-12-26 hardening staging: SHA-pinned Actions, CODEOWNERS, Dependabot, CodeQL, branch-rules doc, stronger scrub/injection validator, accessible/SEO Pages + robots/sitemap, release notes draft.

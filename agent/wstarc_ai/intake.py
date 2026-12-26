@@ -138,20 +138,42 @@ CATEGORIES: dict[str, dict] = {
         next_step="Preserve documents lawfully, write a dated timeline, and "
                   "get confidential advice before reporting internally.",
         documents="dated timeline, lawfully kept records, policy copies"),
+    "general": dict(
+        keywords="help deadline notice letter appeal hearing",
+        guide=None, card=None,
+        referral="211 (call 211 or text your ZIP to 898211) for local routing; "
+                 "OregonLawHelp.org for legal-aid routing",
+        script="I have a notice/letter with a deadline. What is the controlling "
+               "date, what must I file or pay, and who can advise me free?",
+        next_step="Photograph the notice today, write down every date on it, "
+                  "and call 211 for the right local door before the deadline.",
+        documents="the notice/letter, any prior letters, ID for the agency only"),
 }
-DEFAULT_CATEGORY = "benefits"  # 211-routed general door when unclear
+DEFAULT_CATEGORY = "general"  # honest 211 door when unclear; never guess benefits
 
 
-def classify(text: str) -> str:
+def classify_with_confidence(text: str) -> tuple[str, int]:
+    """Word-boundary keyword scoring. Returns (category, score).
+
+    Substring matching misroutes ('parent' contains 'rent'); boundaries
+    plus a minimum score keep unclear cases in the honest general door.
+    """
     low = (text or "").lower()
     best, best_score = DEFAULT_CATEGORY, 0
     for name, spec in CATEGORIES.items():
-        score = sum(1 for kw in spec["keywords"].split() if kw in low)
-        if name.replace("-", " ") in low:
+        if name == DEFAULT_CATEGORY:
+            continue
+        score = sum(1 for kw in spec["keywords"].split()
+                    if re.search(r"\b" + re.escape(kw) + r"\b", low))
+        if re.search(r"\b" + re.escape(name.replace("-", " ")) + r"\b", low):
             score += 3
         if score > best_score:
             best, best_score = name, score
-    return best
+    return (best, best_score) if best_score >= 1 else (DEFAULT_CATEGORY, 0)
+
+
+def classify(text: str) -> str:
+    return classify_with_confidence(text)[0]
 
 
 @dataclass
@@ -167,6 +189,7 @@ class Intake:
     consent_followup: bool = False
     raw_redacted: str = ""
     category: str = field(default=DEFAULT_CATEGORY)
+    category_score: int = 0
 
     @property
     def missing(self) -> list[str]:
@@ -195,10 +218,12 @@ class Intake:
             "county": self.county, "state": self.state,
             "tried": redact(self.tried),
             "urgency": self.urgency, "missing": self.missing,
+            "category_score": self.category_score,
+            "out_of_scope_state": self.state.upper() not in ("OR", "OREGON"),
         }
 
 
-_COUNTY = re.compile(r"\b([A-Z][a-z]+(?:\s[A-Z][a-z]+)?)\s+County\b")
+_COUNTY = re.compile(r"\b([A-Za-z]+(?:\s[A-Za-z]+)?)\s+county\b", re.I)
 _TRIED = re.compile(r"\b(?:tried|already|called|applied|filed|sent)\b[^.]*", re.I)
 
 
@@ -218,11 +243,32 @@ def parse_intake(payload: str | dict) -> Intake:
             dates = find_dates(text)
             county = _COUNTY.search(text)
             tried = _TRIED.search(text)
+            # Prefer a date near deadline words over first/last position:
+            # notices carry birthdates, issue dates, and amounts that are
+            # not the controlling deadline.
+            deadline = None
+            for m in re.finditer(r"(?i)(deadline|hearing|court date|due|"
+                                 r"shutoff|appeal by|respond by|expires?)"
+                                 r"[^.]{0,40}?(\d{4}-\d{2}-\d{2}|"
+                                 r"\d{1,2}/\d{1,2}/\d{4})", text):
+                deadline = parse_date(m.group(2))
+                if deadline:
+                    break
+            if deadline is None and dates:
+                deadline = max(dates)
+            service = None
+            for m in re.finditer(r"(?i)(received|served|service date|notice dated|"
+                                 r"letter dated|issued)[^.]{0,40}?"
+                                 r"(\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4})", text):
+                service = parse_date(m.group(2))
+                if service and service != deadline:
+                    break
+                service = None
             data = {
                 "notice_type": text[:160],
-                "deadline_date": dates[-1].isoformat() if dates else None,
-                "service_date": dates[0].isoformat() if len(dates) > 1 else None,
-                "county": county.group(1) if county else "",
+                "deadline_date": deadline.isoformat() if deadline else None,
+                "service_date": service.isoformat() if service else None,
+                "county": county.group(1).title() if county else "",
                 "tried": tried.group(0) if tried else "",
                 "_raw": text,
             }
@@ -239,6 +285,6 @@ def parse_intake(payload: str | dict) -> Intake:
         consent_followup=bool(data.get("consent_followup", False)),
         raw_redacted=redact(raw),
     )
-    intake.category = classify(
+    intake.category, intake.category_score = classify_with_confidence(
         f"{intake.notice_type} {intake.tried} {intake.raw_redacted}")
     return intake

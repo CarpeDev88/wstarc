@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://carpedev88.github.io/wstarc/sitemap.xml
