@@ -91,7 +91,7 @@ def check_workflows(root=ROOT):
         if "permissions:" not in text: errs.append(f"{p.name}: no explicit permissions")
         if "write-all" in text: errs.append(f"{p.name}: write-all forbidden")
         writes=re.findall(r"^\s{2,6}(\w[\w-]*):\s*write\s*$",text,re.M)
-        allowed={("guide-freshness.yml","issues"),("codeql.yml","security-events")}
+        allowed={("guide-freshness.yml","issues"),("codeql.yml","security-events"),("mission-ops.yml","issues"),("issue-triage.yml","issues"),("discussion-routing.yml","discussions")}
         for wname in writes:
             if (p.name,wname) not in allowed:
                 errs.append(f"{p.name}: {wname}: write not least-privilege allowed")

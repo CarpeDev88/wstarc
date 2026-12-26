@@ -6,3 +6,4 @@
 - `python3 scripts/eval_runner.py --init` — write eval checklist; `--case emergency --answer file.txt` — keyword-gate score (floor, not judgment).
 - `python3 -m unittest discover -s tests -v` — full local test suite.
 No secrets, no network, stdlib only.
+- `python3 scripts/mission_ops.py health|issue-event|discussion-event|failure|recover|freshness-issue` — deterministic always-working automation; see `docs/ALWAYS-WORKING.md`.
