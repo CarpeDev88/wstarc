@@ -1,20 +1,19 @@
 # Benefits denial / cut / renewal — protect the hearing clock
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `ead411282b2758ba…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `74cea94b593f1e96…`
 <!-- wstarc-provenance:end -->
-
 
 **WSTARC deadline card — Oregon — verified Dec 26, 2026. Print one page; recheck phones before reprinting.**
 
 ## First 15 minutes
 1. Photograph the notice. Circle: program (SNAP/TANF/ERDC/OHP), decision date, effective date, **appeal/hearing deadline**, reason, verification requested.
-2. Ask immediately: **“How do I request a fair hearing, and can benefits continue while I appeal?”** Deadlines and continuing-benefit rules differ by program — do not guess from another program.
+2. Ask immediately: **“How do I request a fair hearing, and can benefits continue while I appeal?”** Continuing benefits usually require asking within about **10 days** (exact trigger varies) — ask today, do not wait for the hearing deadline. Medical-eligibility hearing requests are generally **90 days from receipt** of the notice; CCO service appeals are much shorter (**60 days** to the CCO). Deadlines differ by program — do not guess from another program.
 3. Keep proof of every submission (screenshot, fax confirmation, stamped copy, name/date of worker).
 
 ## Call today
 - **ODHS ONE Customer Service 800-699-9075** (Mon–Fri 7am–6pm PT, relay welcome; interpreters) — SNAP, TANF, child care, OHP eligibility/renewals. ONE login help: **833-978-1073**.
 - **OHP Client Services 800-273-0557** (Mon–Fri 8am–5pm PT) — coverage/CCO problems, bills, complaints.
-- **Oregon Public Benefits Hotline 1-800-530-5292** — free legal advice from legal aid on public benefits (Legal Aid Services of Oregon listing).
+- **Oregon Public Benefits Hotline 1-800-520-5292** — free legal advice from legal aid on public benefits.
 - **211 / 866-698-6155**, text ZIP **898211** — food, rent, utility, local application help.
 
 ## Scam warning

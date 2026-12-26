@@ -1,8 +1,7 @@
 # Tenant / eviction notice — act on the date, not the fear
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `58d414650ae5ed16…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `1eb6afa7b0652a87…`
 <!-- wstarc-provenance:end -->
-
 
 **WSTARC deadline card — Oregon — verified Dec 26, 2026. Print one page; recheck phones before reprinting.**
 
@@ -10,6 +9,7 @@
 1. **Photograph every page** of the notice/court papers. Write down: date received/how delivered, cure or move-out date, court date/time, case number, county.
 2. **Court papers are different from a landlord notice.** Do not ignore either. Do not sign a move-out/payment agreement or move out on a verbal promise before getting advice if you can avoid it.
 3. Keep rent receipts, lease, texts/emails, repair requests, photos. Do not withhold rent or change locks without legal advice.
+4. **Court case:** your written **Answer is generally due the same day as first appearance** — bring lease, notice, receipts, and ask about the $88 trial-demand fee or fee waiver/deferral that day.
 
 ## Call today
 - **Eviction court case:** Oregon Law Center **Eviction Defense Project 888-585-9638** — free help for eligible low-income tenants statewide; have case number + hearing date. In most cases contact at least **48 business hours before first appearance / 72 hours before trial**.

@@ -1,8 +1,7 @@
 # Unemployment denial — 20 days can decide it
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `274e5ed7ee7a3e40…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `ccd239dd628ceff1…`
 <!-- wstarc-provenance:end -->
-
 
 **WSTARC deadline card — Oregon — verified Dec 26, 2026. Print one page; recheck phones before reprinting.**
 
@@ -14,7 +13,7 @@
 ## Call / file today
 - **OED 1-877-345-3484** (1-877-FILE-4-UI), Mon–Fri 9am–4pm; interpreters/accommodations, TTY 711. Frances Online in English/Spanish.
 - **Appeal hearing request voicemail 503-947-3149**; fax **503-947-1335**; mail UI–Hearings, PO Box 14135, Salem, OR 97309 (use OED form/instructions).
-- **Oregon Public Benefits Hotline 1-800-530-5292** — free legal-aid advice on benefits/unemployment.
+- **Oregon Public Benefits Hotline 1-800-520-5292** — free legal-aid advice on benefits/unemployment.
 - **211 / 866-698-6155** — food/rent/utility bridge.
 
 ## Say this

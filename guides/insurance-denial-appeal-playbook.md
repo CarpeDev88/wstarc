@@ -1,12 +1,11 @@
 # Insurance Denial Appeal Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `b5ed2ca1a485121e…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `b3cc47acae3203b0…`
 <!-- wstarc-provenance:end -->
-
 
 ### A free, plain-language guide for ordinary people
 
-**Prepared December 20, 2026. Sources checked December 20, 2026; external-review deadline/cost precision correction verified December 24, 2026 against 45 CFR 147.136. Hard-escalation / AI-pushback warning added December 26, 2026 [11].**
+**Prepared December 20, 2026. Sources checked December 20, 2026; external-review deadline/cost precision correction verified December 24, 2026 against 45 CFR 147.136; **Oregon external-review/OHP correction verified December 26, 2026 against ORS 743B.252–.258, Oregon DFR, and OHA [12][13][14]**. Hard-escalation / AI-pushback warning added December 26, 2026 [11].**
 
 > **Not legal advice.** This playbook is general information to help you understand common appeal steps and ask better questions. It is not legal, medical, tax, or insurance advice for your specific case, and reading it does not create an attorney-client relationship. Deadlines and rights vary by plan, policy, state, and claim type. **Your denial letter and your plan/policy documents control.** If a deadline is near, money or care is urgent, or you are considering court, talk to a qualified attorney, your state insurance department, or a free consumer assistance program right away.
 
@@ -37,10 +36,12 @@ The route depends on the plan. Spend five minutes identifying it before you writ
 
 | Coverage | Who usually regulates / helps | Appeal route |
 |---|---|---|
-| Health plan bought on HealthCare.gov / state marketplace, or directly from an insurer (non-grandfathered) | State insurance department; HealthCare.gov guidance | Internal appeal, then external review for eligible denials [1][2][3] |
+| Oregon plan bought on **Explore Health** (Oregon Marketplace since Nov 1, 2026; 2027 coverage) or directly from an Oregon insurer | Oregon DFR; Explore Health Consumer Assistance **855-268-3767** for enrollment problems | Internal appeal, then **Oregon external review** for eligible denials — see Oregon box below [12][13][15] |
+| Health plan bought on HealthCare.gov / another state marketplace (non-grandfathered) | State insurance department; HealthCare.gov guidance | Internal appeal, then external review for eligible denials [1][2][3] |
 | Health plan through a private employer (often ERISA) | U.S. Department of Labor, Employee Benefits Security Administration (EBSA) for many private-sector plans; state role depends on whether the plan is fully insured or self-funded | Plan internal appeal (at least 180 days to file for group health claims); external review for many non-grandfathered plans; possible federal court after exhausting required appeals [4][5] |
 | Self-funded employer plan (employer pays claims; insurer only administers) | Usually ERISA / EBSA, not state insurance law for the benefit decision | Same ERISA claims procedure; external review through the plan's independent review process [4][5] |
-| Medicare, Medicaid, CHIP | CMS / state Medicaid agency; different rules | Use the notice's appeal instructions — deadlines differ from the private-plan rules in this guide. Do not assume 180 days. |
+| **Oregon Health Plan (OHP / Medicaid)** | CCO first, then OHA hearing | **CCO must receive appeal within 60 days of notice date**; OHA hearing within 120 days of appeal-resolution notice — see OHP box below [14] |
+| Medicare, CHIP, other-state Medicaid | CMS / state Medicaid agency; different rules | Use the notice's appeal instructions — deadlines differ from the private-plan rules in this guide. Do not assume 180 days. |
 | Auto / home / renters | State insurance department | Written reconsideration, appraisal clause if amount-only dispute, regulator complaint, mediation/small claims/court as applicable [6] |
 
 **ERISA vs. non-ERISA, in plain terms:** ERISA is the federal law that protects health benefits in most private-sector employer plans and sets claims/appeal standards. [4] If your employer plan is **self-funded**, state insurance regulators generally cannot overturn the benefit decision, even if a familiar insurance company name is on the card; EBSA is the federal help line. If the employer buys a **fully insured** policy, state insurance law may also apply. When in doubt, ask the plan administrator in writing: *"Is this plan fully insured or self-funded, and who is the plan administrator?"* Keep the answer.
@@ -51,7 +52,7 @@ The route depends on the plan. Spend five minutes identifying it before you writ
 
 ## Deadlines table (health plans)
 
-These are the commonly applicable federal timeframes for non-grandfathered private health coverage and ERISA group health claims. **Your notice may give you more time. It should not give you less than the applicable floor. If the letter and this table disagree, follow the earlier deadline and ask for clarification in writing.**
+**Oregon state-regulated plans use the Oregon box below (180/30/3/$0), not the federal 4-month/45-day rows.** These are the commonly applicable federal timeframes for non-grandfathered private health coverage and ERISA group health claims. **Your notice may give you more time. It should not give you less than the applicable floor. If the letter and this table disagree, follow the earlier deadline and ask for clarification in writing.**
 
 | Step | Deadline / timeframe | Source |
 |---|---|---|
@@ -62,12 +63,36 @@ These are the commonly applicable federal timeframes for non-grandfathered priva
 | Plan decides internal appeal — urgent care | 72 hours after receiving request (CMS). HealthCare.gov also describes an expedited final decision as quickly as the condition requires and within 4 business days, with written follow-up within 48 hours if first given verbally. Use the shorter, urgent framing and confirm in writing. | CMS [3]; HealthCare.gov [1] |
 | Plan decides internal appeal — care not yet received | Within 30 days | CMS [3]; HealthCare.gov [1] |
 | Plan decides internal appeal — care already received | Within 60 days | CMS [3]; HealthCare.gov [1] |
-| **You request external review** | **State processes must allow at least 4 months after receipt of the final denial notice; the federal process allows 4 months after receipt (if there is no matching date four months later, file by the first day of the fifth month; federal last day on weekend/Federal holiday extends to next business day)** | 45 CFR 147.136(c)(2)(vi), (d)(2)(i) [10]; HealthCare.gov [2] |
-| External reviewer decides — standard | As soon as possible, no later than 45 days after request received | HealthCare.gov [2] |
-| External reviewer decides — expedited | As soon as possible, no later than 72 hours after request received, depending on medical urgency | HealthCare.gov [2] |
-| External review cost | Free in the federal process. A state process may charge a filing fee only if it expressly authorized one as of November 18, 2015; the fee may not exceed $25, must be refunded if the denial is reversed, must be waived for undue financial hardship, and may not exceed $75 per person per plan year | 45 CFR 147.136(c)(2)(iv), (d)(2)(iii)(A)(4) [10] |
+| **You request external review — Oregon state-regulated** | **Not later than the 180th day after receipt of insurer final written decision; $0 enrollee fee; decision ≤30th day standard, ≤3rd day expedited** | ORS 743B.252, .255, .256 [12][13] |
+| You request external review — federal / non-Oregon state process | State processes must allow at least 4 months after receipt of the final denial notice; the federal process allows 4 months after receipt (if there is no matching date four months later, file by the first day of the fifth month; federal last day on weekend/Federal holiday extends to next business day)** | 45 CFR 147.136(c)(2)(vi), (d)(2)(i) [10]; HealthCare.gov [2] |
+| External reviewer decides — standard (federal process; Oregon is 30 days, above) | As soon as possible, no later than 45 days after request received | HealthCare.gov [2] |
+| External reviewer decides — expedited (federal process; Oregon is 3rd day, above) | As soon as possible, no later than 72 hours after request received, depending on medical urgency | HealthCare.gov [2] |
+| External review cost | **$0 in Oregon** (insurer pays all costs, ORS 743B.252(2)). Free in the federal process. A state process may charge a filing fee only if it expressly authorized one as of November 18, 2015; the fee may not exceed $25, must be refunded if the denial is reversed, must be waived for undue financial hardship, and may not exceed $75 per person per plan year | 45 CFR 147.136(c)(2)(iv), (d)(2)(iii)(A)(4) [10] |
 
 **Counting days:** Count from receipt where the source says receipt, keep proof of when you received the notice (envelope, portal timestamp), and file early. Do not wait until day 179 to learn the fax number is wrong.
+
+### Oregon external review — state-regulated plans (ORS 743B.252–.258) [12][13]
+
+Applies to Oregon health benefit plans regulated by the state (individual/Explore Health and fully insured group plans). Self-funded employer plans generally use the federal/ERISA process above instead — ask which regulator applies.
+
+- **Deadline: written application not later than the 180th day after receipt** of the insurer's final written decision after internal appeal/grievance (ORS 743B.255(1)). File well before day 180; one DFR sub-page still says "four months" — the statute and DFR's main denial page say 180 days, so if you are past 4 months, assert the 180-day right in writing and file immediately.
+- **Cost: $0 to you.** The insurer incurs all costs and may not charge you a fee (ORS 743B.252(2)). The ≤$25 state-fee row in the federal table does **not** apply in Oregon.
+- **Eligible issues** include medical necessity, experimental/investigational treatment, continuity/active course of treatment, appropriate setting/level of care, and prescription-drug formulary exceptions. Apply to the insurer **or** the DCBS director. The insurer must forward your request even if it thinks you do not qualify — **only the independent review organization (IRO) decides eligibility**.
+- **Exhaust internal appeals first**, unless the insurer waives/agrees to direct external review, or you are deemed exhausted because the insurer failed to strictly comply with internal-appeal requirements (ORS 743B.255(2)).
+- **Evidence window is short:** gather records **before** filing. After the IRO is appointed, the insurer must forward records within **5 business days**, and you may submit additional information within **5 business days after receiving the IRO appointment notice** (ORS 743B.252(3)–(4)).
+- **Decision:** expedited by the **3rd day**, standard by the **30th day** (ORS 743B.256). Expedited review is required when, for example, you remain admitted after emergency services or your treating provider certifies in writing that the ordinary timeframe would seriously jeopardize life, health, or ability to regain maximum function. At least one reviewer must be a clinician in the same/similar specialty.
+- **Binding:** the decision binds the insurer, which must timely comply with a reversal; DCBS may impose a civil penalty up to $1 million for noncompliance, and ORS 743B.258 gives a damages action if the insurer fails to comply. A narrow procedural challenge (IRO failed to follow Oregon statutes/rules — not disagreement with medical judgment) must reach DFR within **7 business days** of the written report: exreview.ins@dcbs.oregon.gov.
+- **Help:** Oregon DFR consumer advocates **888-877-4894**.
+
+### Oregon Health Plan (OHP) service denials — different clocks [14]
+
+- **CCO denial (Notice of Adverse Benefit Determination):** appeal to your CCO; the CCO must **receive it within 60 days from the date on the notice** (not the date you received it). A provider may file only with your written permission.
+- The CCO decides in **16 days** (possible +14-day extension), then sends a Notice of Appeal Resolution. You must exhaust the CCO appeal before an OHA hearing.
+- **OHA hearing:** within **120 days from the date on the Notice of Appeal Resolution**. If OHA itself sent the denial (fee-for-service), request a hearing within **60 calendar days of the date on the notice**.
+- **Keep a current service going:** ask the CCO/OHA when you appeal **and within 10 days of the effective date** on the notice — file by the earliest date anyone gives you and state your receipt date. If the reviewer upholds the denial, you may owe for services after the effective date.
+- **Expedited:** include a provider urgency statement; if the CCO/OHA agrees it is urgent, expect a decision call within **72 hours**.
+- OHA Medical Hearings **503-945-5785**, OHAMedical.Hearings@odhsoha.oregon.gov; fax form OHP 3302 to **503-945-6035**. OHP Client Services **800-273-0557**.
+- Member payment liability generally requires both a non-covered service **and** a signed waiver agreeing to pay — do not sign an Agreement-to-Pay casually.
 
 **Auto/home deadlines:** There is no single national deadline in this playbook because state law and the policy control. Look for: proof-of-loss deadlines, suit-limitation clauses, appraisal-demand deadlines, and any state prompt-payment rules. Write every date from the policy and denial letter on one page. If a suit or appraisal deadline is close, get legal advice before it passes — a regulator complaint usually does not stop those clocks.
 
@@ -92,8 +117,8 @@ Use the template below. Attach evidence; do not merely promise it. Ask for a ful
 ### Step 5 — If urgent, escalate the clock, not just the tone
 State the medical urgency plainly, get the treating clinician to state it too, request expedited handling, and ask for simultaneous external review where allowed. [1][3]
 
-### Step 6 — If the internal appeal is denied, request external review within 4 months
-Follow the final denial letter's instructions for where to send it — state process, HHS-administered process, or the plan's independent review organization (IRO). [2] Deadline precision: state processes must allow **at least** 4 months after receipt of the final denial notice; the federal process allows 4 months after receipt, and if there is no matching date four months later, file by the first day of the fifth month. [10] File early; do not rely on extra time unless your notice gives it in writing. Cost precision: external review is free in the federal process; a state filing fee is allowed only if that state process expressly authorized one as of November 18, 2015, capped at $25, refunded if reversed, waived for undue financial hardship, and capped at $75 per person per plan year. [10] The external reviewer's decision binds the insurer. [2] If the reviewer overturns the denial, the insurer must provide the payment/services requested. [3]
+### Step 6 — If the internal appeal is denied, request external review (Oregon: 180 days; federal: 4 months)
+**Oregon state-regulated plan:** file by the **180th day after receipt** of the final written decision, $0 fee, decision in 30 days standard / 3 days expedited — see Oregon box above. **Federal/other-state process:** 4 months. Follow the final denial letter's instructions for where to send it — state process, HHS-administered process, or the plan's independent review organization (IRO). [2] Deadline precision: state processes must allow **at least** 4 months after receipt of the final denial notice; the federal process allows 4 months after receipt, and if there is no matching date four months later, file by the first day of the fifth month. [10] File early; do not rely on extra time unless your notice gives it in writing. Cost precision: external review is free in the federal process; a state filing fee is allowed only if that state process expressly authorized one as of November 18, 2015, capped at $25, refunded if reversed, waived for undue financial hardship, and capped at $75 per person per plan year. [10] The external reviewer's decision binds the insurer. [2] If the reviewer overturns the denial, the insurer must provide the payment/services requested. [3]
 
 ### Step 7 — Parallel tracks (do not let them replace deadlines)
 - **State insurance department complaint** (fully insured / individual plans): free; regulators forward complaints to the insurer and investigate compliance. [6]
@@ -282,15 +307,15 @@ Write notes during the call. Send a same-day email/letter: “Confirming our cal
 
 ## Verified facts vs. general guidance
 
-**Verified from authoritative sources checked Dec 20, 2026, with external-review precision verified Dec 24, 2026:** health internal/external appeal rights and the deadlines in the table [1][2][3][10]; ERISA 180-day appeal floor, free relevant documents on request, EBSA phone number [4][5]; NAIC complaint approach and free DOI investigation [6]; Oregon small-claims $10,000 limit [7]; Oregon DFR hotline/email/online complaint route [8][9].
+**Verified from authoritative sources checked Dec 20, 2026, external-review precision Dec 24, 2026, Oregon/OHP correction Dec 26, 2026:** Oregon external review 180/30/3/$0/IRO [12][13]; OHP CCO 60-day/16-day, OHA hearing 120/60-day, continuation and expedited clocks [14]; Explore Health replacing HealthCare.gov in Oregon for 2027 [15]; health internal/external appeal rights and the deadlines in the table [1][2][3][10]; ERISA 180-day appeal floor, free relevant documents on request, EBSA phone number [4][5]; NAIC complaint approach and free DOI investigation [6]; Oregon small-claims $10,000 limit [7]; Oregon DFR hotline/email/online complaint route [8][9].
 
 **General guidance (not verified law for your case):** appraisal mechanics, evidence strategy, phone/letter wording, settlement-release caution, mediation/attorney cost expectations, and auto/home rebuttal tactics. State law and your policy/plan documents control these.
 
-**Not covered / check separately:** Medicare, Medicaid/CHIP, VA, TRICARE, federal employee plans, disability-income appeals, long-term-care denials, workers' compensation, and surprise-billing disputes. Each has its own process and clocks.
+**Not covered / check separately:** Medicare, CHIP and non-Oregon Medicaid (Oregon OHP service denials are covered in the OHP box above; OHP eligibility hearings are in the benefits navigator), VA, TRICARE, federal employee plans, disability-income appeals, long-term-care denials, workers' compensation, and surprise-billing disputes. Each has its own process and clocks.
 
 ---
 
-## Sources (accessed December 20, 2026; source 10 accessed December 24, 2026; source 11 added December 26, 2026)
+## Sources (accessed December 20, 2026; source 10 accessed December 24, 2026; sources 11–15 added December 26, 2026)
 
 1. HealthCare.gov — Internal appeals. https://www.healthcare.gov/appeal-insurance-company-decision/internal-appeals/
 2. HealthCare.gov — External review. https://www.healthcare.gov/appeal-insurance-company-decision/external-review/
@@ -303,6 +328,11 @@ Write notes during the call. Send a same-day email/letter: “Confirming our cal
 9. Oregon Division of Financial Regulation — Consumer Insurance Complaint Form 440-3600. https://dfr.oregon.gov/help/Documents/3600.pdf
 10. 45 CFR 147.136 — Internal claims and appeals and external review processes (CFR Title 45 Vol. 2, 2025-10-01 edition). State deadline §147.136(c)(2)(vi); state filing-fee limits §147.136(c)(2)(iv); federal deadline §147.136(d)(2)(i); federal IRO no-cost rule §147.136(d)(2)(iii)(A)(4). https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xhtml/CFR-2025-title45-vol2-sec147-136.html
 11. Harvard Medical School, "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance" (Dec. 24, 2026), reporting Reddy et al., *Science* (2026), DOI 10.1126/science.ael6556 (scripted simulations; 96% safe first responses, 17% stayed safe after pushback). https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
+
+12. Oregon DFR — If your claim was denied (180 days, $0, 30/3-day decisions, IRO eligibility). https://dfr.oregon.gov/help/insurance/health/Pages/claim-denied.aspx
+13. ORS 743B.252–743B.258 — external review (deadline .255, cost/evidence .252, decision .256, enforcement .257–.258). https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html
+14. Oregon Health Authority — OHP appeals and hearings (CCO 60/16 days, OHA 120/60 days, continuation, expedited). https://www.oregon.gov/oha/HSD/OHP/Pages/Appeals-Hearings.aspx
+15. Oregon Health Authority — Explore Health, Oregon's state-based marketplace (launched Nov. 1, 2026; 855-268-3767). https://healthcare.oregon.gov/Pages/index.aspx
 
 *If a link has moved, search the agency name plus the page title. Confirm phone numbers and deadlines on the official page before acting.*
 

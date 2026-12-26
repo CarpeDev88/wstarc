@@ -1,8 +1,7 @@
 # Oregon Benefits Navigator
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `5d542a862f35077e…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `c7e4ee067836a83c…`
 <!-- wstarc-provenance:end -->
-
 
 **A free, plain-language guide to help you claim help you may already be entitled to.**
 
@@ -187,10 +186,12 @@ Gather once, reuse everywhere. Photograph or scan everything; keep originals.
 A denial is a decision, not a verdict on your worth or even necessarily on your eligibility. You have the right to challenge it. **File the appeal first, gather proof second** — talking to a supervisor does not stop the clock. [24]
 
 ### ODHS/OHA benefits (SNAP, TANF, OHP, ERDC, cash)
-- **SNAP:** request a hearing within **90 days** of the notice date. You can ask by form (MSC 0443), phone, writing, or in person. You may dispute your current SNAP amount at any time. [24]
-- **TANF reductions for not cooperating with a case plan:** **90 days**. [24]
-- **Other benefits (cash, child care, medical):** **45 days** from the notice date, using the written Administrative Hearing Request form (MSC 0443) returned to an ODHS/OHA office. [24]
-- **Keeping benefits during appeal ("continuing benefits"):** ask by the later of the notice's effective date or **10 days** after the notice date (medical: 10 days after receipt). If you keep benefits and lose, you must repay what you weren't entitled to; if you don't keep them and win, the agency pays what you were owed. [25]
+- **SNAP:** request a hearing within **90 days** of the notice date. You can ask by form (MSC 0443), phone, writing, or in person. You may dispute your current SNAP amount at any time. [26]
+- **Medical eligibility (OHP eligibility/program decisions — not CCO service denials):** **90 days from the date you receive the notice**; receipt is presumed the **5th day after it was sent** unless you show later receipt or non-receipt. State your actual receipt date in the request. [26][33]
+- **TANF JOBS disqualification / treatment-penalty reductions:** **90 days** (trigger wording varies by notice — file early). [26]
+- **Other benefits (general TANF/cash, ERDC child care):** **45 days**, using the written Administrative Hearing Request form (MSC 0443) returned to an ODHS/OHA office. Do not put medical eligibility in this 45-day bucket — that was an error corrected Dec 26, 2026. [26]
+- **OHP service denial by a CCO is a different track:** CCO must **receive your appeal within 60 days from the date on the notice**; CCO decides in 16 days (+14 possible); then OHA hearing within **120 days** of the appeal-resolution notice. OHA fee-for-service denial: hearing within **60 days** of notice date. See insurance playbook OHP box. [34]
+- **Keeping benefits during appeal ("continuing benefits"):** ask immediately — agency materials describe the later of the effective date or **10 days** after the notice date (medical: 10 days after receipt), but rule wording is not perfectly aligned, so **file by the earliest date** anyone gives you and state your receipt date. If you keep benefits and lose, you must repay what you weren't entitled to; if you don't keep them and win, the agency pays what you were owed. [25]
 - Hearings are held by the Office of Administrative Hearings, independent of ODHS/OHA. You may bring a representative; for some programs representation is limited to lawyers or nonprofit legal services — legal aid can advise. [25]
 - If the agency hasn't decided your application in time (generally 45 days; 30 days for SNAP), that delay itself can be grounds for a hearing. [26]
 
@@ -268,7 +269,7 @@ A denial is a decision, not a verdict on your worth or even necessarily on your 
 
 ## Verified facts vs. general guidance
 
-**Verified against authoritative sources (Oregon.gov / SSA / 211info) on Dec 20, 2026:** ONE covers medical/food/cash/child care with online, phone (800-699-9075), and in-person application; app help line 833-978-1073. TANF up to $506/month for a family of three with no income, plus clothing allowance; JOBS participation for most. ERDC initial limit 200% FPL, exit 250% FPL/85% SMI, active waitlist with TA-DVS and Child Welfare bypasses. LIHEAP/OEAP eligibility at/below 60% of state median income, delivered by Community Action Agencies, OHCS does not approve households; OEAP is for PGE/Pacific Power customers. WIC under 185% FPL with July 1, 2026 dollar limits; automatic income eligibility via OHP/TANF/SNAP. Unemployment: Frances Online initial + weekly claims, one waiting week, appeal finality 20 days (administrative) / 10 days (monetary), keep filing during appeal. SSDI = work-based insurance, no asset limit; SSI = needs-based, $2,000/$3,000 resource limits; four appeal levels, 60-day deadlines, 10-day benefit-continuation window. Property tax deferral: 62+ or disabled, 5-year own/live, 2026 income limit $70,000, 6% interest, apply Jan 1–Apr 15 (late to Dec 1 with fee). 211info hours, text, email, and no-name/no-status policy. ODHS hearing windows (90 days SNAP and TANF case-plan reductions; 45 days other) and continuing-benefits timing, per agency hearing-rights materials and OAR 461-025-0310.
+**Verified against authoritative sources (Oregon.gov / SSA / 211info) on Dec 20, 2026:** ONE covers medical/food/cash/child care with online, phone (800-699-9075), and in-person application; app help line 833-978-1073. TANF up to $506/month for a family of three with no income, plus clothing allowance; JOBS participation for most. ERDC initial limit 200% FPL, exit 250% FPL/85% SMI, active waitlist with TA-DVS and Child Welfare bypasses. LIHEAP/OEAP eligibility at/below 60% of state median income, delivered by Community Action Agencies, OHCS does not approve households; OEAP is for PGE/Pacific Power customers. WIC under 185% FPL with July 1, 2026 dollar limits; automatic income eligibility via OHP/TANF/SNAP. Unemployment: Frances Online initial + weekly claims, one waiting week, appeal finality 20 days (administrative) / 10 days (monetary), keep filing during appeal. SSDI = work-based insurance, no asset limit; SSI = needs-based, $2,000/$3,000 resource limits; four appeal levels, 60-day deadlines, 10-day benefit-continuation window. Property tax deferral: 62+ or disabled, 5-year own/live, 2026 income limit $70,000, 6% interest, apply Jan 1–Apr 15 (late to Dec 1 with fee). 211info hours, text, email, and no-name/no-status policy. ODHS/OHA hearing windows corrected Dec 26, 2026: **90 days SNAP, medical eligibility (from receipt, presumed 5th day after sent), and TANF JOBS/treatment penalties; 45 days general cash/ERDC; CCO service appeal 60 days then OHA hearing 120 days** — temporary OAR 461-025-0310 (effective Nov 2, 2026–Apr 30, 2027; recheck by Apr 1, 2027), OAR 410-200-0145, OHA appeals page [26][33][34]. Public Benefits Hotline **1-800-520-5292** [27].
 
 **General guidance / secondary-source figures — confirm with the agency:** Exact OHP dollar limits for late 2026 (secondary sources citing OHA). SNAP FFY2027 limits/maximums re-verified Dec 24, 2026 against ODHS transmittal OEP-PT-26-033. TANF clothing corrected Dec 24: $270 per payment. ERDC Jan 1, 2027 bypass narrowing verified DELC. The Nov 21, 2026 SNAP housing/utility proof rule (reported by multiple secondary sources citing ODHS). LIHEAP dollar limits by household size. Public Benefits Hotline exact hours (sources differ slightly). Phone scripts, failure/fix table, and document checklist are practical guidance, not agency rules.
 
@@ -276,7 +277,7 @@ A denial is a decision, not a verdict on your worth or even necessarily on your 
 
 ---
 
-## Sources (accessed December 20, 2026; [29]–[31] December 24, 2026; [32] December 25, 2026)
+## Sources (accessed December 20, 2026; [29]–[31] December 24, 2026; [32] December 25, 2026; [33]–[34] December 26, 2026)
 
 [1] ODHS, Medical, Food, Cash and Child Care Benefits — https://www.oregon.gov/dhs/ASSISTANCE/
 [2] 211info, Contact Us — https://www.211info.org/contact-us/
@@ -301,7 +302,7 @@ A denial is a decision, not a verdict on your worth or even necessarily on your 
 [21] Oregon Department of Revenue, Property Tax Deferral program — https://www.oregon.gov/dor/programs/property/pages/senior-and-disabled-property-tax-deferral-program.aspx?shem=aimgspe%2Ci3ppal%2C
 [22] Oregon DOR, 2026 Publication OR-PTD — https://www.oregon.gov/dor/forms/FormsPubs/pub-or-ptd_490-015.pdf
 [23] Community Action Team utility assistance checklist (example county agency) — https://cat-team.org/wp-content/uploads/26-27-Energy-Utility-Application.pdf
-[24] ODHS hearing deadlines summary (secondary, citing Oregon.gov) — https://legalclarity.org/oregon-dhs-phone-numbers-benefits-hotlines-more/
+[24] Superseded Dec 26, 2026 by primary sources [26][33][34] (former secondary hearing summary removed; it misstated medical eligibility as 45 days).
 [25] ODHS/OHA Hearing Rights form materials — https://sharedsystems.dhsoha.state.or.us/DHSForms/Served/de0824f.pdf
 [26] OAR 461-025-0310, Hearing Requests — https://ch461rules.odhs.oregon.gov/rules/461-025-0310.pdf
 [27] Oregon BOLI, Immediate Needs Resources (Public Benefits Hotline) — https://www.oregon.gov/boli/about/Pages/Immediate-Needs-Resources.aspx
@@ -316,3 +317,6 @@ A denial is a decision, not a verdict on your worth or even necessarily on your 
 [31] DELC, ERDC waitlist changes Jan 1, 2027 — https://delcnews.org/2026/12/01/erdc-program-updates-waitlist-changes-and-future-enrollment/ and https://www.oregon.gov/delc/programs/pages/erdc.aspx
 
 [32] White House fact sheet, Dec. 23, 2026 executive order on SNAP integrity (USDA rulemaking directed, ~March 2027; no immediate eligibility change) — https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/
+
+[33] OAR 410-200-0145, Contested Case Hearing (medical eligibility: 90 days from receipt, presumed 5th day after sent) — https://oregon.public.law/rules/oar_410-200-0145 (public-law mirror; SOS OARD word-check still pending — verify before relying on exact wording)
+[34] Oregon Health Authority, OHP Appeals and Hearings (CCO 60/16 days, OHA 120/60 days, continuation, expedited) — https://www.oregon.gov/oha/HSD/OHP/Pages/Appeals-Hearings.aspx

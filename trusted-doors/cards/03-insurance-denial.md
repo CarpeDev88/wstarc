@@ -1,8 +1,7 @@
 # Insurance denial — appeal deadline beats argument
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `cee903e06adba78a…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `91a962c5ff38cc1a…`
 <!-- wstarc-provenance:end -->
-
 
 **WSTARC deadline card — Oregon — verified Dec 26, 2026. Print one page; recheck phones before reprinting.**
 
@@ -13,8 +12,9 @@
 
 ## Call today
 - **Oregon Division of Financial Regulation consumer advocates 888-877-4894** (toll-free), DFR.InsuranceHelp@dcbs.oregon.gov — free help/complaints for state-regulated insurance.
-- **Oregon Health Insurance Marketplace 855-268-3767** — Marketplace coverage/enrollment problems.
-- **OHP:** eligibility **800-699-9075**; client services **800-273-0557**.
+- **Explore Health (Oregon Marketplace) 855-268-3767**, ExploreHealthOR.gov — Oregon enrollment/coverage problems for 2027 (replaced HealthCare.gov in Oregon Nov 1, 2026). Enrollment appeals are separate from claim denials.
+- **OHP service denial:** CCO must **receive appeal within 60 days of notice date** — call today. Eligibility **800-699-9075**; client services **800-273-0557**.
+- **Oregon state-regulated plan external review:** generally **180 days after receipt** of final denial, **$0 fee**, decision **30 days** standard / **3 days** expedited (ORS 743B.252–.256). Gather records before filing; extra evidence window after IRO assignment is only **5 business days**.
 - Employer self-insured plans may be federal (U.S. Dept. of Labor), not Oregon DFR — ask DFR/your plan which regulator applies.
 
 ## Say this

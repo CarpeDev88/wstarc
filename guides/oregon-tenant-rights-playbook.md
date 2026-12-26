@@ -1,11 +1,10 @@
 # Oregon Tenant Rights & Repair Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `392544f98092b67b…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `a4c4954bb028a747…`
 <!-- wstarc-provenance:end -->
 
-
 **Free plain-language guide for Oregon renters — especially renters with little money or power.**
-Researched and written December 20, 2026. Re-verified December 24, 2026: Portland relocation/deposit primary code, ORS 90.368, ORS 90.300(16) precision.
+Researched and written December 20, 2026. Re-verified December 24, 2026: Portland relocation/deposit primary code, ORS 90.368, ORS 90.300(16) precision. **2025–26 update added December 26, 2026** (hold deposits, portals/payments/access, confidentiality, natural disaster, smoking effective Jan 1, 2027, screening, FED precision).
 
 > **Not legal advice.** This playbook is general information about Oregon law, not advice about your specific case. Laws change, cities add their own rules, and small facts change outcomes. If you have an eviction notice, court papers, a lockout, no heat/water, or a deadline, contact a free legal-help provider in the directory at the end **immediately** — deadlines in landlord-tenant law are short and strict.
 
@@ -57,6 +56,17 @@ Oregon remedies are strict and step-by-step. Skipping steps can lose the remedy.
 - **[Guidance]** A notice is **not** an eviction. Only a court can evict you, and only a sheriff can physically remove you after judgment. Lockouts, utility shutoffs to force you out, and removing your belongings without court process are generally illegal — get help immediately if this happens.
 
 ---
+
+### 2025–26 Oregon updates [Verified Dec 26, 2026 against session laws; see Sources]
+
+- **Hold deposits (2025 ch. 392 / ORS 90.297, effective Jan 1, 2026):** A landlord may charge a hold deposit only **after approving your application** and before signing, to secure signing. If you sign, it must be applied to money due or refunded immediately. If signing fails because of the landlord, or you reject for material habitability defects, the landlord must return it within **5 business days**. If you simply fail to sign, the landlord may retain it. Applies to deposits received on/after Jan 1, 2026. (Some county pages mislabel this "HB 3251 / ORS 90.300" — the primary citation is HB 3521 / ORS 90.297.)
+- **Portals, payments, and access (2026 ch. 23, effective June 5, 2026):** A landlord may not force you to use a tenant portal as the only way to apply, verify ID, sign/review agreements, or submit tenancy documents if you request an alternative in writing; a printable application must be posted or provided within 7 days of written request. The landlord must allow payment by **check or other commercially reasonable methods** and may not require debit/credit/electronic/portal payment — and may not charge a late fee or terminate for nonpayment if the landlord refused an allowed payment method. Covered violations can mean damages or $100, whichever is greater.
+- **Confidentiality (2026 ch. 61, effective June 5, 2026):** Landlords generally may not disclose tenant/applicant/household confidential information (ID numbers, phone/email, banking/tax/income, employer, immigration or protected-class information, medical/disability information, rights-assertion records) except with separate written consent, court order/judicial warrant/subpoena (not an administrative request), or narrow exceptions (screening, repairs/utilities contact, references, insurance/collection/court use, affordable-housing compliance). Knowing violation: **2× monthly rent**. No express eviction-defense is stated — do not assume one; get legal help.
+- **Natural disaster (2026 ch. 108, effective June 5, 2026):** If a natural disaster destroys the dwelling unit, the tenancy terminates immediately unless you and the landlord agree otherwise after the disaster. The landlord must return deposit/prepaid/prorated rent under ORS 90.300; you are not responsible for cleanup unless you caused the disaster; no rent while the unit is posted unsafe/inaccessible; after the emergency you must be notified and given a chance to search for valuables. Manufactured/floating-home tenancies (ORS 90.505–90.850) follow a different track.
+- **Smoking bans (2026 ch. 60, effective Jan 1, 2027 — future law on Dec 26, 2026):** For shared-wall/development units, a landlord banning smoking in units/interior common areas without consent will need a posted designated smoking area and at least **180 days' written notice** (fixed-term tenancies delayed to term end; non-accessible units excluded). Do not rely on this before Jan 1, 2027.
+- **Screening (ORS 90.295–90.306; 2025 ch. 226; 2026 ch. 23/61):** Screening charges are capped at average actual/customary cost, criteria must be disclosed, and generally only one charge per 60 days. Landlords may not consider dismissed/for-applicant evictions, eviction judgments **5+ years old**, or (until Jan 2, 2028) pandemic-window judgments/unpaid rent from Apr 1, 2020–Mar 1, 2022. Arrest/conviction consideration is limited; immigration/citizenship inquiry is barred (federal-subsidy exception); denial requires a statement of reasons. Court-record sealing/set-aside (ORS 105.163/105.164) is separate from screening lookbacks.
+- **Entry, late fees, cooling [Guidance — verify in ORS ch. 90 / lease]:** Landlord entry generally requires 24 hours' notice except emergencies or agreement. Late fees generally cannot be charged before day 4/5 of the rental period (check lease/statute). Portable cooling devices have statutory protections in many cases — a blanket ban in a lease may not be enforceable; ask legal aid before removing one during heat.
+- **Victim / discrimination defenses:** Domestic-violence, sexual-assault, stalking, and discrimination/reasonable-accommodation rights (including VAWA in covered housing) can provide defenses and lease-termination rights beyond this summary — contact legal aid / Fair Housing Council promptly; do not wait for court.
 
 ## 2. Documentation checklist
 
@@ -191,11 +201,11 @@ Use the lowest rung that works; document each step. [Guidance, with verified leg
 An Oregon eviction case is called an **FED** (Forcible Entry and Detainer). [Verified — Oregon Judicial Department]
 
 1. **Notice first.** Landlord must give a valid written notice (types/timelines in Section 1) and the notice period must expire before filing. A defective notice can be a defense. [Verified]
-2. **Court filing.** Landlord files complaint; clerk sets a **first appearance**, usually about **7–15 days** after filing (nonpayment cases may run longer). [Verified — OJD tenant instructions; exact timing varies by county/case type]
+2. **Court filing.** Landlord files complaint; **first appearance is 7 days** after the judicial day next following filing-fee payment — **15 days** in nonpayment cases as defined by statute; the clerk may delay up to 7 more days for judge/plaintiff availability. **Your summons controls.** [Verified Dec 26, 2026 — ORS ch. 105 / FED guide]
 3. **First appearance — show up.** If you don't appear, the landlord can get a default judgment for possession. Mediation/settlement is often offered. In nonpayment cases, paying the full amount owed before trial can get the case dismissed — still appear and tell the judge. [Verified]
-4. **Answer.** If not settled, file a written **Answer** the **same day** as first appearance (by the court's deadline that day), pay the filing fee or apply for fee waiver/deferral, and serve a copy on the landlord the same day. [Verified]
-5. **Trial.** Usually within about **15 days** of first appearance (15–30 in nonpayment cases). Bring documents, photos, witnesses. [Verified — ranges vary; your summons/orders control]
-6. **Judgment and removal.** If the landlord wins, the court issues judgment; sheriff serves a notice of restitution giving at least **4 days** to move before physical removal. [Verified — general OJD/legal-aid guidance; verify on your paperwork]
+4. **Answer.** If not settled, file a written **Answer** the **same day** as first appearance, serve a copy on the landlord the same day, and pay the **$88** trial-demand fee or apply for fee waiver/deferral that day. [Verified Dec 26, 2026]
+5. **Trial.** Nonpayment: **15–30 days** after first appearance. Other cases: as soon as practicable, **within 15 days**. Bring documents, photos, witnesses. (Some OJD sheets saying "within 14 days" are oversimplified — statute/summons control.) In nonpayment cases, mandatory dismissal can apply if required rental-assistance notice was not delivered, the landlord caused non-tender/failure to reasonably participate, or you tendered the amount owed under the notice (ORS 90.395). Beware stipulated orders: a compliance hearing generally will not relitigate the merits. [Verified Dec 26, 2026]
+6. **Judgment and removal.** If the landlord wins, the court issues judgment; sheriff serves a notice of restitution with a **4-day** count (ORS 105.159) before physical removal under a writ. Ask about sealing/set-aside (ORS 105.163/105.164) afterward. Fees verified Dec 26, 2026: appear $0, Answer/trial demand $88, trial $139/day nonjury, restitution $18, writ $47, set-aside $0 — no Jan 1, 2026 OJD schedule was located, so recheck with the clerk; justice court differs. [Verified]
 7. **Money claims** (back rent, damages) are often separate from possession. An eviction judgment can harm future housing applications — another reason to get legal help early and consider negotiated move-out agreements that avoid a judgment. [Guidance]
 
 **If you get court papers, the clock is already running. Call the Eviction Defense Project / legal aid the same day.**
@@ -208,7 +218,7 @@ Verify numbers before relying on them; programs and eligibility change. [Guidanc
 
 - **Oregon Law Help** — plain-language articles, sample letters, legal-aid search: https://oregonlawhelp.org
 - **Eviction Defense Project (Oregon Law Center)** — for tenants served with eviction papers: **888-585-9638**. [Verified in multiple local listings]
-- **Oregon Law Center, Hillsboro** (Washington County and nearby): **503-640-4115**, 230 NE 2nd Ave, Suite F, Hillsboro, OR. [Verified in local listings]
+- **Oregon Law Center, Hillsboro** (Washington County and nearby): **503-640-4115**, 230 NE 2nd Ave, Suite F, Hillsboro, OR 97124. [Verified in local listings]
 - **Legal Aid Services of Oregon (LASO)** — free civil legal help for low-income Oregonians (generally at/below 125% of federal poverty level; some exceptions): Portland **503-224-4086**; Hillsboro/farmworker **503-648-7163**. https://lasoregon.org [Numbers verified in local listings; eligibility is general guidance]
 - **Community Alliance of Tenants Renters' Rights Hotline:** **503-288-0130** (callback hotline). [Verified in local listings]
 - **Fair Housing Council of Oregon:** **503-223-8197** (discrimination, reasonable accommodations). [Verified in local listings]
@@ -220,7 +230,7 @@ Verify numbers before relying on them; programs and eligibility change. [Guidanc
 
 ---
 
-## 7. Sources (accessed December 20, 2026)
+## 7. Sources (accessed December 20, 2026; 2025–26 update December 26, 2026)
 
 Authoritative / primary:
 - Oregon Revised Statutes Chapter 90 (Residential Landlord and Tenant), incl. ORS 90.155, 90.300, 90.320, 90.323, 90.324, 90.360, 90.365, 90.368, 90.375, 90.385, 90.392, 90.394, 90.396, 90.427 — via Oregon Legislature, https://www.oregonlegislature.gov/bills_laws/ors/ors090.html (statute text cross-checked via Justia's 2025 ORS 90.300: https://law.justia.com/codes/oregon/volume-03/chapter-090/section-90-300/)
@@ -233,12 +243,20 @@ Primary added Dec 24, 2026:
 - Portland City Code 30.01.085 https://www.portland.gov/code/30/01/085 and 30.01.087 via https://www.portland.gov/code/30/01 ; PHB relocation https://www.portland.gov/phb/rental-services/renter-relocation-assistance
 - Commercial statute-summary sites for ORS 90.320/90.360/90.365/90.368/90.385/90.392/90.394/90.427 cure periods — cross-checked for consistency across multiple sources and OJD/Oregon Law Help where available.
 
+Primary added Dec 26, 2026 (2025–26 update):
+- 2025 Oregon Laws ch. 392 (HB 3521), hold deposits ORS 90.297, effective Jan 1, 2026.
+- 2026 Oregon Laws ch. 23 (SB 1523), portals/payments/access, effective June 5, 2026.
+- 2026 Oregon Laws ch. 61 (HB 4123), tenant confidentiality, effective June 5, 2026 (session-law text; background brief corroborating — recheck exact exceptions before quoting in a filing).
+- 2026 Oregon Laws ch. 108 (HB 4037) §§20–21, natural disaster, effective June 5, 2026.
+- 2026 Oregon Laws ch. 60 (HB 4120), smoking, effective Jan 1, 2027 (future law Dec 26, 2026).
+- ORS ch. 90 (90.295–90.306 screening, 90.395 assistance-notice dismissal) and ch. 105 (105.159 restitution, 105.163/105.164 sealing) — https://www.oregonlegislature.gov/bills_laws/ors/ors090.html and https://www.oregonlegislature.gov/bills_laws/ors/ors105.html
+
 ### Unverified / to verify before sharing widely
 - Portland exemptions detail (amounts/caps verified primary Dec 24, 2026; confirm exemption eligibility with Portland Housing Bureau).
 - Hillsboro/Washington County code-enforcement phone numbers and any local renter ordinances beyond state law (not verified in this pass).
-- Exact FED first-appearance/trial day counts by county and case type (ranges given; summons and local court rules control).
+- FED fee schedule for 2026 (no Jan 1, 2026 OJD schedule located Dec 26, 2026; recheck clerk/court type) and local court variations; summons controls.
 - Legal-aid eligibility thresholds, hotline hours, and lawyer-referral consultation fee (general guidance; confirm with providers).
-- Any 2026 statutory amendments after the sources' check dates (e.g., cooling and access-device duties noted from secondary summaries).
+- Local ordinances beyond Portland/state law and any amendments after Dec 26, 2026; 2026 ch. 61 exact exception wording should be rechecked in session-law text before use in a filing.
 
 ---
 

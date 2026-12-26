@@ -32,7 +32,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "b5ed2ca1a485121ead34d0bb0f29ed593458af91040bb17f4dc392aac47682d8"
+      "sha256": "b3cc47acae3203b0df2379efef0092eb3a93174eaa217904401ddcc652ab19ef"
     },
     {
       "path": "guides/medical-bill-debt-defense-playbook.md",
@@ -62,7 +62,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "5d542a862f35077ebca4edd1c907ea5b06c0ee15311314a696dee70304029ce4"
+      "sha256": "c7e4ee067836a83c73e26433f7f7e5665bc8223bafa71244e6f4c98fa664662f"
     },
     {
       "path": "guides/oregon-second-chance-playbook.md",
@@ -82,7 +82,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "392544f98092b67bfe06178532e8b7e820e3eeb1eb31936bd5b090161f4088f8"
+      "sha256": "a4c4954bb028a747258fc78da0a40c356265275a3fb6b598e4656982251a600e"
     },
     {
       "path": "guides/unemployment-appeal-playbook.md",
@@ -132,7 +132,7 @@
       "review_by": "2027-01-25",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "58d414650ae5ed1672629e5e6af49c93bd08f04d54c849cf94ff7dfcdd56dd00"
+      "sha256": "1eb6afa7b0652a873a9af8d5c357585b24d93d472c74da8b38a3d4ecd0de1222"
     },
     {
       "path": "trusted-doors/cards/02-benefits-snap-tanf-ohp.md",
@@ -142,7 +142,7 @@
       "review_by": "2027-01-25",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "ead411282b2758bacd88ff0c3bdbb6da38b011068664f4e0d8006464bd09a024"
+      "sha256": "74cea94b593f1e96877ea07fea7a712ae684cd86be6c80c159f0c7cfab296f36"
     },
     {
       "path": "trusted-doors/cards/03-insurance-denial.md",
@@ -152,7 +152,7 @@
       "review_by": "2027-01-25",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "cee903e06adba78aa9c491c85bd3799994dc6c1b13778a2e32ab61512737fd6e"
+      "sha256": "91a962c5ff38cc1a0588932f4cfbb2371f2689e18b229c55d4c9796d4c10f94e"
     },
     {
       "path": "trusted-doors/cards/04-medical-bill.md",
@@ -162,7 +162,7 @@
       "review_by": "2027-01-25",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "a3136a294f1540a93d03be313a2c8369ece0dd9c12434eb501cc194a5b231d8b"
+      "sha256": "7adf094e6472e25d3a83193ad7c2f87bb9030c6079a2369cbf3fe4a748ed422b"
     },
     {
       "path": "trusted-doors/cards/05-wages-worker.md",
@@ -172,7 +172,7 @@
       "review_by": "2027-01-25",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "3e30ed8bf2af358f153754ce416b0e45e832ad26446ae140eaee20ebc62d6f32"
+      "sha256": "ca8aef6bc0880afc38d434561bbc9674d416259a5493a4d51be6c4c25cddeba6"
     },
     {
       "path": "trusted-doors/cards/06-unemployment-appeal.md",
@@ -182,7 +182,7 @@
       "review_by": "2027-01-25",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "274e5ed7ee7a3e4007d1d2036276f10ac86466f1228f954506e091acdc9c7ba2"
+      "sha256": "ccd239dd628ceff141c033ba9127c84e90049e419c2e3e5e4d0534e5ef15d9c1"
     },
     {
       "path": "trusted-doors/cards/07-utility-shutoff.md",
@@ -192,8 +192,8 @@
       "review_by": "2027-01-25",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "dc89fe81736b158cd1b38153a944521d3f4c1c2c014f8533f7aa276f69ce436c"
+      "sha256": "2e91b253e119852f0f98ed589c3b613bd797c764fdbdc487bf2fa27e38a9f036"
     }
   ],
-  "manifest_sha256": "9ef642dcc7cf7e14af0d376db02a2fc5f39c3280476900a067ebdbc62780367e"
+  "manifest_sha256": "4ed4f85937cdded3896217abf2dfb4a1a941a5fea9e8f0f70ebf4859f4a5dd40"
 }
