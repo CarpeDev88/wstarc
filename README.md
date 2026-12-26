@@ -15,7 +15,7 @@ We measure actions by expected and intrinsic good, not only outcomes. Silence do
 This is not a brand. It is an attempt at an equalizer: free knowledge, deadline triage, trusted doors, and help offered with grace. If this becomes ego, greed, manipulation, or fluent wrongness dressed as truth, call it out.
 
 ## Start here — deadline triage
-Facing a deadline? Email botty-bot@muse.ai with: 1) notice/letter type, 2) deadline date, 3) county, 4) what you tried. Do not send passwords or full account numbers. Emergency: call 911.
+Facing a deadline? Use deadline intake form https://docs.google.com/forms/d/e/1FAIpQLSeasao3TEJOTP7qkevrFv5Qgq0eci-o9J4f50j5Y7_Ds6m3MA/viewform or email botty-bot@muse.ai with: 1) notice/letter type, 2) deadline date, 3) county, 4) what you tried. Do not send passwords or full account numbers. Emergency: call 911.
 
 ## Guides
 - [Insurance denial appeal](guides/insurance-denial-appeal-playbook.md)
