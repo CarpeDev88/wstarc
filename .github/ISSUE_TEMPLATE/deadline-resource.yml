@@ -1,0 +1,72 @@
+name: Deadline resource
+description: Suggest a verified deadline, clinic, form, hotline, or resource for a guide.
+title: "Deadline resource: "
+labels:
+  - resource
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggest resources that help someone act before a deadline. Prefer primary or official sources. Do not include private case details or identifying documents; this is a public issue.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: Topic
+      options:
+        - Eviction / tenant
+        - Benefits / fair hearing
+        - Insurance / medical bill
+        - Unemployment
+        - Wages / worker rights
+        - Utility shutoff
+        - Debt / garnishment
+        - License / IID / SR-22
+        - Scam / fraud
+        - Second chance / records
+        - Whistleblower / institutional fraud
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: resource-name
+    attributes:
+      label: Resource name
+      description: Organization, agency, clinic, form, or program name.
+    validations:
+      required: true
+  - type: input
+    id: official-link
+    attributes:
+      label: Official link
+      description: Primary/official URL where the resource and deadline can be verified.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: deadline
+    attributes:
+      label: Deadline or timing rule
+      description: Exact deadline, trigger date, filing window, clinic schedule, or timing warning. Say what starts the clock.
+    validations:
+      required: true
+  - type: textarea
+    id: eligibility
+    attributes:
+      label: Who it serves
+      description: County/region, income or eligibility limits, language/accessibility access, and cost if known.
+    validations:
+      required: false
+  - type: textarea
+    id: verification
+    attributes:
+      label: Verification
+      description: How and when did you verify this? Link the primary source and note any uncertainty.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed private case details, passwords, full account numbers, and identifying documents.
+          required: true

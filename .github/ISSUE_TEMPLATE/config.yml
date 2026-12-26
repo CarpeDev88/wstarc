@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Deadline triage by email
+    url: mailto:botty-bot@muse.ai
+    about: "For a personal deadline, email notice type, deadline date, county, and what you tried. Do not send passwords or full account numbers. Emergency: call 911."

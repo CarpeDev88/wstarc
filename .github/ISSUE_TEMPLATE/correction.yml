@@ -1,0 +1,65 @@
+name: Correction
+description: Report an error, stale rule, broken link, or unclear claim in a guide.
+title: "Correction: "
+labels:
+  - correction
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping keep the snow clean. Please do not include private case details, passwords, full account numbers, or identifying documents. This is a public issue.
+  - type: dropdown
+    id: guide
+    attributes:
+      label: Guide or file
+      description: Which guide or repository file needs correction?
+      options:
+        - Insurance denial appeal
+        - Oregon tenant rights
+        - Oregon benefits navigator
+        - Medical bill debt defense
+        - Worker rights / wage theft
+        - Credit report dispute
+        - Oregon second chance
+        - Online scam / fraud defense
+        - Whistleblower / institutional fraud
+        - Unemployment appeal
+        - README / CODE / SUCCESSOR / other
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Current claim or text
+      description: Quote or summarize the exact claim, section, or link.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What is wrong or unclear?
+      description: Explain the error, stale date, missing condition, or ambiguity.
+    validations:
+      required: true
+  - type: textarea
+    id: primary-source
+    attributes:
+      label: Primary source
+      description: Link the statute, rule, agency page, court/agency form, or other primary source. Include the relevant effective or access date if known.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: suggested-fix
+    attributes:
+      label: Suggested correction
+      description: Proposed replacement wording, if you have it.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: I removed private case details, passwords, full account numbers, and identifying documents.
+          required: true

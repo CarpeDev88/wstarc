@@ -1,0 +1,52 @@
+name: Trusted door
+description: Suggest a library, mutual-aid group, union, legal-aid, agency, or community door that may share deadline help.
+title: "Trusted door: "
+labels:
+  - trusted-door
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Trusted doors are places people already trust. Suggest only public organizational contact routes. Do not post a private person's phone, email, address, or case details.
+  - type: input
+    id: organization
+    attributes:
+      label: Organization or community door
+    validations:
+      required: true
+  - type: input
+    id: public-link
+    attributes:
+      label: Public link
+      description: Official website, public page, or public contact form.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: serves
+    attributes:
+      label: Who it serves and where
+      description: Region/county, topic, language/accessibility access, hours, and whether help is free.
+    validations:
+      required: true
+  - type: textarea
+    id: permission-route
+    attributes:
+      label: Permission route
+      description: How should WSTARC ask permission before posting, tabling, leaving cards, or sharing a guide? Name the public form/role, not a private person.
+    validations:
+      required: true
+  - type: textarea
+    id: fit
+    attributes:
+      label: Why this door fits
+      description: What deadline problem does it already help with? What one-page card or guide would be useful?
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy check
+      options:
+        - label: This uses only public organizational contact information and no private case details.
+          required: true
