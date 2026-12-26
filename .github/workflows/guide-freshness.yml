@@ -51,6 +51,8 @@ jobs:
           - [ ] Record source-access dates and distinguish known, inferred, and uncertain claims.
           - [ ] Correct errors openly and update CHANGELOG.md.
           - [ ] Check Spanish/accessibility doors and emergency-escalation language where relevant.
+          - [ ] Run scripts/provenance.py --build after re-verification; expired guides/cards must not be relied on.
+          - [ ] Record corrections in CORRECTIONS.md with no case details.
           - [ ] Run the link-check workflow after edits.
 
           Do not paste private case details, passwords, account numbers, or identifying documents into this public issue.
