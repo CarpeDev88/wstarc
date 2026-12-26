@@ -1,0 +1,59 @@
+name: Guide freshness reminder
+
+"on":
+  schedule:
+    # Monthly, on the first day at 16:23 UTC.
+    - cron: "23 16 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: guide-freshness
+  cancel-in-progress: false
+
+jobs:
+  reminder:
+    name: Open monthly guide-review issue
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Create or reuse freshness issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          month="$(date -u +%Y-%m)"
+          title="Guide freshness review: ${month}"
+          existing="$(gh issue list --state open --search "\"${title}\" in:title" --json title --jq ".[] | select(.title == \"${title}\") | .title" | head -n 1)"
+          if [ -n "${existing}" ]; then
+            echo "Open issue already exists: ${title}"
+            exit 0
+          fi
+
+          guides="$(find guides -maxdepth 1 -type f -name '*.md' -print | sort | sed 's/^/- [ ] `/; s/$/`/')"
+          body="$(cat <<EOF
+          Monthly primary-source freshness review for WSTARC guides.
+
+          ## Guides
+          ${guides}
+
+          ## Review checklist
+          - [ ] Check statutes, rules, agency pages, forms, phone numbers, deadlines, dollar amounts, and eligibility rules against primary sources.
+          - [ ] Confirm every guide still says it is general information, not legal or medical advice.
+          - [ ] Record source-access dates and distinguish known, inferred, and uncertain claims.
+          - [ ] Correct errors openly and update CHANGELOG.md.
+          - [ ] Check Spanish/accessibility doors and emergency-escalation language where relevant.
+          - [ ] Run the link-check workflow after edits.
+
+          Do not paste private case details, passwords, account numbers, or identifying documents into this public issue.
+          EOF
+          )"
+          gh issue create --title "${title}" --body "${body}"

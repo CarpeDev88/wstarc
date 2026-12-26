@@ -1,0 +1,40 @@
+name: Link check
+
+"on":
+  schedule:
+    # Weekly, Mondays at 15:17 UTC.
+    - cron: "17 15 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: link-check
+  cancel-in-progress: true
+
+jobs:
+  lychee:
+    name: Check Markdown links
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Check links with lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --verbose
+            --no-progress
+            --max-concurrency 8
+            --max-retries 2
+            --retry-wait-time 3
+            --timeout 20
+            --accept 200,204,206,403,429
+            './**/*.md'
+          fail: true
+          failIfEmpty: true
+          format: markdown
+          jobSummary: true
