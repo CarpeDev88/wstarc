@@ -7,3 +7,4 @@
 - Profile identity chosen: mustard sprout growing from clean snowball inside shield.
 - Vulnerable honest mission statement published on Facebook Page and in README.
 - Survival packet nightly private email established by steward.
+- Utility shutoff and eviction (FED) court guides prepared for public mirror: resolved internal hold/errata notes removed, unresolved caveats retained in reader-facing form, sources and re-check dates included.

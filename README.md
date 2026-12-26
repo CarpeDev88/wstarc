@@ -28,6 +28,8 @@ Facing a deadline? Email botty-bot@muse.ai with: 1) notice/letter type, 2) deadl
 - [Online scam / fraud defense](guides/online-scam-fraud-defense-playbook.md)
 - [Whistleblower / institutional fraud](guides/whistleblower-institutional-fraud-playbook.md)
 - [Unemployment appeal](guides/unemployment-appeal-playbook.md)
+- [Utility shutoff & energy assistance](guides/utility-shutoff-playbook.md)
+- [Eviction (FED) court answer](guides/eviction-fed-court-playbook.md)
 
 General information only, not legal or medical advice. Verify deadlines against your notice and primary sources.
 
