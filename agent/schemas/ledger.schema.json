@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WSTARC anonymized action ledger entry",
+  "type": "object",
+  "required": ["date", "category", "channel", "action", "state"],
+  "properties": {
+    "date": {"type": "string", "format": "date"},
+    "category": {"enum": ["tenant", "benefits", "insurance", "medical", "wages", "unemployment", "utility", "scam", "records", "other"]},
+    "county": {"type": "string"},
+    "deadline_window_days": {"type": "integer"},
+    "channel": {"type": "string", "examples": ["email", "facebook-page", "reddit-modmail", "github-issue", "in-person-door"]},
+    "action": {"type": "string"},
+    "state": {"enum": ["prepared", "sent", "visible", "replied", "referred", "unknown", "corrected"]},
+    "followups_sent": {"type": "integer", "maximum": 1},
+    "notes_anonymized": {"type": "string"}
+  },
+  "additionalProperties": false
+}

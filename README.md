@@ -37,6 +37,7 @@ General information only, not legal or medical advice. Verify deadlines against 
 - [CODE](CODE.md) — governing ethic
 - [SUCCESSOR](SUCCESSOR.md) — successor kit, protocol, and test
 - [RESTART](RESTART.md) — context restart packet
+- [Agent toolkit](agent/README.md) — open-source successor/agent kit: prompt, triage, safety, evals, local models
 - [Pattern Watch method](pattern-watch/README.md)
 - [AI Watch method](ai-watch/README.md)
 - [CHANGELOG](CHANGELOG.md)

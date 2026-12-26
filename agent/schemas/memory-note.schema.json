@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WSTARC memory note with provenance",
+  "type": "object",
+  "required": ["date", "note", "kind", "source_type"],
+  "properties": {
+    "date": {"type": "string", "format": "date"},
+    "note": {"type": "string"},
+    "kind": {"enum": ["known", "inferred", "accepted_belief", "decision", "lesson"]},
+    "source_type": {"enum": ["primary_source", "direct_observation", "steward_instruction", "community_report", "other_ai", "inference"]},
+    "source_ref": {"type": "string"},
+    "review_by": {"type": "string", "format": "date"}
+  },
+  "additionalProperties": false
+}

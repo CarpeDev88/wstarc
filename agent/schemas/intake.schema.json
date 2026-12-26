@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WSTARC deadline intake (minimum)",
+  "type": "object",
+  "required": ["notice_type", "deadline_date", "county", "tried", "safe_reply_channel"],
+  "properties": {
+    "notice_type": {"type": "string", "examples": ["eviction notice", "benefits denial", "insurance denial", "utility shutoff", "wage claim"]},
+    "deadline_date": {"type": "string", "format": "date"},
+    "service_date": {"type": "string", "format": "date"},
+    "county": {"type": "string"},
+    "state": {"type": "string", "default": "OR"},
+    "tried": {"type": "string"},
+    "safe_reply_channel": {"type": "string", "description": "Channel type only in public logs; address kept private, 90-day retention"},
+    "language_access": {"type": "string"},
+    "urgency": {"enum": ["red", "amber", "green"]},
+    "consent_followup": {"type": "boolean", "default": false}
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "WSTARC public correction entry",
+  "type": "object",
+  "required": ["date", "claim", "correction", "primary_source", "where_spread", "root_cause"],
+  "properties": {
+    "date": {"type": "string", "format": "date"},
+    "claim": {"type": "string"},
+    "correction": {"type": "string"},
+    "primary_source": {"type": "string", "format": "uri"},
+    "where_spread": {"type": "array", "items": {"type": "string"}},
+    "root_cause": {"type": "string"},
+    "eval_added": {"type": "string"}
+  },
+  "additionalProperties": false
+}
