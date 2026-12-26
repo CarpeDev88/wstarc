@@ -1,6 +1,6 @@
 # Oregon Benefits Navigator
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `c7e4ee067836a83c…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `02e59aadfca63b57…`
 <!-- wstarc-provenance:end -->
 
 **A free, plain-language guide to help you claim help you may already be entitled to.**
@@ -303,7 +303,7 @@ A denial is a decision, not a verdict on your worth or even necessarily on your 
 [22] Oregon DOR, 2026 Publication OR-PTD — https://www.oregon.gov/dor/forms/FormsPubs/pub-or-ptd_490-015.pdf
 [23] Community Action Team utility assistance checklist (example county agency) — https://cat-team.org/wp-content/uploads/26-27-Energy-Utility-Application.pdf
 [24] Superseded Dec 26, 2026 by primary sources [26][33][34] (former secondary hearing summary removed; it misstated medical eligibility as 45 days).
-[25] ODHS/OHA Hearing Rights form materials — https://sharedsystems.dhsoha.state.or.us/DHSForms/Served/de0824f.pdf
+[25] ODHS/OHA Administrative Hearing Request (MSC 0443) with Hearing Rights — https://www.oregon.gov/oha/ph/HealthyPeopleFamilies/wic/Documents/administrative-hearing-request.pdf (former sharedsystems.dhsoha.state.or.us form host unreachable Dec 26, 2026; verify current form version with ODHS/OHA before filing)
 [26] OAR 461-025-0310, Hearing Requests — https://ch461rules.odhs.oregon.gov/rules/461-025-0310.pdf
 [27] Oregon BOLI, Immediate Needs Resources (Public Benefits Hotline) — https://www.oregon.gov/boli/about/Pages/Immediate-Needs-Resources.aspx
 [28] ODHS, Legal Assistance for Older Adults (hotline hours, ADRC, Oregon Law Help) — https://www.oregon.gov/odhs/providers-partners/community-services-supports/Pages/legal-assistance.aspx

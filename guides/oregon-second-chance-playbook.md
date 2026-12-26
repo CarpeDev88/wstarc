@@ -1,6 +1,6 @@
 # Oregon Second Chance Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `cb992783f7ef2dd2…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `66ee4c7fc7afb9ce…`
 <!-- wstarc-provenance:end -->
 
 
@@ -270,7 +270,7 @@ The court order must include a **Certificate of Second Chance** for qualifying c
 
 1. Oregon Judicial Department, Criminal Set-Aside (Adult Cases) packet, Jan 2026 — https://www.courts.oregon.gov/forms/Documents/CriminalSetAside_AdultCases.pdf
 2. ORS 137.225 as amended, incl. Oregon Laws 2025 ch. 349 (HB 2492) — https://www.oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0349.pdf
-3. SB 397 (2021), enrolled — https://WWW.OREGON.GOV/adpc/MeetingDocuments/SB 397 (2021).pdf
+3. SB 397 (2021), enrolled — https://www.oregon.gov/adpc/MeetingDocuments/SB%20397%20%282021%29.pdf
 4. Oregon State Police CJIS, set-aside submissions — https://www.oregon.gov/osp/programs/cjis/Pages/Criminal-Justice-Information-Services.aspx
 5. OSP Request for Set Aside Criminal Record Check form — https://www.courts.oregon.gov/forms/Documents/CLA-Req_for_Set_Aside_Criminal_Record_Check.pdf
 6. Oregon Law Help, How to Clear ("Expunge") Your Criminal Record in Oregon — https://oregonlawhelp.org/topics/crime/how-clear-expunge-your-criminal-record-oregon

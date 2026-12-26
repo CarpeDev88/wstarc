@@ -32,7 +32,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "b3cc47acae3203b0df2379efef0092eb3a93174eaa217904401ddcc652ab19ef"
+      "sha256": "d7163908b1303f865f6646d7dc9bdf2d16072d5cef15006574f501abcb80c80e"
     },
     {
       "path": "guides/medical-bill-debt-defense-playbook.md",
@@ -62,7 +62,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "c7e4ee067836a83c73e26433f7f7e5665bc8223bafa71244e6f4c98fa664662f"
+      "sha256": "02e59aadfca63b57a8ce38c6c3c6875068208012905f100ce3ad7ae6eb9fd469"
     },
     {
       "path": "guides/oregon-second-chance-playbook.md",
@@ -72,7 +72,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "cb992783f7ef2dd202b17ff9c696bcf3a461917b1eb382563603b787d2e2b8bd"
+      "sha256": "66ee4c7fc7afb9ce85425040925a132ee5269dde500e0dede42fc35dd2bf42d9"
     },
     {
       "path": "guides/oregon-tenant-rights-playbook.md",
@@ -195,5 +195,5 @@
       "sha256": "2e91b253e119852f0f98ed589c3b613bd797c764fdbdc487bf2fa27e38a9f036"
     }
   ],
-  "manifest_sha256": "4ed4f85937cdded3896217abf2dfb4a1a941a5fea9e8f0f70ebf4859f4a5dd40"
+  "manifest_sha256": "89a83e4b9268243c8e8700ca7baade669253df4858e660642a04255a90e5966b"
 }

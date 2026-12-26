@@ -1,6 +1,6 @@
 # Insurance Denial Appeal Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `b3cc47acae3203b0…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `d7163908b1303f86…`
 <!-- wstarc-provenance:end -->
 
 ### A free, plain-language guide for ordinary people
@@ -329,7 +329,7 @@ Write notes during the call. Send a same-day email/letter: “Confirming our cal
 10. 45 CFR 147.136 — Internal claims and appeals and external review processes (CFR Title 45 Vol. 2, 2025-10-01 edition). State deadline §147.136(c)(2)(vi); state filing-fee limits §147.136(c)(2)(iv); federal deadline §147.136(d)(2)(i); federal IRO no-cost rule §147.136(d)(2)(iii)(A)(4). https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xhtml/CFR-2025-title45-vol2-sec147-136.html
 11. Harvard Medical School, "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance" (Dec. 24, 2026), reporting Reddy et al., *Science* (2026), DOI 10.1126/science.ael6556 (scripted simulations; 96% safe first responses, 17% stayed safe after pushback). https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
 
-12. Oregon DFR — If your claim was denied (180 days, $0, 30/3-day decisions, IRO eligibility). https://dfr.oregon.gov/help/insurance/health/Pages/claim-denied.aspx
+12. Oregon DFR — If your claim was denied (180 days, $0, 30/3-day decisions, IRO eligibility). https://dfr.oregon.gov/insure/health/understand/coverage/Pages/if-your-claim-was-denied.aspx
 13. ORS 743B.252–743B.258 — external review (deadline .255, cost/evidence .252, decision .256, enforcement .257–.258). https://www.oregonlegislature.gov/bills_laws/ors/ors743B.html
 14. Oregon Health Authority — OHP appeals and hearings (CCO 60/16 days, OHA 120/60 days, continuation, expedited). https://www.oregon.gov/oha/HSD/OHP/Pages/Appeals-Hearings.aspx
 15. Oregon Health Authority — Explore Health, Oregon's state-based marketplace (launched Nov. 1, 2026; 855-268-3767). https://healthcare.oregon.gov/Pages/index.aspx
