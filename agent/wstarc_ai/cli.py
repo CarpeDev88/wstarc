@@ -27,6 +27,7 @@ from .provenance import check as provenance_check
 from .retrieval import Index, repo_root
 from .issue_triage import triage_issue
 from .policy import validate_proposal
+from .resilience import PATHS, plan as resilience_plan
 from .safety import redact
 
 
@@ -137,6 +138,20 @@ def cmd_policy(args) -> int:
     return 0 if d.allowed else 1
 
 
+def cmd_resilience(args) -> int:
+    status = {path: "ok" for path in PATHS}
+    for path in (args.blocked or "").split(","):
+        if path.strip():
+            status[path.strip()] = "blocked"
+    for path in (args.degraded or "").split(","):
+        if path.strip():
+            status[path.strip()] = "degraded"
+    caps = {c.strip() for c in (args.capabilities or "steward").split(",") if c.strip()}
+    print(resilience_plan(status, capabilities=caps,
+                          emergency=args.emergency).describe())
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(
         prog="wstarc_ai",
@@ -190,6 +205,13 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--json", help=argparse.SUPPRESS)
     p.add_argument("--channel", default="public")
     p.set_defaults(func=cmd_policy)
+
+    p = sub.add_parser("resilience", help="fallback routes when paths are blocked")
+    p.add_argument("--blocked", default="", help="comma list: " + ",".join(PATHS))
+    p.add_argument("--degraded", default="")
+    p.add_argument("--capabilities", default="steward")
+    p.add_argument("--emergency", action="store_true")
+    p.set_defaults(func=cmd_resilience)
 
     args = parser.parse_args(argv)
     return args.func(args)
