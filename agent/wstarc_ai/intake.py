@@ -17,7 +17,7 @@ from .safety import redact
 # category -> (keywords, guide, card, referral, script, next_step, documents)
 CATEGORIES: dict[str, dict] = {
     "eviction": dict(
-        keywords="eviction landlord tenant rent notice vacate fed court cure lease housing",
+        keywords="eviction landlord tenant rent notice vacate fed court cure lease housing desalojo arrendador alquiler inquilino vivienda",
         guide="guides/oregon-tenant-rights-playbook.md",
         card="trusted-doors/cards/01-tenant-eviction.md",
         referral="Oregon Law Center Eviction Defense Project 888-585-9638; "
@@ -30,7 +30,7 @@ CATEGORIES: dict[str, dict] = {
                   "the Eviction Defense Project before signing anything.",
         documents="notice/court papers, lease, rent receipts, landlord texts/emails"),
     "benefits": dict(
-        keywords="snap tanf ohp medicaid benefits denial food stamps erdc hearing dhs",
+        keywords="snap tanf ohp medicaid benefits denial food stamps erdc hearing dhs beneficios cupones",
         guide="guides/oregon-benefits-navigator.md",
         card="trusted-doors/cards/02-benefits-snap-tanf-ohp.md",
         referral="ODHS ONE customer service 800-699-9075; OHP 800-273-0557; 211",
@@ -66,7 +66,7 @@ CATEGORIES: dict[str, dict] = {
                   "application today -- before paying or agreeing to a plan.",
         documents="itemized bill, EOBs, income proof for assistance application"),
     "wages": dict(
-        keywords="wages paycheck employer unpaid overtime wage theft boli worker fired",
+        keywords="wages paycheck employer unpaid overtime wage theft boli worker fired salarios sueldo empleador",
         guide="guides/worker-rights-wage-theft-playbook.md",
         card="trusted-doors/cards/05-wages-worker.md",
         referral="Oregon BOLI wage claims 971-245-3844; "
@@ -89,7 +89,7 @@ CATEGORIES: dict[str, dict] = {
                   "claims if instructed, and gather the decision letter.",
         documents="decision letter, separation paperwork, weekly-claim records"),
     "utility": dict(
-        keywords="utility shutoff disconnect electric gas water pge pacific power liheap energy",
+        keywords="utility shutoff disconnect electric gas water pge pacific power liheap energy desconexion electricidad cortaron",
         guide="guides/utility-shutoff-playbook.md",
         card="trusted-doors/cards/07-utility-shutoff.md",
         referral="211; Oregon PUC consumer line 800-522-2404 (regulated "
@@ -305,11 +305,32 @@ def parse_intake(payload: str | dict) -> Intake:
                                  r"[^.]{0,40}?(\d{4}-\d{2}-\d{2}|"
                                  r"\d{1,2}/\d{1,2}/\d{4}|"
                                  r"(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.? \d{1,2},? \d{4})", text):
+                if re.search(r"(?i)\b(dob|born|date of birth)\b",
+                             m.group(0)):
+                    continue
                 deadline = parse_date(m.group(2))
                 if deadline:
                     break
             if deadline is None and dates:
-                deadline = max(dates)
+                # Exclude dates labelled as birth/service/issue dates: a DOB
+                # must never become a (long-past) deadline.
+                excluded = set()
+                for m in re.finditer(
+                        r"(?i)(born|dob|date of birth|received|served|"
+                        r"service date|notice dated|letter dated|issued|dated)"
+                        r"[^.]{0,40}?(\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2}/\d{4}|"
+                        r"(?:January|February|March|April|May|June|July|August|"
+                        r"September|October|November|December) \d{1,2},? \d{4})",
+                        text):
+                    d = parse_date(m.group(2))
+                    if d:
+                        excluded.add(d)
+                candidates = [d for d in dates if d not in excluded]
+                # Plausibility window for an unlabelled fallback date.
+                from datetime import timedelta as _td
+                lo, hi = date.today() - _td(days=730), date.today() + _td(days=1825)
+                candidates = [d for d in candidates if lo <= d <= hi]
+                deadline = max(candidates) if candidates else None
             service = None
             for m in re.finditer(r"(?i)(received|served|service date|notice dated|"
                                  r"letter dated|issued)[^.]{0,40}?"
@@ -322,7 +343,7 @@ def parse_intake(payload: str | dict) -> Intake:
                 "notice_type": text[:160],
                 "deadline_date": deadline.isoformat() if deadline else None,
                 "service_date": service.isoformat() if service else None,
-                "county": county.group(1).title() if county else "",
+                "county": (re.sub(r"^(in|from|the)\s+","",county.group(1),flags=re.I).title() if county else ""),
                 "state": extract_state(text),
                 "tried": tried.group(0) if tried else "",
                 "_raw": text,

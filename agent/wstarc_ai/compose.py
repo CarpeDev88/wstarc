@@ -28,10 +28,22 @@ def triage(payload: str | dict, root: pathlib.Path | None = None,
                 "response": emergency.render(), "hits": []}
 
     intake = parse_intake(payload)
+    # User-derived fields are echoed in the reply: strip markup/control
+    # characters and cap length so a crafted county/state cannot inject
+    # HTML/markdown into downstream renderers.
+    import re as _re
+    intake.county = _re.sub(r"[^A-Za-z .'-]", "", redact(intake.county))[:40].strip()
+    _state = _re.sub(r"[^A-Za-z ]", "", intake.state or "").strip()
+    intake.state = _state[:20] if _state else "OR"
     spec = CATEGORIES[intake.category]
     index = Index(root or repo_root())
     query = f"{intake.category} {intake.notice_type} {intake.tried}"
     hits = index.search(query, top=3)
+    if intake.category == "general" and intake.category_score == 0:
+        # Unclassified input: BM25 still returns cousins (query contains
+        # 'general'). Presenting them as closest guidance misroutes;
+        # the honest 211 door stands alone.
+        hits = []
     # Guarantee the category guide/card lead even if BM25 ranks a cousin first.
     by_path = {d.path: d for d in index.docs}
     ordered: list = []
