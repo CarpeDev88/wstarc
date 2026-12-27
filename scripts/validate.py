@@ -86,12 +86,18 @@ def check_schemas(root=ROOT):
     return errs
 def check_workflows(root=ROOT):
     errs=[]
-    for p in sorted((root/".github/workflows").glob("*.yml")):
+    wf_files=sorted((root/".github/workflows").glob("*.yml"))
+    # Exact `name:` of every workflow in the repo, for workflow_run checks.
+    wf_names={}
+    for p in wf_files:
+        m=re.search(r"^name:\s*(.+?)\s*$",p.read_text(),re.M)
+        if m: wf_names[p.name]=m.group(1).strip("\"'")
+    for p in wf_files:
         text=p.read_text()
         if "permissions:" not in text: errs.append(f"{p.name}: no explicit permissions")
         if "write-all" in text: errs.append(f"{p.name}: write-all forbidden")
         writes=re.findall(r"^\s{2,6}(\w[\w-]*):\s*write\s*$",text,re.M)
-        allowed={("guide-freshness.yml","issues"),("codeql.yml","security-events"),("mission-ops.yml","issues"),("issue-triage.yml","issues"),("discussion-routing.yml","discussions")}
+        allowed={("guide-freshness.yml","issues"),("codeql.yml","security-events"),("mission-ops.yml","issues"),("issue-triage.yml","issues"),("discussion-routing.yml","discussions"),("workflow-failure-watcher.yml","issues")}
         for wname in writes:
             if (p.name,wname) not in allowed:
                 errs.append(f"{p.name}: {wname}: write not least-privilege allowed")
@@ -112,6 +118,29 @@ def check_workflows(root=ROOT):
         if re.search(r"\bchmod\s+777\b|\bsudo\s+rm\s+-rf\s+/",text):
             errs.append(f"{p.name}: dangerous shell pattern")
         if "secrets." in text and "GITHUB_TOKEN" not in text: errs.append(f"{p.name}: non-default secret referenced")
+        if re.search(r"^\s*workflow_run\s*:",text,re.M):
+            # workflow_run jobs hold a write token in default-branch context:
+            # never check out the triggering (possibly fork) head commit.
+            if re.search(r"^\s*ref\s*:.*(?:head_sha|head\.sha|pull_request\.head)",text,re.M):
+                errs.append(f"{p.name}: workflow_run must not check out triggering head")
+            if "workflow_run.conclusion" not in text:
+                errs.append(f"{p.name}: workflow_run must gate on conclusion")
+            # Watched names match upstream `name:` exactly or the watcher
+            # silently never fires; pages-build-deployment is GitHub's
+            # built-in Pages workflow and has no file in this repo.
+            watched=[]
+            block=re.search(r"workflow_run:\s*\n\s+workflows:\s*\n((?:[ \t]+- .+\n?)+)",text)
+            inline=re.search(r"workflow_run:\s*\n\s+workflows:\s*\[([^\]]*)\]",text)
+            if block:
+                watched=[x.strip().strip("\"'") for x in re.findall(r"^[ \t]+- (.+?)\s*$",block.group(1),re.M)]
+            elif inline:
+                watched=[x.strip().strip("\"'") for x in inline.group(1).split(",") if x.strip()]
+            if not watched: errs.append(f"{p.name}: workflow_run watched list unparseable")
+            for wname in watched:
+                if wname==wf_names.get(p.name):
+                    errs.append(f"{p.name}: workflow_run must not watch itself")
+                elif wname not in wf_names.values() and wname!="pages-build-deployment":
+                    errs.append(f"{p.name}: workflow_run watches unknown workflow: {wname}")
     return errs
 def check_provenance(root=ROOT):
     import importlib.util
