@@ -1,6 +1,6 @@
 # Oregon Benefits Navigator
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `02e59aadfca63b57…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `f052940795df8404…`
 <!-- wstarc-provenance:end -->
 
 **A free, plain-language guide to help you claim help you may already be entitled to.**
@@ -191,7 +191,7 @@ A denial is a decision, not a verdict on your worth or even necessarily on your 
 - **TANF JOBS disqualification / treatment-penalty reductions:** **90 days** (trigger wording varies by notice — file early). [26]
 - **Other benefits (general TANF/cash, ERDC child care):** **45 days**, using the written Administrative Hearing Request form (MSC 0443) returned to an ODHS/OHA office. Do not put medical eligibility in this 45-day bucket — that was an error corrected Dec 26, 2026. [26]
 - **OHP service denial by a CCO is a different track:** CCO must **receive your appeal within 60 days from the date on the notice**; CCO decides in 16 days (+14 possible); then OHA hearing within **120 days** of the appeal-resolution notice. OHA fee-for-service denial: hearing within **60 days** of notice date. See insurance playbook OHP box. [34]
-- **Keeping benefits during appeal ("continuing benefits"):** ask immediately — agency materials describe the later of the effective date or **10 days** after the notice date (medical: 10 days after receipt), but rule wording is not perfectly aligned, so **file by the earliest date** anyone gives you and state your receipt date. If you keep benefits and lose, you must repay what you weren't entitled to; if you don't keep them and win, the agency pays what you were owed. [25]
+- **Keeping benefits during appeal ("continuing benefits"):** ask immediately. For ODHS/OHA programs under OAR 461-025-0311, the legal deadline is the **later of** (a) the **10th day following the date of the notice** and (b) the **effective date** of the proposed action; the hearing request must be complete, and delay beyond your control is not counted. The MSC 0443 hearing-rights text adds, for medical only, **10 days after receipt** as another possible later date. **Earliest date is only a safety target, not the legal cutoff:** if you miss the earlier of those dates but are still before the later one, file immediately and state your receipt date — do not assume continuing benefits are lost. Exceptions exist (for example, some refugee-assistance time-limit endings and medical reductions/terminations caused by a change in law). If you keep benefits and lose, you may have to repay what you weren't entitled to; if you don't keep them and win, the agency pays what you were owed. [25][35]
 - Hearings are held by the Office of Administrative Hearings, independent of ODHS/OHA. You may bring a representative; for some programs representation is limited to lawyers or nonprofit legal services — legal aid can advise. [25]
 - If the agency hasn't decided your application in time (generally 45 days; 30 days for SNAP), that delay itself can be grounds for a hearing. [26]
 
@@ -277,7 +277,7 @@ A denial is a decision, not a verdict on your worth or even necessarily on your 
 
 ---
 
-## Sources (accessed December 20, 2026; [29]–[31] December 24, 2026; [32] December 25, 2026; [33]–[34] December 26, 2026)
+## Sources (accessed December 20, 2026; [29]–[31] December 24, 2026; [32] December 25, 2026; [33]–[35] December 26, 2026)
 
 [1] ODHS, Medical, Food, Cash and Child Care Benefits — https://www.oregon.gov/dhs/ASSISTANCE/
 [2] 211info, Contact Us — https://www.211info.org/contact-us/
@@ -320,3 +320,4 @@ A denial is a decision, not a verdict on your worth or even necessarily on your 
 
 [33] OAR 410-200-0145, Contested Case Hearing (medical eligibility: 90 days from receipt, presumed 5th day after sent) — https://oregon.public.law/rules/oar_410-200-0145 (public-law mirror; SOS OARD word-check still pending — verify before relying on exact wording)
 [34] Oregon Health Authority, OHP Appeals and Hearings (CCO 60/16 days, OHA 120/60 days, continuation, expedited) — https://www.oregon.gov/oha/HSD/OHP/Pages/Appeals-Hearings.aspx
+[35] ODHS Permanent Administrative Order SSP 29-2026, amending OAR 461-025-0311 (continuing benefits: complete hearing request by the later of the 10th day following notice date or effective date; delay beyond claimant control not counted) — https://www.oregon.gov/odhs/rules-policy/ssprules/ssp-29-2026.pdf

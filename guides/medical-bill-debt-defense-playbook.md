@@ -1,6 +1,6 @@
 # Medical Bill & Debt Collector Defense Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `5fedbe2ff080c689…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `097941354e518dd7…`
 <!-- wstarc-provenance:end -->
 
 
@@ -242,7 +242,7 @@ Oregon exemptions (amounts are date-bound — verify for your garnishment date):
 - **Wages (ORS 18.385):** generally **75% of disposable earnings** are exempt. For wages payable on/after July 1, 2026 and before July 1, 2027, garnishment also may not reduce net disposable earnings below **$400/week, $832/two weeks, $912/half-month, or $1,792/month**. Different rules apply to support/restitution, tax, and bankruptcy orders. An employer may not fire you because your earnings were garnished. [27]
 - **Bank accounts (ORS 18.785):** for ordinary garnishments, the financial institution must leave full customary access to a "base protected account balance" across your accounts there — **$2,600** for garnishments issued/in effect on/after July 1, 2026 and before July 1, 2027 — and review for protected benefit/retirement/public-assistance/unemployment/workers' compensation payments. Support/restitution and federal-benefits garnishments differ. [27][28]
 
-Exemptions often must be claimed promptly and correctly; get help the same week you receive garnishment papers. *(General guidance.)*
+**Challenge procedure (Oregon court garnishment):** use the **Challenge to Garnishment** form (ORS 18.850; a copy should come with the writ papers) only to claim exemptions, assert property is not garnishable, or assert the writ amount exceeds what is owed — it does **not** re-litigate whether the underlying judgment/debt is valid. Deliver the original in person or by first-class mail to the **court administrator for the court named in the writ**, and a copy to the **garnishor**, at the addresses on the writ/form. Deadlines run from delivery of the writ copy to you: **120 days** for an employer-garnishee wage-exemption challenge; **30 days** for every other basis. No filing fee (ORS 18.700(4)). You bear the burden of proving timely delivery, so hand-deliver for a file-stamped copy or mail early with proof and confirm receipt; put current mailing address/phone on the form because hearing notice goes there. After a challenge, claimed-exempt amounts are held for the court pending a summary hearing (may be by telecommunication); bring the writ/debt calculation/exemption notice, pay stubs or bank/benefit tracing proof, payoff proof if amount is disputed, and a one-page exempt-amount calculation. A person other than the debtor who claims an interest in the property uses the same form promptly (ORS 18.725). State-agency, support, and federal tax garnishments use different doors/deadlines — read the notice and get help the same week. [27][37] *(General guidance.)*
 
 ---
 
@@ -450,7 +450,7 @@ Then actually send Template 3 (and Template 4 if you want contact stopped) withi
 
 ---
 
-## Sources (accessed December 20, 2026)
+## Sources (accessed December 20, 2026; source 37 December 26, 2026)
 
 1. CMS — No Surprises Act at a Glance. https://www.cms.gov/files/document/nsa-at-a-glance.pdf
 2. CMS — No Surprises Act Key Protections. https://www.cms.gov/files/document/nsa-keyprotections.pdf
@@ -487,7 +487,7 @@ Then actually send Template 3 (and Template 4 if you want contact stopped) withi
 33. Oregon Judicial Department — Legal Help. https://www.courts.oregon.gov/courts/marion/help/pages/legal-help.aspx
 34. CFPB — Understand how the CFPB's Debt Collection Rule impacts you (archived). https://www.consumerfinance.gov/archive/blog/understand-how-cfpb-debt-collection-rule-impacts-you/
 35. CFPB — Semi-Annual Report, Spring 2025 (FCRA preemption interpretive rule summary). https://files.consumerfinance.gov/f/documents/cfpb_semi-annual-report_spring-2025.pdf
-36. Harvard Medical School, "AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance" (Dec. 24, 2026), reporting Reddy et al., *Science* (2026), DOI 10.1126/science.ael6556: 360 simulated conversations, 96% safe first responses, 17% stayed within safe guidelines after pushback, urgent/emergency advice abandoned in every such scenario. https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
+_. Oregon Legislature — ORS 18.700–18.725, 18.845, 18.850 (challenge grounds, delivery, 120/30-day deadlines, no fee, hearing, other-person claims); Oregon Department of Revenue garnishment guidance (agency route differs). https://www.oregonlegislature.gov/bills_laws/ors/ors018.html ; https://www.oregon.gov/dor/programs/Collections/Pages/Garnishments.aspx
 
 *If a link has moved, search the agency name plus the page title. Confirm phone numbers, deadlines, and exemption amounts on the official page before acting — several amounts in this playbook are date-bound.*
 

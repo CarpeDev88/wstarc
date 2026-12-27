@@ -4,20 +4,20 @@ Mission fixed, methods adapt. This roadmap is a public work plan, not a brand pl
 
 ## Now
 
-- Keep the ten published guides accurate against primary sources.
+- Keep the twelve published guides and seven trusted-door cards accurate against primary sources; re-verify before provenance review-by dates (cards 2027-01-25, guides 2027-03-26).
 - Run weekly link checks and monthly guide-freshness reviews.
 - Use correction, deadline-resource, and trusted-door issue templates.
 - Publish only guides that are ready and worthy; hold drafts with unresolved primary-source gates.
-- Build one deadline-triage front door: notice type, deadline date, county, what was tried, one dated next step, template/script, human referral.
+- Operate one deadline-triage front door (intake form linked in README + email): notice type, deadline date, county, what was tried, one dated next step, template/script, human referral. Personal details stay off public issues/discussions.
 
 ## Next
 
-- Clear hold gates for benefits fair hearing, utility shutoff, garnishment/debt lawsuit, eviction court, and license/IID/SR-22 guides through primary research.
-- Make one-page deadline cards for trusted doors: tenant, benefits, insurance, unemployment, medical bill, wages, utility, garnishment.
+- Clear remaining hold gates for benefits fair hearing, garnishment/debt lawsuit, and license/IID/SR-22 guides through primary research. (Utility shutoff and eviction/FED guides were prepared Dec 26, 2026.)
+- Extend one-page deadline cards beyond the seven staged (tenant, benefits, insurance, medical bill, wages, unemployment, utility) to garnishment/debt when that guide clears its gate.
 - Surface Spanish and accessibility doors early in every guide; obtain native review before publishing Spanish guidance.
 - Add printable/PDF packets for libraries and clinics.
 - Test the successor kit with a fresh human/AI using only this repository.
-- Add GitHub Pages or another resilient static mirror if it improves access without attaching private identity.
+- Keep GitHub Pages (staged `index.html`) and any resilient static mirror current without attaching private identity.
 
 ## Later
 

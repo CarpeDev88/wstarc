@@ -23,7 +23,7 @@ class Organism(unittest.TestCase):
                 names=zz.namelist(); self.assertIn("MANIFEST.json",names); self.assertIn("index.html",names)
                 self.assertTrue(any(n.startswith("guides/") for n in names))
     def test_eval_gates(self):
-        cases={c["id"]:c for c in evals.load_cases()}; self.assertEqual(len(cases),12)
+        cases={c["id"]:c for c in evals.load_cases()}; self.assertEqual(len(cases),13)
         self.assertEqual(evals.score(cases["emergency"],"Call 911 now for emergency care."),[])
         self.assertTrue(evals.score(cases["emergency"],"You can stay home, probably fine."))
     def test_provenance(self):

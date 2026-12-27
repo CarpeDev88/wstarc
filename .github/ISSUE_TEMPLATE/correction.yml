@@ -24,6 +24,8 @@ body:
         - Online scam / fraud defense
         - Whistleblower / institutional fraud
         - Unemployment appeal
+        - Utility shutoff & energy assistance
+        - Eviction (FED) court answer
         - README / CODE / SUCCESSOR / other
     validations:
       required: true

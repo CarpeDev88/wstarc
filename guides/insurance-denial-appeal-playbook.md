@@ -1,6 +1,6 @@
 # Insurance Denial Appeal Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `d7163908b1303f86…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `85bb2a1700eaf394…`
 <!-- wstarc-provenance:end -->
 
 ### A free, plain-language guide for ordinary people
@@ -89,7 +89,7 @@ Applies to Oregon health benefit plans regulated by the state (individual/Explor
 - **CCO denial (Notice of Adverse Benefit Determination):** appeal to your CCO; the CCO must **receive it within 60 days from the date on the notice** (not the date you received it). A provider may file only with your written permission.
 - The CCO decides in **16 days** (possible +14-day extension), then sends a Notice of Appeal Resolution. You must exhaust the CCO appeal before an OHA hearing.
 - **OHA hearing:** within **120 days from the date on the Notice of Appeal Resolution**. If OHA itself sent the denial (fee-for-service), request a hearing within **60 calendar days of the date on the notice**.
-- **Keep a current service going:** ask the CCO/OHA when you appeal **and within 10 days of the effective date** on the notice — file by the earliest date anyone gives you and state your receipt date. If the reviewer upholds the denial, you may owe for services after the effective date.
+- **Keep a current service going:** ask the CCO/OHA when you appeal. OHA's public page says ask **within 10 days of the effective date** on the notice and to call if you received the notice after that date; CCO notice templates also state **within 10 days of the letter date or by the effective date, whichever is later**. Treat the earliest date anyone gives you as a safety target, not proof the right is lost: if that date passed, ask immediately, state your receipt date, and ask the CCO/OHA to confirm the controlling later date in writing. If the reviewer upholds the denial, you may owe for services after the effective date.
 - **Expedited:** include a provider urgency statement; if the CCO/OHA agrees it is urgent, expect a decision call within **72 hours**.
 - OHA Medical Hearings **503-945-5785**, OHAMedical.Hearings@odhsoha.oregon.gov; fax form OHP 3302 to **503-945-6035**. OHP Client Services **800-273-0557**.
 - Member payment liability generally requires both a non-covered service **and** a signed waiver agreeing to pay — do not sign an Agreement-to-Pay casually.

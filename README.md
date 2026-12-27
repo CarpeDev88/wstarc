@@ -44,6 +44,10 @@ General information only, not legal or medical advice. Verify deadlines against 
 - [Local chapter fork](templates/local-chapter/README.md)
 - [Corrections log](CORRECTIONS.md) — privacy-safe, claims never people
 - [Provenance manifest](provenance.json) — version/expiry/hash for every guide/card; expired = verify before relying
+- [Trusted doors](trusted-doors/README.md) — permission-first referral doors and one-page cards
+- [Toolkit](toolkit/README.md) — deadline simulator, chapter fork, offline packet, pattern/door schemas
+- [Always-working automation](docs/ALWAYS-WORKING.md) — deterministic GitHub heartbeat, issue/discussion routing, honest limits
+- [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Roadmap](ROADMAP.md)
 - [CHANGELOG](CHANGELOG.md)
 - [LICENSE](LICENSE.md)
 

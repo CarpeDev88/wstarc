@@ -1,13 +1,13 @@
 # Benefits denial / cut / renewal — protect the hearing clock
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `74cea94b593f1e96…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-01-25** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../../provenance.json](../../provenance.json) · content SHA-256 `919a2397df40c51c…`
 <!-- wstarc-provenance:end -->
 
 **WSTARC deadline card — Oregon — verified Dec 26, 2026. Print one page; recheck phones before reprinting.**
 
 ## First 15 minutes
 1. Photograph the notice. Circle: program (SNAP/TANF/ERDC/OHP), decision date, effective date, **appeal/hearing deadline**, reason, verification requested.
-2. Ask immediately: **“How do I request a fair hearing, and can benefits continue while I appeal?”** Continuing benefits usually require asking within about **10 days** (exact trigger varies) — ask today, do not wait for the hearing deadline. Medical-eligibility hearing requests are generally **90 days from receipt** of the notice; CCO service appeals are much shorter (**60 days** to the CCO). Deadlines differ by program — do not guess from another program.
+2. Ask immediately: **“How do I request a fair hearing, and can benefits continue while I appeal?”** Continuing benefits: ask today — the ODHS/OHA legal deadline is generally the **later of** the 10th day after the notice date or the effective date (medical may add 10 days after receipt), so missing the earlier date does not automatically end the right; file immediately and state receipt date. Medical-eligibility hearing requests are generally **90 days from receipt** of the notice; CCO service appeals are much shorter (**60 days** to the CCO). Deadlines differ by program — do not guess from another program.
 3. Keep proof of every submission (screenshot, fax confirmation, stamped copy, name/date of worker).
 
 ## Call today

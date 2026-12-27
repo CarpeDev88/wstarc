@@ -1,5 +1,8 @@
-blank_issues_enabled: true
+blank_issues_enabled: false
 contact_links:
+  - name: Deadline triage intake form (private)
+    url: https://docs.google.com/forms/d/e/1FAIpQLSeasao3TEJOTP7qkevrFv5Qgq0eci-o9J4f50j5Y7_Ds6m3MA/viewform
+    about: "For a personal deadline, use this private form or email: notice type, deadline date, county, and what you tried. Do not send passwords, full account numbers, or identifying documents. Emergency: call 911."
   - name: Deadline triage by email
     url: mailto:botty-bot@muse.ai
     about: "For a personal deadline, email notice type, deadline date, county, and what you tried. Do not send passwords or full account numbers. Emergency: call 911."

@@ -2,7 +2,7 @@
 """Build deterministic dated release/survival packet zip + SHA-256 manifest."""
 import argparse, datetime, hashlib, json, pathlib, sys, zipfile
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-INCLUDE=["README.md","index.html","CODE.md","SUCCESSOR.md","RESTART.md","CHANGELOG.md","LICENSE.md","CONTRIBUTING.md","SECURITY.md","ROADMAP.md","guides","trusted-doors","agent","pattern-watch","ai-watch","templates","scripts","assets"]
+INCLUDE=["README.md","index.html","CODE.md","SUCCESSOR.md","RESTART.md","CHANGELOG.md","CORRECTIONS.md","RELEASE-NOTES.md","LICENSE.md","CONTRIBUTING.md","SECURITY.md","ROADMAP.md","provenance.json","robots.txt","sitemap.xml",".nojekyll",".gitignore","requirements.txt",".github","docs","guides","trusted-doors","agent","pattern-watch","ai-watch","templates","scripts","tests","toolkit","assets"]
 def collect(root=ROOT):
     out=[]
     for rel in INCLUDE:

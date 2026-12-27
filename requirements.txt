@@ -1,0 +1,5 @@
+# WSTARC organism is Python standard-library only: no third-party dependencies.
+# This file exists so Dependabot pip scanning has a manifest if that ever changes.
+# Dependabot pip is therefore expected to be quiet/no-op until a real dependency is added;
+# do not add packages solely to make it active. Any future dependency needs a pinned version,
+# license/security review, and a validator/test update in the same change.
