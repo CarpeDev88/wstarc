@@ -12,7 +12,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "ab2f8f5a792c5dcb4ef03d7695fb463930a5e76e5e2f51e0048acda9099cf1d2"
+      "sha256": "b832304c9327bc73bf8aa9fbc42cdc5ca8cca591f253055ae091286d9dce3969"
     },
     {
       "path": "guides/eviction-fed-court-playbook.md",
@@ -52,7 +52,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "412a2b820879b25011cd488b28926c1f29182d021d1df4642442f45f60673a54"
+      "sha256": "892945a08f3a0a51b535e4f7a3c845497501ef2242f269b3fb34430465f2a3aa"
     },
     {
       "path": "guides/oregon-benefits-navigator.md",
@@ -195,5 +195,5 @@
       "sha256": "2e91b253e119852f0f98ed589c3b613bd797c764fdbdc487bf2fa27e38a9f036"
     }
   ],
-  "manifest_sha256": "ebd6659a7e8901e962d4e50553acee35ea3f8aae5a8b83e83e6c5b3b9c1ba00f"
+  "manifest_sha256": "18441464330f62a52c18f298d318a6c59215cf04a71a211ccdf97f5db4f279bd"
 }

@@ -1,6 +1,6 @@
 # Credit Report Dispute & Debt Defense Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `ab2f8f5a792c5dcb…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `b832304c9327bc73…`
 <!-- wstarc-provenance:end -->
 
 
@@ -348,7 +348,7 @@ Sometimes the mark is real — a late payment during a hospital stay, a job loss
 10. FCRA reporting time limits (15 U.S.C. § 1681c) and CFPB plain-language summary — summarized at https://econocents.com/guides/how-long-negative-marks-stay and https://pocketplain.com/credit-score/negative-items-credit-report/
 11. Oregon statute of limitations on debt (ORS 12.080, 12.090, 12.230, 12.240) — summarized at https://mycreditguide.org/debt-statute-of-limitations/oregon/ and https://freelegalpath.com/oregon/debt-statute-of-limitations/
 12. CFPB advisory opinion / Regulation F time-barred debt prohibition (12 C.F.R. § 1006.26(b)) — https://www.regulations.gov/document/CFPB-2023-0001-0011
-13. Goodwill letters vs. disputes; no right to remove accurate information; frivolous-dispute and statement-of-dispute rules — summarized at https://aicreditcare.com/blog/goodwill-letter/ and https://banrox.com/blog/goodwill-letter-remove-late-payment
+13. CFPB, "Is it possible to remove accurate but negative information from my credit report?" (no right to remove accurate information; dispute rights for inaccuracies) — https://www.consumerfinance.gov/ask-cfpb/is-it-possible-to-remove-accurate-negative-information-from-my-credit-report-en-1249/ (replaced secondary summary Dec. 27, 2026 after link-check timeouts; page verified live that day)
 14. Oregon free-help listings (Oregon DOJ hotline, Oregon Law Help, LASO, Oregon State Bar, 211) — https://www.oregon.gov/boli/about/Pages/Immediate-Needs-Resources.aspx and https://www.courts.oregon.gov/courts/marion/help/pages/legal-help.aspx
 15. CFPB identity-theft block guidance (4 business days; IdentityTheft.gov report) — https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-am-a-victim-of-identity-theft-en-31/
 

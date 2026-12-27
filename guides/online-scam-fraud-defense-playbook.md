@@ -1,6 +1,6 @@
 # Online Scam & Internet Fraud Defense Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `412a2b820879b250…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `892945a08f3a0a51…`
 <!-- wstarc-provenance:end -->
 
 
@@ -322,7 +322,7 @@ Send by certified mail with return receipt or the bank's secure upload; keep cop
 1. FTC, "New FTC Data Show a Big Jump in Reported Losses to Fraud to $12.5 Billion in 2024" (Mar 10, 2025) — https://www.ftc.gov/news-events/news/press-releases/2025/03/new-ftc-data-show-big-jump-reported-losses-fraud-125-billion-2024
 2. FBI IC3 Recovery Asset Team / Financial Fraud Kill Chain and ~72-hour window — summarized at https://legalclarity.org/how-to-report-wire-fraud-to-the-fbi-and-what-happens-next/ and https://guard.io/blog/how-to-report-a-scam-ftc-ic3
 3. IC3 filing details, confirmation handling, pattern referral — summarized at https://guard.io/blog/how-to-report-a-scam-ftc-ic3
-4. Zelle fraud-vs-scam distinction, imposter-scam reimbursement policy (eff. Jun 30, 2023), Regulation E clocks/liability — summarized at https://chargebackclock.com/guides/zelle-refund-rules.html
+4. Regulation E, 12 CFR Part 1005 (error-resolution clocks/liability) — https://www.ecfr.gov/current/title-12/chapter-X/part-1005 ; Zelle imposter-scam reimbursement policy (eff. Jun. 30, 2023) and fraud-vs-scam distinction — U.S. Senate Permanent Subcommittee on Investigations majority staff report (July 23, 2024), https://www.hsgac.senate.gov/wp-content/uploads/2024.7.23-PSI-Majority-Staff-Report-on-Zelle.pdf (replaced secondary summary Dec. 27, 2026 after link-check timeouts; page verified live that day)
 5. CFPB Regulation E FAQs (fraudulently induced code-sharing = unauthorized) — summarized at https://recoursepay.com/guides/bank-transfer/ and https://thepracticalbrief.com/household/zelle-scam-refund/
 6. CFTC, "Six Warning Signs of Online Financial Romance Frauds" — https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RomanceScam.html
 7. FTC older-adult imposter-loss growth — summarized at https://Protractor.NET/digital-safety/government-impersonation-scams/
