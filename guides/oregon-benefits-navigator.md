@@ -1,6 +1,6 @@
 # Oregon Benefits Navigator
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `f052940795df8404…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `0262ab97ba903eeb…`
 <!-- wstarc-provenance:end -->
 
 **A free, plain-language guide to help you claim help you may already be entitled to.**
@@ -51,7 +51,7 @@ Oregon built ONE so you don't have to apply at four offices. One application can
 
 **New SNAP proof rule (verified in secondary reporting of ODHS policy):** starting **November 21, 2026**, people applying for or renewing SNAP must show proof of housing and utility costs they report — lease, mortgage statement, or utility bill. [3][4] Gather these before you apply.
 
-**SNAP verification watch (Dec 25, 2026):** a December 23, 2026 federal executive order directs USDA to propose rules (due ~March 2027) that would end most applicant self-attestation, expand state quality-control sampling, and add digital-identity checks for eligibility and EBT. **The order itself does not change your benefits or eligibility today** — proposed rules still go through public comment before anything takes effect. Practical move now: keep proof documents (ID, lease, utility bills, pay records) gathered and current, because verification is likely to tighten during 2027. Source: White House fact sheet, Dec 23, 2026 [32] — https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/
+**SNAP verification watch (Dec 25, 2026):** a December 23, 2026 federal executive order directs USDA to propose rules (due ~March 2027) that would end most applicant self-attestation, expand state quality-control sampling, and add digital-identity checks for eligibility and EBT. **The order itself does not change your benefits or eligibility today** — proposed rules still go through public comment before anything takes effect. Practical move now: keep proof documents (ID, lease, utility bills, pay records) gathered and current, because verification is likely to tighten during 2027. Source: White House fact sheet, Dec 23, 2026 [32] — https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-the-integrity-of-the-supplemental-nutrition-assistance-program/ **Farm bill update (Dec 27, 2026):** the same day, H.R. 11270, the Farm, Food, and National Security Act of 2026, was signed into law (White House, Dec 23, 2026); AP/USA Today report it delays the state SNAP benefit cost-share for high-error-rate states by two years, to October 1, 2029. That delay does not cancel the executive order's separate rulemaking above — watch both tracks, and do not treat either as an immediate change to your benefits. https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/
 
 ---
 

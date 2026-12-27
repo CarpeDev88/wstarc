@@ -62,7 +62,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "f052940795df84045600359d0f243a13b8b67261f5a258e795ab9f0853cda066"
+      "sha256": "0262ab97ba903eeb0562ab9c37d2c88b81996de96a3c93c06795048b5a9d88cf"
     },
     {
       "path": "guides/oregon-second-chance-playbook.md",
@@ -195,5 +195,5 @@
       "sha256": "2e91b253e119852f0f98ed589c3b613bd797c764fdbdc487bf2fa27e38a9f036"
     }
   ],
-  "manifest_sha256": "11cbb0c1f4cb6e1c0eb9f5519865ee7ca28751e6ce993b4d99ac0050d0747d51"
+  "manifest_sha256": "ebd6659a7e8901e962d4e50553acee35ea3f8aae5a8b83e83e6c5b3b9c1ba00f"
 }
