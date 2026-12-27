@@ -137,15 +137,61 @@ def failure_issue(repo,workflow,run_url):
             "--body",body,"--label","automation-failure"]).strip()
     return {"action":"created","url":url,"marker":mark}
 
-def recover_issue(repo,workflow):
+def recover_issue(repo,workflow,run_url=""):
     key=fingerprint(workflow); mark=marker("automation-failure",key)
     decision=dedupe_decision(open_issues(repo,"label:automation-failure"),mark)
     if decision["action"]=="create": return {"action":"none"}
     number=str(decision["number"])
+    run_line=f"\n\nRun: {run_url}" if run_url else ""
     gh(["issue","comment",number,"--repo",repo,"--body",
-        f"Recovered: {workflow} succeeded. Closing deduped automation-failure issue.\n\n{SIGN}"])
+        f"Recovered: {workflow} succeeded. Closing deduped automation-failure issue.{run_line}\n\n{SIGN}"])
     gh(["issue","close",number,"--repo",repo,"--reason","completed"])
     return {"action":"closed","number":decision["number"]}
+
+# workflow_run watcher allowlist: exact upstream `name:` -> canonical label
+# used for the dedupe fingerprint. "Mission ops" must stay identical to the
+# label mission-ops.yml's own failure/recover jobs pass, so both paths share
+# one deduped issue instead of filing duplicates. pages-build-deployment is
+# GitHub's built-in Pages workflow. The watcher itself is deliberately
+# absent: it can never retrigger or file an issue about itself.
+WATCHED_WORKFLOWS={"Validate organism":"Validate organism",
+                   "Mission ops (always working)":"Mission ops",
+                   "CodeQL":"CodeQL",
+                   "pages-build-deployment":"Pages"}
+
+def workflow_run_decision(event,repo):
+    """Decide failure/recover/ignore from a workflow_run event, as data.
+
+    Defense in depth behind the workflow's own trigger filters: re-check
+    allowlist, conclusion, main branch, and same-repository head here, so a
+    fork or pull-request run can never open/close a public issue even if the
+    YAML filters are later loosened. Only failure opens; only success
+    recovers; cancelled/timed_out/skipped are ignored (not proof of breakage
+    or recovery)."""
+    run=event.get("workflow_run") or {}
+    name=run.get("name") or ""; conclusion=run.get("conclusion") or ""
+    base={"workflow":name,"conclusion":conclusion}
+    if name not in WATCHED_WORKFLOWS: return {**base,"action":"ignore","reason":"not-watched"}
+    if conclusion not in ("failure","success"):
+        return {**base,"action":"ignore","reason":"conclusion-not-failure-or-success"}
+    if (run.get("head_branch") or "")!="main":
+        return {**base,"action":"ignore","reason":"not-main-branch"}
+    head_repo=((run.get("head_repository") or {}).get("full_name") or "")
+    if not repo or head_repo!=repo:
+        return {**base,"action":"ignore","reason":"head-repository-mismatch"}
+    run_url=run.get("html_url") or ""
+    if not run_url.startswith(f"https://github.com/{repo}/actions/runs/"):
+        run_url=""  # never post an unexpected URL into a public issue
+    return {**base,"action":"failure" if conclusion=="failure" else "recover",
+            "canonical":WATCHED_WORKFLOWS[name],"run_url":run_url}
+
+def apply_workflow_run(event,repo):
+    d=workflow_run_decision(event,repo)
+    if d["action"]=="failure":
+        return {**d,"decision":"failure",**failure_issue(repo,d["canonical"],d["run_url"])}
+    if d["action"]=="recover":
+        return {**d,"decision":"recover",**recover_issue(repo,d["canonical"],d["run_url"])}
+    return d
 
 def freshness_issue(repo,h):
     mark=marker("freshness-alert","v1"); decision=dedupe_decision(open_issues(repo,"label:freshness-alert"),mark)
@@ -170,7 +216,7 @@ def main(argv=None):
     ap=argparse.ArgumentParser(); sub=ap.add_subparsers(dest="cmd",required=True)
     p=sub.add_parser("health"); p.add_argument("--today"); p.add_argument("--warn-days",type=int,default=30)
     p.add_argument("--format",choices=("json","markdown"),default="json")
-    for name in ("issue-event","discussion-event"):
+    for name in ("issue-event","discussion-event","workflow-run-event"):
         p=sub.add_parser(name); p.add_argument("--event",required=True); p.add_argument("--repo")
         p.add_argument("--apply",action="store_true")
     for name in ("failure","recover"):
@@ -183,18 +229,21 @@ def main(argv=None):
         h=health(datetime.date.fromisoformat(a.today) if a.today else None,a.warn_days)
         print(health_markdown(h) if a.format=="markdown" else json.dumps(h,indent=2))
         return 0 if h["ok"] else 1
-    if a.cmd in ("issue-event","discussion-event"):
+    if a.cmd in ("issue-event","discussion-event","workflow-run-event"):
         event=json.loads(pathlib.Path(a.event).read_text())
         if a.apply:
             if not a.repo: ap.error("--repo required with --apply")
-            result=apply_issue(event,a.repo) if a.cmd=="issue-event" else apply_discussion(event,a.repo)
+            result=(apply_issue(event,a.repo) if a.cmd=="issue-event"
+                    else apply_discussion(event,a.repo) if a.cmd=="discussion-event"
+                    else apply_workflow_run(event,a.repo))
         elif a.cmd=="issue-event": result=issue_decision(event)
+        elif a.cmd=="workflow-run-event": result=workflow_run_decision(event,a.repo or "")
         else:
             d=event.get("discussion") or {}
             result=route_discussion(d.get("title") or "",d.get("body") or "",((d.get("category") or {}).get("name") or ""))
         print(json.dumps(result,indent=2)); return 0
     if a.cmd=="failure": print(json.dumps(failure_issue(a.repo,a.workflow,a.run_url),indent=2)); return 0
-    if a.cmd=="recover": print(json.dumps(recover_issue(a.repo,a.workflow),indent=2)); return 0
+    if a.cmd=="recover": print(json.dumps(recover_issue(a.repo,a.workflow,a.run_url),indent=2)); return 0
     if a.cmd=="freshness-issue":
         h=health(datetime.date.fromisoformat(a.today) if a.today else None,a.warn_days)
         print(health_markdown(h)); print(json.dumps(freshness_issue(a.repo,h),indent=2)); return 0
