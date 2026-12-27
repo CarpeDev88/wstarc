@@ -16,3 +16,8 @@
 - 2026-12-26 staging (prepared, upload pending steward): deadline intake form linked from README/Pages/issue contact links; blank issues disabled so privacy warnings and labels apply; correction template covers all twelve guides.
 - 2026-12-26 staging: trusted-doors kit with seven provenance-tracked cards, wstarc_ai package, toolkit, deterministic mission-ops automation (daily health/freshness/failure dedupe, issue triage, discussion routing), full-organism release packet including provenance/toolkit/tests/workflows.
 - 2026-12-26 accuracy staging: benefits continuing-benefits later-of deadline clarified (earliest = safety target only), Oregon garnishment Challenge procedure added to medical guide, staging link fixes backported to canonical guides, Actions pins reconciled to Dependabot-merged upstream, blank-issue/template and Dependabot-pip behavior documented.
+
+## 2026-12-26 — Stewardship doctrine + intake fallback
+- Added docs/STEWARDSHIP.md (NIST AI RMF + IRS governance + Oregon court primary anchors; replies first, accuracy before reach, permission before distribution).
+- Added intake.html static email-fallback door (collects/stores nothing) linked from homepage/README; resilience buy #1 done.
+- Added scripts/stewardship_check.py + tests; suites 126 OK, validator OK.

@@ -42,6 +42,8 @@ General information only, not legal or medical advice. Verify deadlines against 
 - [AI Watch method](ai-watch/README.md)
 - [Organism scripts](scripts/README.md) — site/release/validate/eval builders
 - [Local chapter fork](templates/local-chapter/README.md)
+- [Stewardship doctrine](docs/STEWARDSHIP.md) — replies first, accuracy before reach, permission before distribution
+- [Email fallback intake](intake.html) — no-form deadline triage door
 - [Corrections log](CORRECTIONS.md) — privacy-safe, claims never people
 - [Provenance manifest](provenance.json) — version/expiry/hash for every guide/card; expired = verify before relying
 - [Trusted doors](trusted-doors/README.md) — permission-first referral doors and one-page cards
