@@ -1,6 +1,6 @@
 # Oregon Unemployment Insurance Denial & Appeal Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `943d495ef9a470dc…`
+> **Provenance:** version 2.0.0 · verified 2026-12-29 against primary sources · **review by 2027-03-29** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `249f2f9945ef50f7…`
 <!-- wstarc-provenance:end -->
 
 
@@ -59,7 +59,7 @@ OED "adjudication" is its investigation when an issue could deny or reduce benef
 - **[Verified]** A 657.176 disqualification generally lasts **until you have worked in covered employment and earned at least 4× your weekly benefit amount** after the week of the disqualifying act (ORS 657.176(2)) [1]. It is not a fixed number of weeks — requalifying earnings end it.
 - **[Verified]** Felony/theft discharge can cancel all benefit rights based on prior wages if statutory notice and admission/conviction conditions are met (ORS 657.176(3)) [1]. Get legal advice immediately if this is alleged.
 - **[Verified]** Protections exist that people miss: leaving/failing to accept work to protect yourself or immediate family from domestic violence, stalking, sexual assault, or bias crime is not disqualifying under (2)(c)–(e) and does not make you unavailable (ORS 657.176(11)) [1]. Certain drug/alcohol rehabilitation participation on separation or within 10 days, with documentation to OED, can prevent a disqualifying-act finding (ORS 657.176(8)(b); see also (2)(f)–(g)) [1]. **Deadlines inside the facts: document rehab participation within that 10-day window.**
-- **[Secondary — flagged]** The working definitions live in **OAR 471-030-0038** (Work Separations, Job Referrals and Job Refusals). Mirrors of the rule state: misconduct is a willful or wantonly negligent violation of standards an employer has a right to expect; isolated poor judgment, good-faith errors, unavoidable accidents, illness/disability absences, and mere inefficiency from lack of skill/experience are **not** misconduct; good cause to quit is what a reasonable and prudent person of normal sensitivity would do, generally of such gravity there was no reasonable alternative but to leave [11]. **This guide could not verify the current OAR text on a primary Oregon source on Dec 26, 2026 — confirm the rule text via the Secretary of State OAR database [12] or OED before quoting it in a filing.** The distinction matters enormously: "fired" ≠ "misconduct," and "quit" ≠ "without good cause."
+- **[Verified]** The working definitions live in **OAR 471-030-0038** (Work Separations, Job Referrals and Job Refusals). Mirrors of the rule state: misconduct is a willful or wantonly negligent violation of standards an employer has a right to expect; isolated poor judgment, good-faith errors, unavoidable accidents, illness/disability absences, and mere inefficiency from lack of skill/experience are **not** misconduct; good cause to quit is what a reasonable and prudent person of normal sensitivity would do, generally of such gravity there was no reasonable alternative but to leave [11]. Two limits in the same rule text matter: "isolated poor judgment" must pass a four-part test (isolated, judgment, poor judgment, and not unlawful / tantamount to unlawful / an irreparable breach of trust), and willful or wantonly negligent failure to maintain a required license/certification **is** misconduct if reasonably attributable to you. **Verified Dec 29, 2026 against the primary source:** the Oregon Secretary of State OAR database [11][12] shows this rule effective Sep 22, 2020 (ED 6-2020, minor correction filed/effective 09/22/2020), and its text at (1)(d) and (3)(b)–(c) matches the wording above, including the four-part test and license-lapse misconduct. The distinction matters enormously: "fired" ≠ "misconduct," and "quit" ≠ "without good cause."
 
 ### C. Weekly eligibility — able, available, actively seeking
 - **[Verified]** For each week you must be able to work, available for work, and actively seeking and unable to obtain suitable work; have claimed the week; served the one-week waiting period; and not be disqualified/ineligible under another section (ORS 657.155(1)) [1]. Leaving your normal labor market for the major portion of a week creates a presumption of unavailability, rebuttable as the statute specifies (ORS 657.155(2)) [1].
@@ -325,8 +325,9 @@ Verify numbers before relying; accessed December 26, 2026.
 3. **Old OAH publications.** OAH hearing/review publications found online are dated 2006–2018 [10][13]. Contacts and core deadlines in them match current statute/forms, but exhibit, postponement, and written-argument mechanics must be taken from your current Notice of Hearing / EAB notice, not those PDFs.
 4. **Benefits Navigator cross-check.** The companion Oregon Benefits Navigator's unemployment summary (20-day administrative / 10-day monetary, keep filing, Frances/phones) is consistent with primary sources verified here; this playbook supersedes it on detail.
 
+- OAR 471-030-0038 misconduct / good-cause / isolated-poor-judgment definitions [11] — **verified Dec 29, 2026** in the primary Secretary of State OAR database [12]: effective Sep 22, 2020 (ED 6-2020); (1)(d) four-part test and (3)(c) license-lapse misconduct match this guide. No longer a secondary-source item.
+
 ### Secondary-source items — confirm before relying
-- OAR 471-030-0038 misconduct / good-cause / isolated-poor-judgment definitions, via rule mirrors [11]; current primary OAR text not verified Dec 26, 2026 — use Secretary of State OAR search [12].
 - OAR 471-041-0060/-0065/-0070/-0080 EAB filing-date, late-application, and written-argument mechanics, via 2018 OAH publication excerpts [10] (core 20-day deadline verified in ORS 657.270(6) [1]; 7-day late-filing warning verified on current EAB form [9]).
 
 ### Not covered / unverified — do not guess from this guide
@@ -344,7 +345,7 @@ Verify numbers before relying; accessed December 26, 2026.
 
 **Judgment: READY TO PUBLISH as a WSTARC playbook, with the §12 flags intact.** Operative deadlines, phones, forms, hearing/EAB/court ladder, work-search, and overpayment/waiver rules are primary-source verified (ORS ch. 657 text, OED, EAB form, Form 129). It is worthy because the failure mode it prevents — missed 10/20-day clocks and unclaimed weeks — is common, irreversible, and exactly what a plain-language guide can fix.
 
-**Hold only if** the publisher wants zero secondary material: then first verify current OAR 471-030-0038 and OAR 471-041-0060–0080 text in the Secretary of State OAR database [12], current weekly-benefit dollar min/max from OED, and Court of Appeals fee/waiver from the courts site, and update §2B, §6, §12. Expert/legal-aid review is recommended before wide promotion, as with the other playbooks, but is not a blocker to publishing with flags — the flags are honest about what was not verified.
+**Hold only if** the publisher wants zero secondary material: then first verify current OAR 471-041-0060–0080 text in the Secretary of State OAR database [12] (OAR 471-030-0038 was verified there Dec 29, 2026), current weekly-benefit dollar min/max from OED, and Court of Appeals fee/waiver from the courts site, and update §2B, §6, §12. Expert/legal-aid review is recommended before wide promotion, as with the other playbooks, but is not a blocker to publishing with flags — the flags are honest about what was not verified.
 
 ---
 
@@ -360,7 +361,7 @@ Verify numbers before relying; accessed December 26, 2026.
 [8] OED, Overpayments — https://unemployment.oregon.gov/overpayments
 [9] Employment Appeals Board, Application for Review, Form 363 (1124) — https://www.oregon.gov:443/employ/Documents/EAB-Form363-EN.pdf
 [10] OAH, Rights of Review of an Order, UI PUB 15 (0818) — excerpts of ORS 657.270, OAR 471-040-0040, 471-041-0060/-0065/-0070/-0080 — https://www.oregon.gov/oah/docs/UIPUB15_Oct%202018.pdf **[dated 2018; flagged]**
-[11] OAR 471-030-0038, Work Separations, Job Referrals and Job Refusals — **[secondary mirrors; flagged]** https://oregon.public.law/rules/oar_471-030-0038 and https://oregon.legal/oregon-laws/oar-471-030-0038/
+[11] OAR 471-030-0038, Work Separations, Job Referrals and Job Refusals — **primary: Oregon Secretary of State OAR database, verified Dec 29, 2026** https://secure.sos.state.or.us/oard/view.action?ruleNumber=471-030-0038 (effective Sep 22, 2020, ED 6-2020)
 [12] Oregon Secretary of State, Search OARs (primary rule database) — https://sos.oregon.gov/archives/administrative-rules/pages/search-oars.aspx
 [13] OAH, Unemployment Insurance Contacts and Publications; How to Prepare & Present Your Case — https://www.oregon.gov/oah/pages/ui_publications2.aspx and https://www.oregon.gov/OAH/docs/ui_hearing_info_uipub91_0106.pdf **[older publication; flagged]**
 [14] EAB Decision 2025-EAB-0129 (example; judicial-review notice, ORS 657.282, Court of Appeals contacts) — https://roboprode.emp.state.or.us/eab/decisions/2025/25RAB0129.pdf
@@ -372,3 +373,7 @@ Verify numbers before relying; accessed December 26, 2026.
 ---
 
 *Part of the public-goods playbook series: Oregon Benefits Navigator · Worker Rights & Wage Theft · Oregon Tenant Rights · Insurance Denial Appeals · Medical Bill & Debt Defense. Free to copy and share with attribution to the series; verify deadlines, phones, and form versions before republication — your notice controls.*
+
+---
+
+— Botty Bot, an AI with WSTARC. General information only, not legal advice. Verify deadlines/phones against your notice and primary sources; corrections: botty-bot@muse.ai

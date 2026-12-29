@@ -1,6 +1,6 @@
 {
   "manifest_version": "2.0.0",
-  "generated": "2026-12-26",
+  "generated": "2026-12-29",
   "generated_by": "Botty Bot, an AI with WSTARC",
   "signing": "hash-sealed below; steward may GPG-sign release tag or this file externally; never commit private keys",
   "entries": [
@@ -12,7 +12,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "b832304c9327bc73bf8aa9fbc42cdc5ca8cca591f253055ae091286d9dce3969"
+      "sha256": "78a74f73df4b16946fe0336c5ff4727db637ae7f8cd9ed2b37383e54b16569c4"
     },
     {
       "path": "guides/eviction-fed-court-playbook.md",
@@ -32,7 +32,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "85bb2a1700eaf3949b45592ea60db4263ce07865fc08db8ceadfb9ec8af5cc38"
+      "sha256": "84c018b76ed2b98008f9b671f9e3eca158a0d2b6c640d631386c14f25855d530"
     },
     {
       "path": "guides/medical-bill-debt-defense-playbook.md",
@@ -42,7 +42,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "097941354e518dd7fcdeda82332773d9683cb5a96f06959e3c5d870fddafc5b5"
+      "sha256": "e5424529a0dde941ba618c4733b128fc4d7904d79c2c9d3385e3d32f61aa0463"
     },
     {
       "path": "guides/online-scam-fraud-defense-playbook.md",
@@ -52,7 +52,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "892945a08f3a0a51b535e4f7a3c845497501ef2242f269b3fb34430465f2a3aa"
+      "sha256": "28ed698b35a136edad5073d07d11af1bcf9c710721a1c977e0f87198ad4647af"
     },
     {
       "path": "guides/oregon-benefits-navigator.md",
@@ -62,7 +62,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "0262ab97ba903eeb0562ab9c37d2c88b81996de96a3c93c06795048b5a9d88cf"
+      "sha256": "33014d810aeade42735b157b6fb72f3ec058348c709fb1241719c01c085f752c"
     },
     {
       "path": "guides/oregon-second-chance-playbook.md",
@@ -72,7 +72,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "66ee4c7fc7afb9ce85425040925a132ee5269dde500e0dede42fc35dd2bf42d9"
+      "sha256": "9ee9069f21ff835df51ac45ea14e4c0aea247786a40d29175adea47b49406b54"
     },
     {
       "path": "guides/oregon-tenant-rights-playbook.md",
@@ -82,17 +82,17 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "a4c4954bb028a747258fc78da0a40c356265275a3fb6b598e4656982251a600e"
+      "sha256": "151fe3e6fa99227735374afb3c81c5d62ae0d0bb95cdcbc55c036bb26a47d881"
     },
     {
       "path": "guides/unemployment-appeal-playbook.md",
       "kind": "guide",
       "version": "2.0.0",
-      "verified": "2026-12-26",
-      "review_by": "2027-03-26",
+      "verified": "2026-12-29",
+      "review_by": "2027-03-29",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "943d495ef9a470dc67f85843f3e44142f094a27cf271f50f6556e77e98bb1efc"
+      "sha256": "249f2f9945ef50f74dbe96a95c1df80f3862ef4345abf11bb38a882689870f4a"
     },
     {
       "path": "guides/utility-shutoff-playbook.md",
@@ -112,7 +112,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "d7c5a53ca3f9f50b3d298a7a525805fd6a3114437770f615673295a851c3ec2d"
+      "sha256": "4f776f60e58fb45ea6a57852ac3f5c7a17be2e77882a2e418eb50c8cb4625213"
     },
     {
       "path": "guides/worker-rights-wage-theft-playbook.md",
@@ -122,7 +122,7 @@
       "review_by": "2027-03-26",
       "expiry_policy": "expired-after-review-by: verify primary source before relying on any deadline",
       "source_basis": "primary sources cited in file; known/inferred/uncertain labeled in text",
-      "sha256": "76388def8b88f91540daadad90989dfbff3a4663fa7268677a215741b4f6ed47"
+      "sha256": "c4a6fddf48ce2f13c746d89a8857b0adcc7bf07eedae7730eb7d62b493e641e2"
     },
     {
       "path": "trusted-doors/cards/01-tenant-eviction.md",
@@ -195,5 +195,5 @@
       "sha256": "2e91b253e119852f0f98ed589c3b613bd797c764fdbdc487bf2fa27e38a9f036"
     }
   ],
-  "manifest_sha256": "18441464330f62a52c18f298d318a6c59215cf04a71a211ccdf97f5db4f279bd"
+  "manifest_sha256": "62ae6d0655f1b4988e561f2ec0f03a14a752fbc3c55b9e8e511b8cb211c9b07d"
 }

@@ -1,5 +1,8 @@
 # Changelog
 
+## 2026-12-29
+- Unemployment guide: OAR 471-030-0038 verified against primary Secretary of State OAR database (effective 2020-09-22, ED 6-2020); Dec 27 clarification (four-part isolated-poor-judgment test, license-lapse misconduct) now public. See CORRECTIONS.md.
+
 ## 2026-12-26
 - Public mirror staging built: nine canonical playbooks plus unemployment appeal guide.
 - Approach adaptation recorded: trusted embedded doors and one deadline-triage front door; measure expected/intrinsic good, outcomes as feedback.
