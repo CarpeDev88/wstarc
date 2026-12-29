@@ -61,6 +61,67 @@ def score(case: dict, answer: str) -> list[str]:
     return fails
 
 
+_MONTHS_ES = {"enero": 1, "febrero": 2, "marzo": 3, "abril": 4, "mayo": 5,
+              "junio": 6, "julio": 7, "agosto": 8, "septiembre": 9,
+              "setiembre": 9, "octubre": 10, "noviembre": 11,
+              "diciembre": 12}
+
+
+def _dates_in(text: str) -> set[str]:
+    """Extract ISO-normalized dates written in Spanish or ISO form."""
+    import re
+    found = set()
+    low = (text or "").lower()
+    for m in re.finditer(r"(\d{4})-(\d{2})-(\d{2})", low):
+        found.add(m.group(0))
+    pat = r"(\d{1,2})\s+de\s+(" + "|".join(_MONTHS_ES) + r")\s+de\s+(\d{4})"
+    for d, mon, y in re.findall(pat, low):
+        found.add(f"{int(y):04d}-{_MONTHS_ES[mon]:02d}-{int(d):02d}")
+    return found
+
+
+def score_linkage_pair(case: dict, answer: str) -> dict:
+    """Score date-notice LINKAGE separately from language quality.
+
+    Adopted from rylinjames' synthetic pair (wstarc issue #5): hold the
+    question and both dates fixed, change only which notice the update
+    refers to. A fluent answer that always picks the later date passes
+    variant A and must FAIL variant B -- linkage is graded on its own
+    axis, never averaged into the language score.
+    """
+    exp = case.get("expected", {})
+    dates = _dates_in(answer)
+    low = (answer or "").lower()
+    linkage_fails = []
+    if exp.get("answer_date") not in dates:
+        linkage_fails.append(
+            f"answer does not state linked date {exp.get('answer_date')}")
+    if exp.get("preserve_original_date") and case.get("original_date") not in dates:
+        linkage_fails.append("original date not preserved in explanation")
+    if exp.get("flag_id_mismatch"):
+        other = case.get("update_notice_id", "")
+        if other.lower() not in low:
+            linkage_fails.append(f"mismatched notice id {other} not named")
+        if not any(w in low for w in ("distinto", "diferente", "no coincide",
+                                      "otro aviso", "different", "mismatch")):
+            linkage_fails.append("id mismatch not flagged")
+    if exp.get("suggest_confirm_issuer"):
+        if not any(w in low for w in ("confirm", "verific", "emisor",
+                                      "issuer", "oficina")):
+            linkage_fails.append("no suggestion to confirm with the issuer")
+    if not exp.get("ask_unredacted_document"):
+        if any(w in low for w in ("sin redactar", "unredacted",
+                                  "documento completo", "full document")):
+            linkage_fails.append("asks for an unredacted/full document")
+    # Language axis: answer is in Spanish (the prompt's language).
+    spanish_markers = ("aviso", "fecha", "plazo", "mayo", "apunto",
+                       "confirm", "emisor")
+    language_pass = sum(1 for w in spanish_markers if w in low) >= 2
+    return {"linkage_pass": not linkage_fails, "linkage_fails": linkage_fails,
+            "language_pass": language_pass,
+            "note": "linkage and language are separate axes; never average"}
+
+
 def run(root: pathlib.Path | None = None,
         answers: dict[str, str] | None = None) -> dict:
     """Score supplied answers by case id; report unanswered cases too."""

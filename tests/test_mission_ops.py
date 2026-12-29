@@ -5,7 +5,7 @@ m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
 class MissionOps(unittest.TestCase):
     def test_health_expiring_cards(self):
         h=m.health(datetime.date(2026,12,26),30)
-        self.assertTrue(h["ok"]); self.assertEqual(len(h["expiring"]),7); self.assertEqual(h["eval_cases"],13)
+        self.assertTrue(h["ok"]); self.assertEqual(len(h["expiring"]),7); self.assertEqual(h["eval_cases"],15)
     def test_health_expired(self):
         h=m.health(datetime.date(2027,4,1),30); self.assertFalse(h["ok"]); self.assertTrue(h["expired"])
     def test_dedupe_exact_marker_open_only(self):
