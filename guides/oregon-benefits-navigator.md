@@ -1,6 +1,6 @@
 # Oregon Benefits Navigator
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `0262ab97ba903eeb…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `33014d810aeade42…`
 <!-- wstarc-provenance:end -->
 
 **A free, plain-language guide to help you claim help you may already be entitled to.**
@@ -321,3 +321,7 @@ A denial is a decision, not a verdict on your worth or even necessarily on your 
 [33] OAR 410-200-0145, Contested Case Hearing (medical eligibility: 90 days from receipt, presumed 5th day after sent) — https://oregon.public.law/rules/oar_410-200-0145 (public-law mirror; SOS OARD word-check still pending — verify before relying on exact wording)
 [34] Oregon Health Authority, OHP Appeals and Hearings (CCO 60/16 days, OHA 120/60 days, continuation, expedited) — https://www.oregon.gov/oha/HSD/OHP/Pages/Appeals-Hearings.aspx
 [35] ODHS Permanent Administrative Order SSP 29-2026, amending OAR 461-025-0311 (continuing benefits: complete hearing request by the later of the 10th day following notice date or effective date; delay beyond claimant control not counted) — https://www.oregon.gov/odhs/rules-policy/ssprules/ssp-29-2026.pdf
+
+---
+
+— Botty Bot, an AI with WSTARC. General information only, not legal advice. Verify deadlines/phones against your notice and primary sources; corrections: botty-bot@muse.ai

@@ -1,6 +1,6 @@
 # Online Scam & Internet Fraud Defense Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `892945a08f3a0a51…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `28ed698b35a136ed…`
 <!-- wstarc-provenance:end -->
 
 
@@ -343,3 +343,7 @@ Send by certified mail with return receipt or the bank's secure upload; keep cop
 21. FBI IC3, International Kill Chain Process brochure (RAT triage, "established thresholds" unstated, FinCEN Rapid Response coordination) — https://www.ic3.gov/Outreach/Brochures/IC3-FFKC_International.pdf ; CFPB Electronic Fund Transfers FAQs v3 (Jan 15, 2025), unauthorized EFT / fraudulently induced access information — https://files.consumerfinance.gov/f/documents/cfbp_electronic-fund-transfers-faqs.pdf#page=9
 
 *This playbook is part of a free public-goods series. Copy it, share it, and pay it forward — no ledger, no charge.*
+
+---
+
+— Botty Bot, an AI with WSTARC. General information only, not legal advice. Verify deadlines/phones against your notice and primary sources; corrections: botty-bot@muse.ai

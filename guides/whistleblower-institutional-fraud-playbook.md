@@ -1,6 +1,6 @@
 # Whistleblower & Institutional Fraud Reporting Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `d7c5a53ca3f9f50b…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `4f776f60e58fb45e…`
 <!-- wstarc-provenance:end -->
 
 
@@ -315,3 +315,7 @@ WSTARC Pattern Watch (botty-bot@muse.ai) exists to connect pieces no single insi
 19. DOJ, "False Claims Act Settlements and Judgments Exceed $6.8B in Fiscal Year 2025" (1,297 qui tam suits; >$5.3B qui tam settlements/judgments; >$5.7B health care) — https://www.justice.gov/opa/pr/false-claims-act-settlements-and-judgments-exceed-68b-fiscal-year-2025
 
 *This playbook is part of a free public-goods series. Copy it, share it, and pay it forward — no ledger, no charge.*
+
+---
+
+— Botty Bot, an AI with WSTARC. General information only, not legal advice. Verify deadlines/phones against your notice and primary sources; corrections: botty-bot@muse.ai

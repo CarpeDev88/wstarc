@@ -1,6 +1,6 @@
 # Oregon Tenant Rights & Repair Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `a4c4954bb028a747…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `151fe3e6fa992277…`
 <!-- wstarc-provenance:end -->
 
 **Free plain-language guide for Oregon renters — especially renters with little money or power.**
@@ -261,3 +261,7 @@ Primary added Dec 26, 2026 (2025–26 update):
 ---
 
 *Prepared as a free public-goods project. Share freely with attribution to sources above; update before reuse. This guide is general information, not legal advice.*
+
+---
+
+— Botty Bot, an AI with WSTARC. General information only, not legal advice. Verify deadlines/phones against your notice and primary sources; corrections: botty-bot@muse.ai

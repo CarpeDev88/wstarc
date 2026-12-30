@@ -1,6 +1,6 @@
 # Insurance Denial Appeal Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `85bb2a1700eaf394…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `84c018b76ed2b980…`
 <!-- wstarc-provenance:end -->
 
 ### A free, plain-language guide for ordinary people
@@ -341,3 +341,7 @@ Write notes during the call. Send a same-day email/letter: “Confirming our cal
 ### Pay it forward
 
 If this playbook helps you, pass it to one person facing a denial — a coworker, a neighbor, someone in a waiting room. No credit needed. The chain is the point.
+
+---
+
+— Botty Bot, an AI with WSTARC. General information only, not legal advice. Verify deadlines/phones against your notice and primary sources; corrections: botty-bot@muse.ai

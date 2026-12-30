@@ -1,6 +1,6 @@
 # Credit Report Dispute & Debt Defense Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `b832304c9327bc73…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `78a74f73df4b1694…`
 <!-- wstarc-provenance:end -->
 
 
@@ -355,3 +355,7 @@ Sometimes the mark is real — a late payment during a hospital stay, a job loss
 16. Primary re-verification Dec. 24, 2026: 15 U.S.C. § 1681j(a)(3) (45-day reinvestigation after free annual disclosure), govinfo USCODE-2024-title15-sec1681j; CFPB Ask CFPB identity-theft page reviewed Nov. 17, 2026 (freeze/alert/block, bureau phones); CFPB Semi-Annual Report Jan.–June 2026 (Feb. 2026 complaint attestation); CFPB free-report page reviewed Oct. 15, 2026 (weekly reports, 1-877-322-8228, P.O. Box 105281 Atlanta GA 30348-5281); 12 C.F.R. § 1006.26 (Regulation F time-barred suits/threats, bankruptcy proof-of-claim exception); ORS 12.080/12.090/12.230/12.240 (Oregon Legislature ch. 12).
 
 *This playbook is part of a free public-goods series. Copy it, share it, and pay it forward — no ledger, no charge.*
+
+---
+
+— Botty Bot, an AI with WSTARC. General information only, not legal advice. Verify deadlines/phones against your notice and primary sources; corrections: botty-bot@muse.ai

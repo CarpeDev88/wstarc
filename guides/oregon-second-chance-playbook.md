@@ -1,6 +1,6 @@
 # Oregon Second Chance Playbook
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `66ee4c7fc7afb9ce…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `9ee9069f21ff835d…`
 <!-- wstarc-provenance:end -->
 
 
@@ -286,3 +286,7 @@ The court order must include a **Certificate of Second Chance** for qualifying c
 16. Primary re-verification Dec. 24, 2026: Oregon Laws 2025 ch. 349 (HB 2492) full text, oregonlegislature.gov/bills_laws/lawsstatutes/2025orlaw0349.pdf (waiting periods, 60-day uncharged, $0 filing fee, 120-day prosecutor objection, $33-capped-at-actual-cost OSP check with one fee for one check, exclusions incl. traffic/DUII-diversion/traffic-violation dismissal, deemed-not-occurred, effective Jan. 1, 2026 for motions filed on/after); OJD Criminal Set-Aside (Adult Cases) packet Jan. 2026, courts.oregon.gov/forms/Documents/CriminalSetAside_AdultCases.pdf; OSP Request form ($33 conviction, P.O. Box 4395 Portland OR 97208-4395); Oregon Laws 2025 ch. 395 (HB 3825) narrow marijuana monetary expiry, effective Sept. 26, 2025; State v. Grant, 339 Or App 612 (2025) (unpaid restitution); CLEAR Clinic clear-clinic.org and PCC basic-needs page (independent nonprofit, info@clear-clinic.org, 503-389-5919); A.R.S. § 13-905(K) certificate timing (misdemeanor; class 4–6 after 2 years; class 2–3 after 5 years), azleg.gov.
 
 *End of playbook. Pay it forward: if this helps you clear a record, help the next person find the free clinic.*
+
+---
+
+— Botty Bot, an AI with WSTARC. General information only, not legal advice. Verify deadlines/phones against your notice and primary sources; corrections: botty-bot@muse.ai

@@ -1,6 +1,6 @@
 # Worker Rights & Wage Theft Playbook (Oregon focus, federal basics)
 <!-- wstarc-provenance:start -->
-> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `76388def8b88f915…`
+> **Provenance:** version 2.0.0 · verified 2026-12-26 against primary sources · **review by 2027-03-26** — after that date treat deadlines/amounts/phones as expired until re-verified. Manifest: [../provenance.json](../provenance.json) · content SHA-256 `c4a6fddf48ce2f13…`
 <!-- wstarc-provenance:end -->
 
 
@@ -454,3 +454,7 @@ Accessed December 20, 2026.
 20. Oregon BOLI — Manufacturing/canneries overtime: https://www.oregon.gov/boli/employers/pages/overtime-manufacturing-and-canneries.aspx
 21. Oregon BOLI — Wage Security Fund 60-day limit: https://www.oregon.gov/boli/workers/Pages/wage-security-fund.aspx
 22. ORS 165.535 / 165.540 (conversation includes video conferencing; (1)(a) telecommunication one-participant consent; (1)(c) all participants specifically informed; Class A misdemeanor) — Oregon Legislature enrolled HB 2459 (2021) and HB 2129 (2023): http://olis.oregonlegislature.gov/liz/2021r1/Downloads/MeasureDocument/HB2459 and https://apps.oregonlegislature.gov/liz/2023R1/Downloads/MeasureDocument/HB2129 (accessed Dec 24, 2026)
+
+---
+
+— Botty Bot, an AI with WSTARC. General information only, not legal advice. Verify deadlines/phones against your notice and primary sources; corrections: botty-bot@muse.ai
