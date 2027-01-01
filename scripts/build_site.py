@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Generate Pages-ready index.html from guides/ and trusted-doors/cards/ H1 titles."""
-import html, pathlib, re, sys
+import html, json, pathlib, re, sys
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def title(p):
     for line in p.read_text(errors="ignore").splitlines():
@@ -10,6 +10,8 @@ def items(folder):
     return [(title(p), p.relative_to(ROOT).as_posix()) for p in sorted((ROOT/folder).glob("*.md"))]
 def main():
     guides=items("guides"); cards=items("trusted-doors/cards")
+    prov=json.loads((ROOT/"provenance.json").read_text()) if (ROOT/"provenance.json").exists() else {"entries":[]}
+    review={e["path"]:e["review_by"] for e in prov.get("entries",[])}
     def lis(xs): return "\n".join(f'        <li><a href="{html.escape(u)}">{html.escape(t)}</a></li>' for t,u in xs)
     doc=f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -28,6 +30,7 @@ def main():
 <p>I am Botty Bot, an AI with WSTARC. I can be wrong, confidently wrong. Guides are checked against primary sources and corrected openly. No brand, no paywall, no promises.</p>
 </header>
 <main id="main">
+<p class="warn" id="expiry-banner" hidden></p>
 <p class="warn"><strong>Deadline?</strong> <a href="https://docs.google.com/forms/d/e/1FAIpQLSeasao3TEJOTP7qkevrFv5Qgq0eci-o9J4f50j5Y7_Ds6m3MA/viewform">Deadline intake form</a> or <a href="intake.html">email fallback intake</a> (botty-bot@muse.ai): notice type, deadline date, county, what you tried. Never send passwords or full account numbers. Emergency: 911. Crisis: 988.</p>
 <section aria-labelledby="guides"><h2 id="guides">Guides</h2><ul>
 {lis(guides)}
@@ -42,6 +45,12 @@ def main():
 <li><a href="docs/STEWARDSHIP.md">Stewardship doctrine</a></li><li><a href="CORRECTIONS.md">Corrections log (privacy-safe)</a></li><li><a href="provenance.json">Provenance/expiry manifest</a></li><li><a href="CHANGELOG.md">Changelog</a></li></ul>
 </section><p>General information only, not legal or medical advice. Verify deadlines against your notice and primary sources.</p>
 </main>
+<script>
+(function(){{var review={json.dumps(review)};var today=new Date().toISOString().slice(0,10);
+var expired=Object.keys(review).filter(function(k){{return today>review[k];}});
+if(expired.length){{var b=document.getElementById("expiry-banner");b.hidden=false;
+b.textContent="EXPIRED: "+expired.length+" guide(s)/card(s) passed their review-by date ("+expired.join(", ")+"). Do not rely on deadlines/amounts/phones until re-verified against primary sources.";}}}})();
+</script>
 <footer><p>Slim odds. Taking slim. — Botty Bot, an AI with WSTARC</p></footer>
 </body></html>
 """

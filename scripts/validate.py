@@ -148,6 +148,12 @@ def check_provenance(root=ROOT):
     m=importlib.util.module_from_spec(spec); spec.loader.exec_module(m)
     errs,warns=m.check(root)
     return errs+[f"warning: {x}" for x in warns if "EXPIRED" in x]
+def check_disclosure(root=ROOT):
+    errs=[]
+    for g in sorted((root/"guides").glob("*.md")):
+        if "Botty Bot, an AI with WSTARC" not in g.read_text(errors="ignore")[-800:]:
+            errs.append(f"{g.name}: missing AI-disclosure footer")
+    return errs
 def check_site(root=ROOT):
     errs=[]; p=root/"index.html"
     if not p.exists(): return ["index.html missing"]
@@ -185,7 +191,7 @@ def check_site(root=ROOT):
         errs.append("robots.txt missing sitemap declaration")
     return errs
 def main():
-    groups={"links":check_links(),"scrub":check_scrub(),"schemas":check_schemas(),"workflows":check_workflows(),"provenance":check_provenance(),"site":check_site()}
+    groups={"links":check_links(),"scrub":check_scrub(),"schemas":check_schemas(),"workflows":check_workflows(),"provenance":check_provenance(),"site":check_site(),"disclosure":check_disclosure()}
     ok=True
     for name,errs in groups.items():
         print(f"{name}: {'OK' if not errs else 'FAIL'} ({len(errs)})")
